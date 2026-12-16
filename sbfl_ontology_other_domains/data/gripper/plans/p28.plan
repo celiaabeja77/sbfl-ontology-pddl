@@ -1,0 +1,6 @@
+(move room0 room1)
+(pick ball0 room1 left)
+(pick ball1 room1 right)
+(move room1 room0)
+(drop ball0 room0 left)
+(drop ball1 room0 right)

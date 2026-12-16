@@ -1,0 +1,4 @@
+(sail loc0 loc1)
+(board car4 loc1)
+(sail loc1 loc0)
+(debark car4 loc0)

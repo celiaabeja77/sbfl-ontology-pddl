@@ -1,0 +1,64 @@
+{
+  "baseline": {
+    "cases": 30,
+    "rankable": 27,
+    "strict_top1": 0,
+    "strict_top3": 0,
+    "strict_top5": 1,
+    "top_group_hits": 27,
+    "mean_top_group_size": 19.533333333333335,
+    "mean_expected_rank": 10.333333333333334,
+    "paired_cases": 27,
+    "paired_mean_expected_rank": 10.333333333333334
+  },
+  "with_slots": {
+    "cases": 30,
+    "rankable": 30,
+    "strict_top1": 0,
+    "strict_top3": 0,
+    "strict_top5": 1,
+    "top_group_hits": 30,
+    "mean_top_group_size": 21.566666666666666,
+    "mean_expected_rank": 11.283333333333333,
+    "paired_cases": 27,
+    "paired_mean_expected_rank": 11.351851851851851
+  },
+  "unchanged_existing_candidate_scores_and_coverage": 1301,
+  "paired_rank_changes": {
+    "worse": 24,
+    "unchanged": 3,
+    "better": 0
+  },
+  "deleted_add_effect_cases": [
+    {
+      "case_id": "H21",
+      "slot": "LOAD-TRUCK.add_effect_slot",
+      "ochiai": 1.0,
+      "best_rank": 1,
+      "worst_rank": 22,
+      "strict_rank": 22,
+      "expected_rank": 11.5,
+      "in_highest_score_group": true
+    },
+    {
+      "case_id": "H23",
+      "slot": "DRIVE-TRUCK.add_effect_slot",
+      "ochiai": 1.0,
+      "best_rank": 1,
+      "worst_rank": 14,
+      "strict_rank": 14,
+      "expected_rank": 7.5,
+      "in_highest_score_group": true
+    },
+    {
+      "case_id": "H25",
+      "slot": "UNLOAD-TRUCK.add_effect_slot",
+      "ochiai": 1.0,
+      "best_rank": 1,
+      "worst_rank": 25,
+      "strict_rank": 25,
+      "expected_rank": 13.0,
+      "in_highest_score_group": true
+    }
+  ]
+}

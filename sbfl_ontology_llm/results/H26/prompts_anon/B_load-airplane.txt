@@ -1,0 +1,150 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (pr1 ?v1)
+  (pr2 ?v1 ?v2)
+  (pr3 ?v1)
+  (pr4 ?v1)
+  (pr5 ?v1 ?v2)
+  (pr6 ?v1 ?v2)
+  (pr7 ?v1)
+  (pr8 ?v1)
+  (pr9 ?v1)
+Actions:
+  (act1 ?v1 ?v2 ?v3)
+  (act2 ?v1 ?v2 ?v3 ?v4)
+  (act3 ?v1 ?v2 ?v3)
+  (act4 ?v1 ?v2 ?v3)
+  (act5 ?v1 ?v2 ?v3)
+  (act6 ?v1 ?v2 ?v3)
+
+## Example plans
+Plan 1:
+  1. (act5 o10 o9 o37)
+  2. (act4 o9 o37 o25)
+  3. (act3 o10 o9 o25)
+  4. (act4 o13 o27 o37)
+  5. (act5 o20 o13 o37)
+  6. (act4 o13 o37 o27)
+  7. (act3 o20 o13 o27)
+Plan 2:
+  1. (act5 o18 o7 o27)
+  2. (act4 o7 o27 o37)
+  3. (act3 o18 o7 o37)
+  4. (act5 o28 o7 o37)
+  5. (act5 o10 o7 o37)
+  6. (act4 o7 o37 o17)
+  7. (act3 o28 o7 o17)
+  8. (act3 o10 o7 o17)
+  9. (act5 o1 o31 o4)
+  10. (act4 o31 o4 o17)
+  11. (act3 o1 o31 o17)
+  12. (act5 o20 o29 o4)
+  13. (act4 o29 o4 o30)
+  14. (act3 o20 o29 o30)
+Plan 3:
+  1. (act5 o20 o7 o25)
+  2. (act4 o7 o25 o37)
+  3. (act3 o20 o7 o37)
+  4. (act6 o20 o5 o37)
+  5. (act2 o5 o37 o32 o26)
+  6. (act1 o20 o5 o32)
+Plan 4:
+  1. (act2 o5 o37 o32 o26)
+  2. (act6 o28 o5 o32)
+  3. (act2 o5 o32 o37 o26)
+  4. (act6 o18 o5 o37)
+  5. (act1 o28 o5 o37)
+  6. (act2 o3 o25 o34 o33)
+  7. (act6 o23 o3 o34)
+  8. (act2 o3 o34 o25 o33)
+  9. (act1 o23 o3 o25)
+  10. (act5 o20 o7 o37)
+  11. (act4 o7 o37 o25)
+  12. (act3 o20 o7 o25)
+  13. (act6 o20 o3 o25)
+  14. (act2 o3 o25 o24 o33)
+  15. (act6 o10 o3 o24)
+  16. (act1 o20 o3 o24)
+  17. (act2 o3 o24 o25 o33)
+  18. (act1 o10 o3 o25)
+  19. (act5 o10 o7 o25)
+  20. (act4 o7 o25 o37)
+  21. (act3 o10 o7 o37)
+  22. (act6 o10 o5 o37)
+  23. (act2 o5 o37 o15 o26)
+  24. (act1 o18 o5 o15)
+  25. (act1 o10 o5 o15)
+
+## Action (act5 ?v1 ?v2 ?v3)
+Executions of act5 across the 4 plans (10):
+  plan 1, step 1: (act5 o10 o9 o37)
+  plan 1, step 5: (act5 o20 o13 o37)
+  plan 2, step 1: (act5 o18 o7 o27)
+  plan 2, step 4: (act5 o28 o7 o37)
+  plan 2, step 5: (act5 o10 o7 o37)
+  plan 2, step 9: (act5 o1 o31 o4)
+  plan 2, step 12: (act5 o20 o29 o4)
+  plan 3, step 1: (act5 o20 o7 o25)
+  plan 4, step 10: (act5 o20 o7 o37)
+  plan 4, step 19: (act5 o10 o7 o25)
+Learned from the object state machines (non-LLM, not up for discussion):
+  adds (pr5 ?v1 ?v2)
+  deletes (pr6 ?v1 ?v3)
+  requires (pr6 ?v1 ?v3)
+  requires (pr6 ?v2 ?v3)
+
+## Static conditions learned by intersecting initial states
+The predicates below never change during the plans. Each condition held, for every execution of act5 listed above, as a fact of the initial state of that plan:
+  (pr1 ?v1)   held for 10 of 10 execution(s), 4 plan(s)
+  (pr3 ?v3)   held for 10 of 10 execution(s), 4 plan(s)
+  (pr7 ?v2)   held for 10 of 10 execution(s), 4 plan(s)
+  (pr9 ?v3)   held for 10 of 10 execution(s), 4 plan(s)
+
+## Task
+Some of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer "keep" if the action should require it, or "drop" if it is not necessary given the meaning of the action. You cannot add conditions.
+Copy each condition exactly as written above. Answer with JSON only:
+{"action": "act5", "decisions": [{"literal": "(...)", "verdict": "keep" or "drop", "rationale": "one sentence"}]}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "action": {
+   "type": "string"
+  },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "literal": {
+      "type": "string"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "keep",
+       "drop"
+      ]
+     },
+     "rationale": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "literal",
+     "verdict",
+     "rationale"
+    ]
+   }
+  }
+ },
+ "required": [
+  "action",
+  "decisions"
+ ]
+}

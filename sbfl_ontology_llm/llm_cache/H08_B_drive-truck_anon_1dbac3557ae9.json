@@ -1,0 +1,114 @@
+{
+ "key": "1dbac3557ae93742e33e3c1090e0daff9ac80fd2433e54e2b3fc78b7c5c59238",
+ "case": "H08",
+ "task": "B",
+ "unit": "drive-truck",
+ "anonymized": true,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (pr1 ?v1)\n  (pr2 ?v1 ?v2)\n  (pr3 ?v1)\n  (pr4 ?v1)\n  (pr5 ?v1 ?v2)\n  (pr6 ?v1 ?v2)\n  (pr7 ?v1)\n  (pr8 ?v1)\n  (pr9 ?v1)\nActions:\n  (act1 ?v1 ?v2 ?v3)\n  (act2 ?v1 ?v2 ?v3 ?v4)\n  (act3 ?v1 ?v2 ?v3)\n  (act4 ?v1 ?v2 ?v3)\n  (act5 ?v1 ?v2 ?v3)\n  (act6 ?v1 ?v2 ?v3)\n\n## Example plans\nPlan 1:\n  1. (act5 o10 o9 o37)\n  2. (act4 o9 o37 o25)\n  3. (act3 o10 o9 o25)\n  4. (act4 o13 o27 o37)\n  5. (act5 o20 o13 o37)\n  6. (act4 o13 o37 o27)\n  7. (act3 o20 o13 o27)\nPlan 2:\n  1. (act5 o18 o7 o27)\n  2. (act4 o7 o27 o37)\n  3. (act3 o18 o7 o37)\n  4. (act5 o28 o7 o37)\n  5. (act5 o10 o7 o37)\n  6. (act4 o7 o37 o17)\n  7. (act3 o28 o7 o17)\n  8. (act3 o10 o7 o17)\n  9. (act5 o1 o31 o4)\n  10. (act4 o31 o4 o17)\n  11. (act3 o1 o31 o17)\n  12. (act5 o20 o29 o4)\n  13. (act4 o29 o4 o30)\n  14. (act3 o20 o29 o30)\nPlan 3:\n  1. (act5 o20 o7 o25)\n  2. (act4 o7 o25 o37)\n  3. (act3 o20 o7 o37)\n  4. (act6 o20 o5 o37)\n  5. (act2 o5 o37 o32 o26)\n  6. (act1 o20 o5 o32)\nPlan 4:\n  1. (act2 o5 o37 o32 o26)\n  2. (act6 o28 o5 o32)\n  3. (act2 o5 o32 o37 o26)\n  4. (act6 o18 o5 o37)\n  5. (act1 o28 o5 o37)\n  6. (act2 o3 o25 o34 o33)\n  7. (act6 o23 o3 o34)\n  8. (act2 o3 o34 o25 o33)\n  9. (act1 o23 o3 o25)\n  10. (act5 o20 o7 o37)\n  11. (act4 o7 o37 o25)\n  12. (act3 o20 o7 o25)\n  13. (act6 o20 o3 o25)\n  14. (act2 o3 o25 o24 o33)\n  15. (act6 o10 o3 o24)\n  16. (act1 o20 o3 o24)\n  17. (act2 o3 o24 o25 o33)\n  18. (act1 o10 o3 o25)\n  19. (act5 o10 o7 o25)\n  20. (act4 o7 o25 o37)\n  21. (act3 o10 o7 o37)\n  22. (act6 o10 o5 o37)\n  23. (act2 o5 o37 o15 o26)\n  24. (act1 o18 o5 o15)\n  25. (act1 o10 o5 o15)\n\n## Action (act2 ?v1 ?v2 ?v3 ?v4)\nExecutions of act2 across the 4 plans (8):\n  plan 3, step 5: (act2 o5 o37 o32 o26)\n  plan 4, step 1: (act2 o5 o37 o32 o26)\n  plan 4, step 3: (act2 o5 o32 o37 o26)\n  plan 4, step 6: (act2 o3 o25 o34 o33)\n  plan 4, step 8: (act2 o3 o34 o25 o33)\n  plan 4, step 14: (act2 o3 o25 o24 o33)\n  plan 4, step 17: (act2 o3 o24 o25 o33)\n  plan 4, step 23: (act2 o5 o37 o15 o26)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (pr6 ?v1 ?v3)\n  deletes (pr6 ?v1 ?v2)\n  requires (pr6 ?v1 ?v2)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of act2 listed above, as a fact of the initial state of that plan:\n  (pr2 ?v2 ?v4)   held for 8 of 8 execution(s), 2 plan(s)\n  (pr2 ?v3 ?v4)   held for 8 of 8 execution(s), 2 plan(s)\n  (pr4 ?v4)   held for 8 of 8 execution(s), 2 plan(s)\n  (pr8 ?v1)   held for 8 of 8 execution(s), 2 plan(s)\n  (pr9 ?v2)   held for 8 of 8 execution(s), 2 plan(s)\n  (pr9 ?v3)   held for 8 of 8 execution(s), 2 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"act2\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"act2\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr6 ?v1 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned object state machine for act2.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v2 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The action's effect only involves pr6, and there is no evidence that pr2 relationships are necessary to perform the transition from v1-v2 to v1-v3.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v3 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to (pr2 ?v2 ?v4), this static relationship between the target object and a fourth parameter is not required for the action's defined state change.\"\n    },\n    {\n      \"literal\": \"(pr4 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The property of the fourth argument (likely a container or resource) does not appear to be consumed or modified by act2, making it an unnecessary precondition.\"\n    },\n    {\n      \"literal\": \"(pr8 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While v1 is the subject of the action, its static property pr8 is not part of the dynamic state change (deleting/adding pr6) and likely coincides with other actions.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The specific type or property pr9 of the source object v2 is not required to establish the new relationship (pr6) between v1 and v3.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The target object v3 does not need a specific static property pr9 for act2 to successfully add the (pr6 ?v1 ?v3) relationship.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "act2",
+  "decisions": [
+   {
+    "literal": "(pr6 ?v1 ?v2)",
+    "verdict": "keep",
+    "rationale": "This condition is explicitly listed as a requirement in the learned object state machine for act2."
+   },
+   {
+    "literal": "(pr2 ?v2 ?v4)",
+    "verdict": "drop",
+    "rationale": "The action's effect only involves pr6, and there is no evidence that pr2 relationships are necessary to perform the transition from v1-v2 to v1-v3."
+   },
+   {
+    "literal": "(pr2 ?v3 ?v4)",
+    "verdict": "drop",
+    "rationale": "Similar to (pr2 ?v2 ?v4), this static relationship between the target object and a fourth parameter is not required for the action's defined state change."
+   },
+   {
+    "literal": "(pr4 ?v4)",
+    "verdict": "drop",
+    "rationale": "The property of the fourth argument (likely a container or resource) does not appear to be consumed or modified by act2, making it an unnecessary precondition."
+   },
+   {
+    "literal": "(pr8 ?v1)",
+    "verdict": "drop",
+    "rationale": "While v1 is the subject of the action, its static property pr8 is not part of the dynamic state change (deleting/adding pr6) and likely coincides with other actions."
+   },
+   {
+    "literal": "(pr9 ?v2)",
+    "verdict": "drop",
+    "rationale": "The specific type or property pr9 of the source object v2 is not required to establish the new relationship (pr6) between v1 and v3."
+   },
+   {
+    "literal": "(pr9 ?v3)",
+    "verdict": "drop",
+    "rationale": "The target object v3 does not need a specific static property pr9 for act2 to successfully add the (pr6 ?v1 ?v3) relationship."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 41.683,
+ "timestamp": "2026-12-03T19:59:47+00:00",
+ "ollama_stats": {
+  "total_duration": 41682143005,
+  "load_duration": 220605414,
+  "prompt_eval_count": 1830,
+  "eval_count": 492,
+  "eval_duration": 39015897000,
+  "done_reason": "stop"
+ }
+}

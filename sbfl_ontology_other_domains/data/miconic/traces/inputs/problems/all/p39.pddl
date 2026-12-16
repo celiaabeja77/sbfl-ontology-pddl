@@ -1,0 +1,4 @@
+(define (problem miconic-39) (:domain miconic)
+ (:objects f0 f1 f2 f3 f4 f5 p0)
+ (:init (floor f0) (floor f1) (floor f2) (floor f3) (floor f4) (floor f5) (passenger p0) (above f0 f1) (above f0 f2) (above f0 f3) (above f0 f4) (above f0 f5) (above f1 f2) (above f1 f3) (above f1 f4) (above f1 f5) (above f2 f3) (above f2 f4) (above f2 f5) (above f3 f4) (above f3 f5) (above f4 f5) (lift-at f2) (origin p0 f0) (destin p0 f3))
+ (:goal (and (served p0))))

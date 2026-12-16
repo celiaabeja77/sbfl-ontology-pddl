@@ -1,0 +1,8 @@
+(unstack b2 b4)
+(put-down b2)
+(unstack b3 b5)
+(put-down b3)
+(unstack b5 b1)
+(put-down b5)
+(pick-up b1)
+(stack b1 b4)

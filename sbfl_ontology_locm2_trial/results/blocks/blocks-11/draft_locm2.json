@@ -1,0 +1,1401 @@
+{
+ "case": "blocks-11",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "handempty",
+  "ontable"
+ ],
+ "learned_state_predicates": [
+  "clear",
+  "holding"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [
+    [
+     "ontable",
+     [
+      0
+     ],
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state2",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "holding",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state3",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     9,
+     0
+    ],
+    [
+     "ontable",
+     [
+      0
+     ],
+     3,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state4",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state5",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state6",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state7",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state8",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": "投票平手",
+   "perms": [],
+   "top_votes": [
+    [
+     "ontable",
+     [
+      0
+     ],
+     1,
+     0
+    ],
+    [
+     "clear",
+     [
+      0
+     ],
+     1,
+     0
+    ]
+   ],
+   "tie": [
+    "clear",
+    "ontable"
+   ]
+  },
+  {
+   "id": "sort1_state9",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state10",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state11",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state12",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state13",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state14",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": "投票平手",
+   "perms": [],
+   "top_votes": [
+    [
+     "ontable",
+     [
+      0
+     ],
+     1,
+     0
+    ],
+    [
+     "clear",
+     [
+      0
+     ],
+     1,
+     0
+    ]
+   ],
+   "tie": [
+    "clear",
+    "ontable"
+   ]
+  },
+  {
+   "id": "sort1_state15",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "holding",
+    "tracked_pos": 0,
+    "state": "sort1_state2"
+   },
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort1_state3"
+   },
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort1_state4"
+   },
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort1_state10"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "unstack": {
+   "0": 1,
+   "1": 1
+  },
+  "stack": {
+   "0": 1,
+   "1": 1
+  },
+  "put-down": {
+   "0": 1
+  },
+  "pick-up": {
+   "0": 1
+  }
+ },
+ "actions": {
+  "pick-up": {
+   "parameters": [
+    "?x"
+   ],
+   "requires": [
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state8",
+     "state": "sort1_state8",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state14",
+     "state": "sort1_state14",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "handempty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ],
+     "executions": 4
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "holding",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state9",
+     "state": "sort1_state9",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state15",
+     "state": "sort1_state15",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state8",
+     "state": "sort1_state8",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state14",
+     "state": "sort1_state14",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "ontable",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?x"
+     ],
+     "violated_in_plans": 1
+    }
+   ]
+  },
+  "put-down": {
+   "parameters": [
+    "?x"
+   ],
+   "requires": [
+    {
+     "predicate": "holding",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state11",
+     "state": "sort1_state11",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state13",
+     "state": "sort1_state13",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "handempty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ],
+     "executions": 6
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state12",
+     "state": "sort1_state12",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state14",
+     "state": "sort1_state14",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "holding",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state11",
+     "state": "sort1_state11",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state13",
+     "state": "sort1_state13",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "ontable",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?x"
+     ],
+     "violated_in_plans": 2
+    }
+   ]
+  },
+  "stack": {
+   "parameters": [
+    "?x",
+    "?y"
+   ],
+   "requires": [
+    {
+     "predicate": "holding",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?y"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state5",
+     "state": "sort1_state5",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state9",
+     "state": "sort1_state9",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "handempty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 6
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?y"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state6",
+     "state": "sort1_state6",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state7",
+     "state": "sort1_state7",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "holding",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?y"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state5",
+     "state": "sort1_state5",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state9",
+     "state": "sort1_state9",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "ontable",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?x"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "ontable",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?y"
+     ],
+     "violated_in_plans": 1
+    }
+   ]
+  },
+  "unstack": {
+   "parameters": [
+    "?x",
+    "?y"
+   ],
+   "requires": [
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state0",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?y"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "handempty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 8
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "holding",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?y"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state5",
+     "state": "sort1_state5",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state11",
+     "state": "sort1_state11",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "clear",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?x"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state0",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?y"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "ontable",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?x"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "ontable",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?y"
+     ],
+     "violated_in_plans": 3
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 2,
+ "goal_predicates_treated_dynamic": [
+  "on"
+ ],
+ "plan_ids": {
+  "S1": "all_p11",
+  "S2": "all_p13",
+  "F1": "all_p00",
+  "F2": "all_p01"
+ }
+}

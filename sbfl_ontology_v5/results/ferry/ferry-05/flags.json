@@ -1,0 +1,18 @@
+[
+ {
+  "assertion_id": "board.effect[3]",
+  "literal": "(not (empty-ferry))",
+  "rules": {
+   "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "debark.effect[2]",
+  "literal": "(empty-ferry)",
+  "rules": {
+   "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": false
+ }
+]

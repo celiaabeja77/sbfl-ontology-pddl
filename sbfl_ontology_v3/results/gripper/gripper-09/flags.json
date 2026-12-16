@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "drop.effect[2]",
+  "literal": "(free ?room)",
+  "rules": {
+   "階層": "free 的第 1 格只能放 第3類(?gripper)，這裡放了 第2類(?from/?room/?to)"
+  }
+ }
+]

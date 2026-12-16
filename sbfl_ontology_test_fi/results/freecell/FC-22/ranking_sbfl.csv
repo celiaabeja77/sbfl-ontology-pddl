@@ -1,0 +1,128 @@
+assertion_id,action,literal,ochiai,位置錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank
+move.precondition[1],move,(clear ?card),1.0,0,0,0,1,19,10.0
+move.precondition[2],move,(clear ?newcard),1.0,0,0,0,1,19,10.0
+move.precondition[3],move,(canstack ?card ?newcard),1.0,0,0,0,1,19,10.0
+move.precondition[4],move,(on ?card ?oldcard),1.0,0,0,0,1,19,10.0
+move.effect[1],move,(on ?card ?newcard),1.0,0,0,0,1,19,10.0
+move.effect[2],move,(clear ?oldcard),1.0,0,0,0,1,19,10.0
+move.effect[3],move,(not (on ?card ?oldcard)),1.0,0,0,0,1,19,10.0
+move.effect[4],move,(not (clear ?newcard)),1.0,0,0,0,1,19,10.0
+sendtonewcol.precondition[1],sendtonewcol,(clear ?card),1.0,0,0,0,1,19,10.0
+sendtonewcol.precondition[2],sendtonewcol,(colspace ?cols),1.0,0,0,0,1,19,10.0
+sendtonewcol.precondition[3],sendtonewcol,(successor ?cols ?ncols),1.0,0,0,0,1,19,10.0
+sendtonewcol.precondition[4],sendtonewcol,(on ?card ?oldcard),1.0,0,0,0,1,19,10.0
+sendtonewcol.effect[1],sendtonewcol,(bottomcol ?card),1.0,0,0,0,1,19,10.0
+sendtonewcol.effect[2],sendtonewcol,(not (clear ?oldcard)),1.0,0,0,0,1,19,10.0
+sendtonewcol.effect[3],sendtonewcol,(colspace ?ncols),1.0,0,0,0,1,19,10.0
+sendtonewcol.effect[4],sendtonewcol,(not (on ?card ?oldcard)),1.0,0,0,0,1,19,10.0
+sendtonewcol.effect[5],sendtonewcol,(not (colspace ?cols)),1.0,0,0,0,1,19,10.0
+move.add_effect_slot,move,⊥,1.0,0,0,0,1,19,10.0
+sendtonewcol.add_effect_slot,sendtonewcol,⊥,1.0,0,0,0,1,19,10.0
+sendtofree.precondition[1],sendtofree,(clear ?card),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.precondition[2],sendtofree,(on ?card ?oldcard),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.precondition[3],sendtofree,(cellspace ?cells),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.precondition[4],sendtofree,(successor ?cells ?ncells),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.effect[1],sendtofree,(incell ?card),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.effect[2],sendtofree,(clear ?oldcard),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.effect[3],sendtofree,(cellspace ?ncells),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.effect[4],sendtofree,(not (on ?card ?oldcard)),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.effect[5],sendtofree,(not (clear ?card)),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.effect[6],sendtofree,(not (cellspace ?cells)),0.8164965809277261,0,0,0,20,30,25.0
+sendtofree.add_effect_slot,sendtofree,⊥,0.8164965809277261,0,0,0,20,30,25.0
+sendtohome.precondition[1],sendtohome,(clear ?card),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[2],sendtohome,(on ?card ?oldcard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[3],sendtohome,(home ?homecard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[4],sendtohome,(suit ?card ?suit),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[5],sendtohome,(suit ?homecard ?suit),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[6],sendtohome,(value ?card ?vcard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[7],sendtohome,(value ?homecard ?vhomecard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.precondition[8],sendtohome,(successor ?vcard ?vhomecard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.effect[1],sendtohome,(home ?card),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.effect[2],sendtohome,(clear ?oldcard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.effect[3],sendtohome,(not (on ?card ?oldcard)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.effect[4],sendtohome,(not (home ?homecard)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.effect[5],sendtohome,(not (clear ?card)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[1],sendtohome-b,(clear ?card),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[2],sendtohome-b,(bottomcol ?card),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[3],sendtohome-b,(home ?homecard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[4],sendtohome-b,(suit ?card ?suit),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[5],sendtohome-b,(suit ?homecard ?suit),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[6],sendtohome-b,(value ?card ?vcard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[7],sendtohome-b,(value ?homecard ?vhomecard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[8],sendtohome-b,(successor ?vcard ?vhomecard),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[9],sendtohome-b,(colspace ?cols),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.precondition[10],sendtohome-b,(successor ?ncols ?cols),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.effect[1],sendtohome-b,(home ?card),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.effect[2],sendtohome-b,(colspace ?ncols),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.effect[3],sendtohome-b,(not (home ?homecard)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.effect[4],sendtohome-b,(not (clear ?card)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.effect[5],sendtohome-b,(not (bottomcol ?card)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.effect[6],sendtohome-b,(not (colspace ?cols)),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.precondition[1],colfromfreecell,(incell ?card),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.precondition[2],colfromfreecell,(clear ?newcard),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.precondition[3],colfromfreecell,(canstack ?card ?newcard),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.precondition[4],colfromfreecell,(cellspace ?cells),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.precondition[5],colfromfreecell,(successor ?ncells ?cells),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.effect[1],colfromfreecell,(cellspace ?ncells),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.effect[2],colfromfreecell,(clear ?card),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.effect[3],colfromfreecell,(on ?card ?newcard),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.effect[4],colfromfreecell,(not (incell ?card)),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.effect[5],colfromfreecell,(not (cellspace ?cells)),0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.effect[6],colfromfreecell,(not (clear ?newcard)),0.7071067811865475,0,0,0,31,73,52.0
+sendtohome.add_effect_slot,sendtohome,⊥,0.7071067811865475,0,0,0,31,73,52.0
+sendtohome-b.add_effect_slot,sendtohome-b,⊥,0.7071067811865475,0,0,0,31,73,52.0
+colfromfreecell.add_effect_slot,colfromfreecell,⊥,0.7071067811865475,0,0,0,31,73,52.0
+homefromfreecell.precondition[1],homefromfreecell,(incell ?card),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[2],homefromfreecell,(home ?homecard),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[3],homefromfreecell,(suit ?card ?suit),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[4],homefromfreecell,(suit ?homecard ?suit),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[5],homefromfreecell,(value ?card ?vcard),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[6],homefromfreecell,(value ?homecard ?vhomecard),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[7],homefromfreecell,(successor ?vcard ?vhomecard),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[8],homefromfreecell,(cellspace ?cells),0.5,0,0,0,74,88,81.0
+homefromfreecell.precondition[9],homefromfreecell,(successor ?ncells ?cells),0.5,0,0,0,74,88,81.0
+homefromfreecell.effect[1],homefromfreecell,(home ?card),0.5,0,0,0,74,88,81.0
+homefromfreecell.effect[2],homefromfreecell,(cellspace ?ncells),0.5,0,0,0,74,88,81.0
+homefromfreecell.effect[3],homefromfreecell,(not (incell ?card)),0.5,0,0,0,74,88,81.0
+homefromfreecell.effect[4],homefromfreecell,(not (cellspace ?cells)),0.5,0,0,0,74,88,81.0
+homefromfreecell.effect[5],homefromfreecell,(not (home ?homecard)),0.5,0,0,0,74,88,81.0
+homefromfreecell.add_effect_slot,homefromfreecell,⊥,0.5,0,0,0,74,88,81.0
+move-b.precondition[1],move-b,(clear ?card),0.0,0,0,0,89,127,108.0
+move-b.precondition[2],move-b,(bottomcol ?card),0.0,0,0,0,89,127,108.0
+move-b.precondition[3],move-b,(clear ?newcard),0.0,0,0,0,89,127,108.0
+move-b.precondition[4],move-b,(canstack ?card ?newcard),0.0,0,0,0,89,127,108.0
+move-b.precondition[5],move-b,(colspace ?cols),0.0,0,0,0,89,127,108.0
+move-b.precondition[6],move-b,(successor ?ncols ?cols),0.0,0,0,0,89,127,108.0
+move-b.effect[1],move-b,(on ?card ?newcard),0.0,0,0,0,89,127,108.0
+move-b.effect[2],move-b,(colspace ?ncols),0.0,0,0,0,89,127,108.0
+move-b.effect[3],move-b,(not (bottomcol ?card)),0.0,0,0,0,89,127,108.0
+move-b.effect[4],move-b,(not (clear ?newcard)),0.0,0,0,0,89,127,108.0
+move-b.effect[5],move-b,(not (colspace ?cols)),0.0,0,0,0,89,127,108.0
+sendtofree-b.precondition[1],sendtofree-b,(clear ?card),0.0,0,0,0,89,127,108.0
+sendtofree-b.precondition[2],sendtofree-b,(bottomcol ?card),0.0,0,0,0,89,127,108.0
+sendtofree-b.precondition[3],sendtofree-b,(cellspace ?cells),0.0,0,0,0,89,127,108.0
+sendtofree-b.precondition[4],sendtofree-b,(successor ?cells ?ncells),0.0,0,0,0,89,127,108.0
+sendtofree-b.precondition[5],sendtofree-b,(colspace ?cols),0.0,0,0,0,89,127,108.0
+sendtofree-b.precondition[6],sendtofree-b,(successor ?ncols ?cols),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[1],sendtofree-b,(incell ?card),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[2],sendtofree-b,(colspace ?ncols),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[3],sendtofree-b,(cellspace ?ncells),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[4],sendtofree-b,(not (bottomcol ?card)),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[5],sendtofree-b,(not (clear ?card)),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[6],sendtofree-b,(not (colspace ?cols)),0.0,0,0,0,89,127,108.0
+sendtofree-b.effect[7],sendtofree-b,(not (cellspace ?cells)),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.precondition[1],newcolfromfreecell,(incell ?card),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.precondition[2],newcolfromfreecell,(colspace ?cols),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.precondition[3],newcolfromfreecell,(cellspace ?cells),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.precondition[4],newcolfromfreecell,(successor ?cols ?ncols),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.precondition[5],newcolfromfreecell,(successor ?ncells ?cells),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[1],newcolfromfreecell,(bottomcol ?card),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[2],newcolfromfreecell,(clear ?card),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[3],newcolfromfreecell,(colspace ?ncols),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[4],newcolfromfreecell,(cellspace ?ncells),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[5],newcolfromfreecell,(not (incell ?card)),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[6],newcolfromfreecell,(not (colspace ?cols)),0.0,0,0,0,89,127,108.0
+newcolfromfreecell.effect[7],newcolfromfreecell,(not (cellspace ?cells)),0.0,0,0,0,89,127,108.0
+move-b.add_effect_slot,move-b,⊥,0.0,0,0,0,89,127,108.0
+sendtofree-b.add_effect_slot,sendtofree-b,⊥,0.0,0,0,0,89,127,108.0
+newcolfromfreecell.add_effect_slot,newcolfromfreecell,⊥,0.0,0,0,0,89,127,108.0

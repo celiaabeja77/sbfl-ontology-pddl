@@ -1,0 +1,197 @@
+{
+ "describe": [
+  "- 第1類(?h/?h1/?h2)、第2類(?c/?d/?p/?s)、第3類(?b/?d1/?d2/?i)、第4類(?d)、第5類(?l/?l1)、第6類(?b)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第3類(?b/?d1/?d2/?i)、第6類(?b)　共同的勾：contains 第2格　；上一層：第1類(?h/?h1/?h2)、第2類(?c/?d/?p/?s)、第3類(?b/?d1/?d2/?i)、第4類(?d)、第5類(?l/?l1)、第6類(?b)",
+  "- 第1類(?h/?h1/?h2)　共同的勾：handempty 第1格　；上一層：第1類(?h/?h1/?h2)、第2類(?c/?d/?p/?s)、第3類(?b/?d1/?d2/?i)、第4類(?d)、第5類(?l/?l1)、第6類(?b)",
+  "- 第2類(?c/?d/?p/?s)　共同的勾：clean 第1格、contains 第1格、empty 第1格、ontable 第1格、shaker-empty-level 第1格、shaker-level 第1格　；上一層：第1類(?h/?h1/?h2)、第2類(?c/?d/?p/?s)、第3類(?b/?d1/?d2/?i)、第4類(?d)、第5類(?l/?l1)、第6類(?b)",
+  "- 第3類(?b/?d1/?d2/?i)　共同的勾：cocktail-part1 第2格、cocktail-part2 第2格、contains 第2格、dispenses 第2格　；上一層：第3類(?b/?d1/?d2/?i)、第6類(?b)",
+  "- 第4類(?d)　共同的勾：dispenses 第1格　；上一層：第1類(?h/?h1/?h2)、第2類(?c/?d/?p/?s)、第3類(?b/?d1/?d2/?i)、第4類(?d)、第5類(?l/?l1)、第6類(?b)",
+  "- 第5類(?l/?l1)　共同的勾：next 第1格、next 第2格、shaker-empty-level 第2格、shaker-level 第2格　；上一層：第1類(?h/?h1/?h2)、第2類(?c/?d/?p/?s)、第3類(?b/?d1/?d2/?i)、第4類(?d)、第5類(?l/?l1)、第6類(?b)",
+  "- 第6類(?b)　共同的勾：cocktail-part1 第1格、cocktail-part2 第1格、contains 第2格　；上一層：第3類(?b/?d1/?d2/?i)、第6類(?b)"
+ ],
+ "allowed": {
+  "clean/1": [
+   2
+  ],
+  "cocktail-part1/1": [
+   6
+  ],
+  "cocktail-part1/2": [
+   3
+  ],
+  "cocktail-part2/1": [
+   6
+  ],
+  "cocktail-part2/2": [
+   3
+  ],
+  "contains/1": [
+   2
+  ],
+  "contains/2": [
+   3,
+   6
+  ],
+  "dispenses/1": [
+   4
+  ],
+  "dispenses/2": [
+   3
+  ],
+  "empty/1": [
+   2
+  ],
+  "handempty/1": [
+   1
+  ],
+  "next/1": [
+   5
+  ],
+  "next/2": [
+   5
+  ],
+  "ontable/1": [
+   2
+  ],
+  "shaker-empty-level/1": [
+   2
+  ],
+  "shaker-empty-level/2": [
+   5
+  ],
+  "shaker-level/1": [
+   2
+  ],
+  "shaker-level/2": [
+   5
+  ]
+ },
+ "maybe": {
+  "clean/1": [
+   2
+  ],
+  "cocktail-part1/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "cocktail-part1/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "cocktail-part2/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "cocktail-part2/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "contains/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "contains/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dispenses/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dispenses/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "empty/1": [
+   2
+  ],
+  "handempty/1": [
+   2
+  ],
+  "holding/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "holding/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "next/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "next/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "ontable/1": [
+   2
+  ],
+  "shaked/1": [
+   2
+  ],
+  "shaker-empty-level/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "shaker-empty-level/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "shaker-level/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "shaker-level/2": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "unshaked/1": [
+   2
+  ],
+  "used/1": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "used/2": [
+   1,
+   2,
+   3,
+   5
+  ]
+ }
+}

@@ -1,0 +1,424 @@
+{
+ "domains": [
+  {
+   "domain": "miconic-01",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-02",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-03",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-04",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-05",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-06",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-07",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p03"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-08",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-09",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-10",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-11",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-12",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-13",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-14",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-15",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-16",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-17",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-18",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-19",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "miconic-20",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p04"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.precondition[5]",
+  "literal": "(at ?truck ?loc-to)",
+  "rules": {
+   "狀態": "動作前，?truck 的狀態是 (at ?truck ?loc-from)，這裡寫成 (at ?truck ?loc-to)：種類一樣，但放的東西不同"
+  }
+ }
+]

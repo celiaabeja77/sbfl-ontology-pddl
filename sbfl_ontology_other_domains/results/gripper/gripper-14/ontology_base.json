@@ -1,0 +1,1303 @@
+{
+ "case": "gripper-14",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "at-robby",
+  "free",
+  "gripper",
+  "room"
+ ],
+ "learned_state_predicates": [
+  "ball",
+  "carry"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "ball",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "ball",
+     [
+      0
+     ],
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [
+    3
+   ],
+   "name": "carry",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 0 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort1_state2",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state0",
+   "sort": 2,
+   "param_sorts": [
+    3
+   ],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state1",
+   "sort": 2,
+   "param_sorts": [
+    2
+   ],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort3_state0",
+   "sort": 3,
+   "param_sorts": [
+    2
+   ],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort3_state1",
+   "sort": 3,
+   "param_sorts": [
+    1
+   ],
+   "name": "carry",
+   "status": "不確定",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "top_votes": []
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "ball",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   },
+   {
+    "predicate": "carry",
+    "tracked_pos": 0,
+    "state": "sort1_state1"
+   }
+  ],
+  "3": [
+   {
+    "predicate": "carry",
+    "tracked_pos": 0,
+    "state": "sort3_state1"
+   },
+   {
+    "predicate": "carry",
+    "tracked_pos": 1,
+    "state": "sort3_state1"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "pick": {
+   "0": 1,
+   "1": 2,
+   "2": 3
+  },
+  "drop": {
+   "0": 1,
+   "1": 2,
+   "2": 3
+  },
+  "move": {
+   "0": 2,
+   "1": 2
+  }
+ },
+ "actions": {
+  "drop": {
+   "parameters": [
+    "?obj",
+    "?room",
+    "?gripper"
+   ],
+   "requires": [
+    {
+     "predicate": "carry",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?gripper"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       null
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room",
+       "?"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "carry",
+     "state": "sort3_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper",
+       "?obj"
+      ],
+      [
+       "?obj",
+       "?gripper"
+      ]
+     ],
+     "status": "不確定",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "free",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 7
+    },
+    {
+     "predicate": "gripper",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 7
+    },
+    {
+     "predicate": "room",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 7
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room",
+       "?gripper"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort3_state0",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper",
+       "?room"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "carry",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?gripper"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       null
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room",
+       "?"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "carry",
+     "state": "sort3_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper",
+       "?obj"
+      ],
+      [
+       "?obj",
+       "?gripper"
+      ]
+     ],
+     "status": "不確定",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?room"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?gripper"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "free",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "free",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?room"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "gripper",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "gripper",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?room"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "room",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "room",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?gripper"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "move": {
+   "parameters": [
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       null
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state1",
+     "state": "sort2_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "room",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 8
+    },
+    {
+     "predicate": "room",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 8
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort2_state1",
+     "state": "sort2_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       null
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       null
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state1",
+     "state": "sort2_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "free",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "free",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "gripper",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "gripper",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "pick": {
+   "parameters": [
+    "?obj",
+    "?room",
+    "?gripper"
+   ],
+   "requires": [
+    {
+     "predicate": "ball",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room",
+       "?gripper"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort3_state0",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper",
+       "?room"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "free",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 7
+    },
+    {
+     "predicate": "gripper",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 7
+    },
+    {
+     "predicate": "room",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 7
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "carry",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?gripper"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       null
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room",
+       "?"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "carry",
+     "state": "sort3_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper",
+       "?obj"
+      ],
+      [
+       "?obj",
+       "?gripper"
+      ]
+     ],
+     "status": "不確定",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "ball",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?room",
+       "?gripper"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort3_state0",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?gripper",
+       "?room"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?room"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "at-robby",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?gripper"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "free",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "free",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?room"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "gripper",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "gripper",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?room"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "room",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "room",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?gripper"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 0,
+ "goal_predicates_treated_dynamic": [
+  "at"
+ ],
+ "plan_ids": {
+  "S1": "all_p00",
+  "S2": "all_p01",
+  "F1": "all_p07",
+  "F2": "all_p13"
+ }
+}

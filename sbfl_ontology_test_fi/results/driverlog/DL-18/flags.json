@@ -1,0 +1,10 @@
+[
+ {
+  "assertion_id": "DISEMBARK-TRUCK.precondition[2]",
+  "literal": "(truck ?loc)",
+  "rules": {
+   "階層": "truck 的第 1 格只能放 第2類(?truck)，這裡放了 第3類(?loc/?loc-from/?loc-to)"
+  },
+  "改過的動到固定的事": false
+ }
+]

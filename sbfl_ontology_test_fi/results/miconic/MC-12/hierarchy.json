@@ -1,0 +1,78 @@
+{
+ "describe": [
+  "- 第1類(?f/?f1/?f2)、第2類(?p)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第1類(?f/?f1/?f2)　共同的勾：above 第1格、above 第2格、destin 第2格、floor 第1格、lift-at 第1格、origin 第2格　；上一層：第1類(?f/?f1/?f2)、第2類(?p)",
+  "- 第2類(?p)　共同的勾：boarded 第1格、destin 第1格、origin 第1格、passenger 第1格、served 第1格　；上一層：第1類(?f/?f1/?f2)、第2類(?p)",
+  "- 「是一種」：第1類(?f/?f1/?f2) 裡有 4/11 個是 lift-at → lift-at 是一種 第1類(?f/?f1/?f2)"
+ ],
+ "allowed": {
+  "above/1": [
+   1
+  ],
+  "above/2": [
+   1
+  ],
+  "boarded/1": [
+   2
+  ],
+  "destin/1": [
+   2
+  ],
+  "destin/2": [
+   1
+  ],
+  "floor/1": [
+   1
+  ],
+  "lift-at/1": [
+   1
+  ],
+  "origin/1": [
+   2
+  ],
+  "origin/2": [
+   1
+  ],
+  "passenger/1": [
+   2
+  ],
+  "served/1": [
+   2
+  ]
+ },
+ "maybe": {
+  "above/1": [
+   1
+  ],
+  "above/2": [
+   1
+  ],
+  "boarded/1": [
+   1
+  ],
+  "destin/1": [
+   1
+  ],
+  "destin/2": [
+   1
+  ],
+  "floor/1": [
+   1
+  ],
+  "lift-at/1": [
+   1
+  ],
+  "origin/1": [
+   1
+  ],
+  "origin/2": [
+   1
+  ],
+  "passenger/1": [
+   1
+  ],
+  "served/1": [
+   1
+  ]
+ }
+}

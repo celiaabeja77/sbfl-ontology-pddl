@@ -1,0 +1,1595 @@
+{
+ "case_result": {
+  "case": "H49",
+  "type": "新增",
+  "fault": "UNLOAD-AIRPLANE :effect: None -> (not (AIRPLANE ?airplane))",
+  "gold": "UNLOAD-AIRPLANE.effect[3]",
+  "gold_matches_sbfl_summary": true,
+  "sbfl": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 24,
+   "expected": 12.5,
+   "onto_score": 0,
+   "top_group_size": 24,
+   "in_top_group": true,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[1]",
+    "LOAD-AIRPLANE.precondition[2]",
+    "LOAD-AIRPLANE.precondition[3]",
+    "LOAD-AIRPLANE.precondition[4]",
+    "LOAD-AIRPLANE.precondition[5]",
+    "LOAD-AIRPLANE.effect[1]",
+    "LOAD-AIRPLANE.effect[2]",
+    "UNLOAD-AIRPLANE.precondition[1]",
+    "UNLOAD-AIRPLANE.precondition[2]",
+    "UNLOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[4]",
+    "UNLOAD-AIRPLANE.precondition[5]",
+    "UNLOAD-AIRPLANE.effect[1]",
+    "UNLOAD-AIRPLANE.effect[2]",
+    "UNLOAD-AIRPLANE.effect[3]",
+    "FLY-AIRPLANE.precondition[1]",
+    "FLY-AIRPLANE.precondition[2]",
+    "FLY-AIRPLANE.precondition[3]",
+    "FLY-AIRPLANE.precondition[4]",
+    "FLY-AIRPLANE.effect[1]",
+    "FLY-AIRPLANE.effect[2]",
+    "LOAD-AIRPLANE.add_effect_slot",
+    "UNLOAD-AIRPLANE.add_effect_slot",
+    "FLY-AIRPLANE.add_effect_slot"
+   ]
+  },
+  "base_r14": {
+   "in_candidates": true,
+   "best": 3,
+   "worst": 24,
+   "expected": 13.5,
+   "onto_score": 0,
+   "top_group_size": 2,
+   "in_top_group": false,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[3]"
+   ]
+  },
+  "base": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 3,
+   "expected": 2.0,
+   "onto_score": 4,
+   "top_group_size": 3,
+   "in_top_group": true,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.effect[3]"
+   ]
+  },
+  "llmA": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 3,
+   "expected": 2.0,
+   "onto_score": 4,
+   "top_group_size": 3,
+   "in_top_group": true,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.effect[3]"
+   ]
+  },
+  "llmB": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 1,
+   "expected": 1.0,
+   "onto_score": 4,
+   "top_group_size": 1,
+   "in_top_group": true,
+   "top_candidates": [
+    "UNLOAD-AIRPLANE.effect[3]"
+   ]
+  },
+  "llmAB": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 1,
+   "expected": 1.0,
+   "onto_score": 4,
+   "top_group_size": 1,
+   "in_top_group": true,
+   "top_candidates": [
+    "UNLOAD-AIRPLANE.effect[3]"
+   ]
+  },
+  "llmA_anon": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 3,
+   "expected": 2.0,
+   "onto_score": 4,
+   "top_group_size": 3,
+   "in_top_group": true,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.effect[3]"
+   ]
+  },
+  "llmB_anon": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 24,
+   "expected": 12.5,
+   "onto_score": 0,
+   "top_group_size": 24,
+   "in_top_group": true,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[1]",
+    "LOAD-AIRPLANE.precondition[2]",
+    "LOAD-AIRPLANE.precondition[3]",
+    "LOAD-AIRPLANE.precondition[4]",
+    "LOAD-AIRPLANE.precondition[5]",
+    "LOAD-AIRPLANE.effect[1]",
+    "LOAD-AIRPLANE.effect[2]",
+    "UNLOAD-AIRPLANE.precondition[1]",
+    "UNLOAD-AIRPLANE.precondition[2]",
+    "UNLOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[4]",
+    "UNLOAD-AIRPLANE.precondition[5]",
+    "UNLOAD-AIRPLANE.effect[1]",
+    "UNLOAD-AIRPLANE.effect[2]",
+    "UNLOAD-AIRPLANE.effect[3]",
+    "FLY-AIRPLANE.precondition[1]",
+    "FLY-AIRPLANE.precondition[2]",
+    "FLY-AIRPLANE.precondition[3]",
+    "FLY-AIRPLANE.precondition[4]",
+    "FLY-AIRPLANE.effect[1]",
+    "FLY-AIRPLANE.effect[2]",
+    "LOAD-AIRPLANE.add_effect_slot",
+    "UNLOAD-AIRPLANE.add_effect_slot",
+    "FLY-AIRPLANE.add_effect_slot"
+   ]
+  },
+  "llmAB_anon": {
+   "in_candidates": true,
+   "best": 1,
+   "worst": 24,
+   "expected": 12.5,
+   "onto_score": 0,
+   "top_group_size": 24,
+   "in_top_group": true,
+   "top_candidates": [
+    "LOAD-AIRPLANE.precondition[1]",
+    "LOAD-AIRPLANE.precondition[2]",
+    "LOAD-AIRPLANE.precondition[3]",
+    "LOAD-AIRPLANE.precondition[4]",
+    "LOAD-AIRPLANE.precondition[5]",
+    "LOAD-AIRPLANE.effect[1]",
+    "LOAD-AIRPLANE.effect[2]",
+    "UNLOAD-AIRPLANE.precondition[1]",
+    "UNLOAD-AIRPLANE.precondition[2]",
+    "UNLOAD-AIRPLANE.precondition[3]",
+    "UNLOAD-AIRPLANE.precondition[4]",
+    "UNLOAD-AIRPLANE.precondition[5]",
+    "UNLOAD-AIRPLANE.effect[1]",
+    "UNLOAD-AIRPLANE.effect[2]",
+    "UNLOAD-AIRPLANE.effect[3]",
+    "FLY-AIRPLANE.precondition[1]",
+    "FLY-AIRPLANE.precondition[2]",
+    "FLY-AIRPLANE.precondition[3]",
+    "FLY-AIRPLANE.precondition[4]",
+    "FLY-AIRPLANE.effect[1]",
+    "FLY-AIRPLANE.effect[2]",
+    "LOAD-AIRPLANE.add_effect_slot",
+    "UNLOAD-AIRPLANE.add_effect_slot",
+    "FLY-AIRPLANE.add_effect_slot"
+   ]
+  }
+ },
+ "ontology_quality": {
+  "base": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 19,
+     "tp": 11,
+     "gold": 21,
+     "gold_found": 11,
+     "precision": 0.5789473684210527,
+     "recall": 0.5238095238095238
+    },
+    "all": {
+     "learned": 52,
+     "tp": 25,
+     "gold": 43,
+     "gold_found": 25,
+     "precision": 0.4807692307692308,
+     "recall": 0.5813953488372093
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 0,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   }
+  },
+  "llmA": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 19,
+     "tp": 11,
+     "gold": 21,
+     "gold_found": 11,
+     "precision": 0.5789473684210527,
+     "recall": 0.5238095238095238
+    },
+    "all": {
+     "learned": 52,
+     "tp": 25,
+     "gold": 43,
+     "gold_found": 25,
+     "precision": 0.4807692307692308,
+     "recall": 0.5813953488372093
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 5,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   }
+  },
+  "llmA_anon": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 19,
+     "tp": 11,
+     "gold": 21,
+     "gold_found": 11,
+     "precision": 0.5789473684210527,
+     "recall": 0.5238095238095238
+    },
+    "all": {
+     "learned": 52,
+     "tp": 25,
+     "gold": 43,
+     "gold_found": 25,
+     "precision": 0.4807692307692308,
+     "recall": 0.5813953488372093
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 5,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   }
+  },
+  "llmB": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 13,
+     "tp": 9,
+     "gold": 21,
+     "gold_found": 9,
+     "precision": 0.6923076923076923,
+     "recall": 0.42857142857142855
+    },
+    "all": {
+     "learned": 46,
+     "tp": 23,
+     "gold": 43,
+     "gold_found": 23,
+     "precision": 0.5,
+     "recall": 0.5348837209302325
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 0,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   },
+   "drop": {
+    "static": 11,
+    "static_absent_in_correct": 4,
+    "dropped": 6,
+    "dropped_absent_in_correct": 4,
+    "wrong_drops": [
+     "fly-airplane (airport ?loc-from)",
+     "fly-airplane (airport ?loc-to)"
+    ],
+    "right_drops": [
+     "drive-truck (airport ?loc-from)",
+     "load-airplane (airport ?loc)",
+     "load-truck (airport ?loc)",
+     "unload-airplane (airport ?loc)"
+    ],
+    "kept_but_absent": []
+   }
+  },
+  "llmB_anon": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 12,
+     "tp": 8,
+     "gold": 21,
+     "gold_found": 8,
+     "precision": 0.6666666666666666,
+     "recall": 0.38095238095238093
+    },
+    "all": {
+     "learned": 45,
+     "tp": 22,
+     "gold": 43,
+     "gold_found": 22,
+     "precision": 0.4888888888888889,
+     "recall": 0.5116279069767442
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 0,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   },
+   "drop": {
+    "static": 11,
+    "static_absent_in_correct": 4,
+    "dropped": 7,
+    "dropped_absent_in_correct": 4,
+    "wrong_drops": [
+     "drive-truck (in-city ?loc-from ?city)",
+     "drive-truck (in-city ?loc-to ?city)",
+     "unload-airplane (airplane ?airplane)"
+    ],
+    "right_drops": [
+     "drive-truck (airport ?loc-from)",
+     "load-airplane (airport ?loc)",
+     "load-truck (airport ?loc)",
+     "unload-airplane (airport ?loc)"
+    ],
+    "kept_but_absent": []
+   }
+  },
+  "llmAB": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 13,
+     "tp": 9,
+     "gold": 21,
+     "gold_found": 9,
+     "precision": 0.6923076923076923,
+     "recall": 0.42857142857142855
+    },
+    "all": {
+     "learned": 46,
+     "tp": 23,
+     "gold": 43,
+     "gold_found": 23,
+     "precision": 0.5,
+     "recall": 0.5348837209302325
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 5,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   },
+   "drop": {
+    "static": 11,
+    "static_absent_in_correct": 4,
+    "dropped": 6,
+    "dropped_absent_in_correct": 4,
+    "wrong_drops": [
+     "fly-airplane (airport ?loc-from)",
+     "fly-airplane (airport ?loc-to)"
+    ],
+    "right_drops": [
+     "drive-truck (airport ?loc-from)",
+     "load-airplane (airport ?loc)",
+     "load-truck (airport ?loc)",
+     "unload-airplane (airport ?loc)"
+    ],
+    "kept_but_absent": []
+   }
+  },
+  "llmAB_anon": {
+   "A": {
+    "dynamic": {
+     "learned": 33,
+     "tp": 14,
+     "gold": 22,
+     "gold_found": 14,
+     "precision": 0.42424242424242425,
+     "recall": 0.6363636363636364
+    },
+    "static": {
+     "learned": 12,
+     "tp": 8,
+     "gold": 21,
+     "gold_found": 8,
+     "precision": 0.6666666666666666,
+     "recall": 0.38095238095238093
+    },
+    "all": {
+     "learned": 45,
+     "tp": 22,
+     "gold": 43,
+     "gold_found": 22,
+     "precision": 0.4888888888888889,
+     "recall": 0.5116279069767442
+    }
+   },
+   "naming": {
+    "states": 18,
+    "named_certain": 13,
+    "uncertain": 0,
+    "unnamed": 5,
+    "certain_correct": 4,
+    "uncertain_has_correct_order": 0,
+    "llm_named": 0,
+    "llm_correct": 0,
+    "llm_by_confidence": {},
+    "unnamed_llm_no_predicate": 5,
+    "unnamed_llm_rejected": 0,
+    "details": [
+     {
+      "state": "sort1_state0",
+      "name": "obj",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort1_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state2",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state3",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort1_state4",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort2_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort3_state0",
+      "name": "at",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort3_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort4_state0",
+      "name": "truck",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       true
+      ]
+     },
+     {
+      "state": "sort4_state2",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort4_state3",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort5_state0",
+      "name": "location",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state1",
+      "name": "in",
+      "status": "已命名",
+      "method": "刪去法",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort5_state2",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     },
+     {
+      "state": "sort6_state0",
+      "name": "city",
+      "status": "已命名",
+      "method": "投票",
+      "perm_correct": [
+       false
+      ]
+     },
+     {
+      "state": "sort6_state1",
+      "name": null,
+      "status": "未命名",
+      "method": null
+     }
+    ]
+   },
+   "drop": {
+    "static": 11,
+    "static_absent_in_correct": 4,
+    "dropped": 7,
+    "dropped_absent_in_correct": 4,
+    "wrong_drops": [
+     "drive-truck (in-city ?loc-from ?city)",
+     "drive-truck (in-city ?loc-to ?city)",
+     "unload-airplane (airplane ?airplane)"
+    ],
+    "right_drops": [
+     "drive-truck (airport ?loc-from)",
+     "load-airplane (airport ?loc)",
+     "load-truck (airport ?loc)",
+     "unload-airplane (airport ?loc)"
+    ],
+    "kept_but_absent": []
+   }
+  }
+ }
+}

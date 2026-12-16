@@ -1,0 +1,15 @@
+assertion_id,action,literal,ochiai,位置錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank
+climb.precondition[1],climb,(isHill ?to),1.0,0,0,0,1,7,4.0
+climb.precondition[2],climb,(at ?from),1.0,0,0,0,1,7,4.0
+climb.precondition[3],climb,(adjacent ?from ?to),1.0,0,0,0,1,7,4.0
+climb.effect[1],climb,(ishill ?to),1.0,0,0,0,1,7,4.0
+climb.effect[2],climb,(not (at ?from)),1.0,0,0,0,1,7,4.0
+climb.add_effect_slot,climb,⊥,1.0,0,0,0,1,7,4.0
+climb.precondition[4],climb,(not (isWater ?from)),1.0,0,0,0,1,7,4.0
+walk.precondition[2],walk,(at ?from),0.7071067811865475,0,0,0,8,14,11.0
+walk.precondition[3],walk,(adjacent ?from ?to),0.7071067811865475,0,0,0,8,14,11.0
+walk.effect[1],walk,(at ?to),0.7071067811865475,0,0,0,8,14,11.0
+walk.effect[2],walk,(not (at ?from)),0.7071067811865475,0,0,0,8,14,11.0
+walk.add_effect_slot,walk,⊥,0.7071067811865475,0,0,0,8,14,11.0
+walk.precondition[1],walk,(not (isHill ?to)),0.7071067811865475,0,0,0,8,14,11.0
+walk.precondition[4],walk,(not (isWater ?from)),0.7071067811865475,0,0,0,8,14,11.0

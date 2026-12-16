@@ -1,0 +1,94 @@
+{
+ "key": "7774a1e4e5528498f9a214ce3440ab58f8a4113ad425548dcc5a24d2f942d4d4",
+ "case": "H32",
+ "task": "B",
+ "unit": "fly-airplane",
+ "anonymized": false,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (airplane ?airplane)\n  (airport ?airport)\n  (at ?obj ?loc)\n  (city ?city)\n  (in ?obj1 ?obj2)\n  (in-city ?obj ?city)\n  (location ?loc)\n  (obj ?obj)\n  (truck ?truck)\nActions:\n  (drive-truck ?truck ?loc-from ?loc-to ?city)\n  (fly-airplane ?airplane ?loc-from ?loc-to)\n  (load-airplane ?obj ?airplane ?loc)\n  (load-truck ?obj ?truck ?loc)\n  (unload-airplane ?obj ?airplane ?loc)\n  (unload-truck ?obj ?truck ?loc)\n\n## Example plans\nPlan 1:\n  1. (load-airplane p1 a1 l10)\n  2. (fly-airplane a1 l10 l00)\n  3. (unload-airplane p1 a1 l00)\n  4. (fly-airplane a4 l20 l10)\n  5. (load-airplane p0 a4 l10)\n  6. (fly-airplane a4 l10 l20)\n  7. (unload-airplane p0 a4 l20)\nPlan 2:\n  1. (load-airplane p4 a5 l20)\n  2. (fly-airplane a5 l20 l10)\n  3. (unload-airplane p4 a5 l10)\n  4. (load-airplane p2 a5 l10)\n  5. (load-airplane p1 a5 l10)\n  6. (fly-airplane a5 l10 l50)\n  7. (unload-airplane p2 a5 l50)\n  8. (unload-airplane p1 a5 l50)\n  9. (load-airplane p3 a3 l30)\n  10. (fly-airplane a3 l30 l50)\n  11. (unload-airplane p3 a3 l50)\n  12. (load-airplane p0 a2 l30)\n  13. (fly-airplane a2 l30 l40)\n  14. (unload-airplane p0 a2 l40)\nPlan 3:\n  1. (drive-truck t1 l10 l11 c1)\n  2. (load-truck p2 t1 l11)\n  3. (drive-truck t1 l11 l10 c1)\n  4. (load-truck p4 t1 l10)\n  5. (unload-truck p2 t1 l10)\n  6. (drive-truck t0 l00 l01 c0)\n  7. (load-truck p5 t0 l01)\n  8. (drive-truck t0 l01 l00 c0)\n  9. (unload-truck p5 t0 l00)\n  10. (load-airplane p0 a5 l10)\n  11. (fly-airplane a5 l10 l00)\n  12. (unload-airplane p0 a5 l00)\n  13. (load-truck p0 t0 l00)\n  14. (drive-truck t0 l00 l02 c0)\n  15. (load-truck p1 t0 l02)\n  16. (unload-truck p0 t0 l02)\n  17. (drive-truck t0 l02 l00 c0)\n  18. (unload-truck p1 t0 l00)\n  19. (load-airplane p1 a5 l00)\n  20. (fly-airplane a5 l00 l10)\n  21. (unload-airplane p1 a5 l10)\n  22. (load-truck p1 t1 l10)\n  23. (drive-truck t1 l10 l12 c1)\n  24. (unload-truck p4 t1 l12)\n  25. (unload-truck p1 t1 l12)\nPlan 4:\n  1. (drive-truck t3 l32 l30 c3)\n  2. (drive-truck t2 l22 l21 c2)\n  3. (load-truck p1 t2 l21)\n  4. (drive-truck t2 l21 l20 c2)\n  5. (unload-truck p1 t2 l20)\n  6. (drive-truck t1 l12 l11 c1)\n  7. (load-truck p3 t1 l11)\n  8. (drive-truck t1 l11 l10 c1)\n  9. (unload-truck p3 t1 l10)\n  10. (drive-truck t0 l01 l00 c0)\n  11. (load-airplane p1 a8 l20)\n  12. (fly-airplane a8 l20 l30)\n  13. (unload-airplane p1 a8 l30)\n  14. (load-truck p1 t3 l30)\n  15. (load-airplane p3 a7 l10)\n  16. (fly-airplane a7 l10 l30)\n  17. (unload-airplane p3 a7 l30)\n  18. (load-truck p3 t3 l30)\n  19. (drive-truck t3 l30 l32 c3)\n  20. (unload-truck p3 t3 l32)\n  21. (unload-truck p1 t3 l32)\n  22. (load-airplane p2 a5 l00)\n  23. (fly-airplane a5 l00 l10)\n  24. (unload-airplane p2 a5 l10)\n  25. (load-airplane p0 a2 l20)\n  26. (fly-airplane a2 l20 l00)\n  27. (unload-airplane p0 a2 l00)\n  28. (load-truck p0 t0 l00)\n  29. (drive-truck t0 l00 l02 c0)\n  30. (unload-truck p0 t0 l02)\n\n## Action (fly-airplane ?airplane ?loc-from ?loc-to)\nExecutions of fly-airplane across the 4 plans (13):\n  plan 1, step 2: (fly-airplane a1 l10 l00)\n  plan 1, step 4: (fly-airplane a4 l20 l10)\n  plan 1, step 6: (fly-airplane a4 l10 l20)\n  plan 2, step 2: (fly-airplane a5 l20 l10)\n  plan 2, step 6: (fly-airplane a5 l10 l50)\n  plan 2, step 10: (fly-airplane a3 l30 l50)\n  plan 2, step 13: (fly-airplane a2 l30 l40)\n  plan 3, step 11: (fly-airplane a5 l10 l00)\n  plan 3, step 20: (fly-airplane a5 l00 l10)\n  plan 4, step 12: (fly-airplane a8 l20 l30)\n  plan 4, step 16: (fly-airplane a7 l10 l30)\n  plan 4, step 23: (fly-airplane a5 l00 l10)\n  plan 4, step 26: (fly-airplane a2 l20 l00)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (at ?airplane ?loc-to)\n  deletes (at ?airplane ?loc-from)\n  requires (at ?airplane ?loc-from)\n  requires (location ?loc-from)\n  requires (location ?loc-to)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of fly-airplane listed above, as a fact of the initial state of that plan:\n  (airplane ?airplane)   held for 13 of 13 execution(s), 4 plan(s)\n  (airport ?loc-from)   held for 13 of 13 execution(s), 4 plan(s)\n  (airport ?loc-to)   held for 13 of 13 execution(s), 4 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"fly-airplane\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"fly-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action is specifically defined for airplanes, so the object must be an airplane to perform a flight.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While flights in these examples occur between airports, the general capability of flying does not strictly require both endpoints to be airports (e.g., landing at a non-airport location or taking off from one), making this too restrictive for the action definition itself.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-to)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to the departure condition, requiring the destination to be an airport is a constraint of these specific scenarios rather than a fundamental requirement for any airplane flight action.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "fly-airplane",
+  "decisions": [
+   {
+    "literal": "(airplane ?airplane)",
+    "verdict": "keep",
+    "rationale": "The action is specifically defined for airplanes, so the object must be an airplane to perform a flight."
+   },
+   {
+    "literal": "(airport ?loc-from)",
+    "verdict": "drop",
+    "rationale": "While flights in these examples occur between airports, the general capability of flying does not strictly require both endpoints to be airports (e.g., landing at a non-airport location or taking off from one), making this too restrictive for the action definition itself."
+   },
+   {
+    "literal": "(airport ?loc-to)",
+    "verdict": "drop",
+    "rationale": "Similar to the departure condition, requiring the destination to be an airport is a constraint of these specific scenarios rather than a fundamental requirement for any airplane flight action."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 19.338,
+ "timestamp": "2026-12-03T19:02:35+00:00",
+ "ollama_stats": {
+  "total_duration": 19336641869,
+  "load_duration": 249511519,
+  "prompt_eval_count": 2311,
+  "eval_count": 225,
+  "eval_duration": 17809421000,
+  "done_reason": "stop"
+ }
+}

@@ -1,0 +1,43 @@
+case_id,assertion_id,action,section,component_type,literal,ef,ep,total_failure_traces,ochiai,best_rank,worst_rank,average_rank,tie_group_size
+depot-11,drive.precondition[1],drive,precondition,precondition_positive,(at ?x ?y),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drive.effect[1],drive,effect,delete_effect,(not (at ?x ?y)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drive.effect[2],drive,effect,add_effect,(at ?x ?z),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.precondition[1],lift,precondition,precondition_positive,(at ?x ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.precondition[2],lift,precondition,precondition_positive,(available ?x),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.precondition[3],lift,precondition,precondition_positive,(at ?y ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.precondition[4],lift,precondition,precondition_positive,(on ?y ?z),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.precondition[5],lift,precondition,precondition_positive,(clear ?y),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.effect[1],lift,effect,delete_effect,(not (at ?y ?p)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.effect[2],lift,effect,add_effect,(lifting ?x ?y),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.effect[3],lift,effect,delete_effect,(not (at ?z ?p)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.effect[4],lift,effect,delete_effect,(not (available ?x)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.effect[5],lift,effect,add_effect,(clear ?z),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.effect[6],lift,effect,delete_effect,(not (on ?y ?z)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drop.precondition[1],drop,precondition,precondition_positive,(at ?x ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drop.precondition[2],drop,precondition,precondition_positive,(at ?z ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drop.precondition[3],drop,precondition,precondition_positive,(clear ?z),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drop.precondition[4],drop,precondition,precondition_positive,(lifting ?x ?y),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.precondition[1],load,precondition,precondition_positive,(at ?x ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.precondition[2],load,precondition,precondition_positive,(at ?z ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.precondition[3],load,precondition,precondition_positive,(lifting ?x ?y),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.effect[1],load,effect,delete_effect,(not (lifting ?x ?y)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.effect[2],load,effect,add_effect,(in ?y ?z),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.effect[3],load,effect,add_effect,(available ?x),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.precondition[1],unload,precondition,precondition_positive,(at ?x ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.precondition[2],unload,precondition,precondition_positive,(at ?z ?p),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.precondition[3],unload,precondition,precondition_positive,(available ?x),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.precondition[4],unload,precondition,precondition_positive,(in ?y ?z),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.effect[1],unload,effect,delete_effect,(not (in ?y ?z)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.effect[2],unload,effect,delete_effect,(not (available ?x)),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.effect[3],unload,effect,add_effect,(lifting ?x ?y),2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drive.add_effect_slot,drive,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,lift.add_effect_slot,lift,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,load.add_effect_slot,load,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,unload.add_effect_slot,unload,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,35,18.0,35
+depot-11,drop.effect[1],drop,effect,add_effect,(available ?x),0,2,2,0.0,36,42,39.0,7
+depot-11,drop.effect[2],drop,effect,delete_effect,(not (lifting ?x ?y)),0,2,2,0.0,36,42,39.0,7
+depot-11,drop.effect[3],drop,effect,add_effect,(at ?y ?p),0,2,2,0.0,36,42,39.0,7
+depot-11,drop.effect[4],drop,effect,delete_effect,(not (clear ?z)),0,2,2,0.0,36,42,39.0,7
+depot-11,drop.effect[5],drop,effect,add_effect,(clear ?y),0,2,2,0.0,36,42,39.0,7
+depot-11,drop.effect[6],drop,effect,add_effect,(on ?y ?z),0,2,2,0.0,36,42,39.0,7
+depot-11,drop.add_effect_slot,drop,effect,add_effect_slot,⊥,0,2,2,0.0,36,42,39.0,7

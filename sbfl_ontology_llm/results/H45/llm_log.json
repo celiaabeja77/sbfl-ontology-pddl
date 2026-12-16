@@ -1,0 +1,559 @@
+{
+ "case": "H45",
+ "anonymized": false,
+ "anon_seed": null,
+ "model": "qwen3.5:27b",
+ "A": [
+  {
+   "unit": "sort3_state0",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": "投票平手",
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": [
+     "airport",
+     "location"
+    ],
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 5,
+    "n_occurrences": 124
+   },
+   "cache_file": "H45_A_sort3_state0_061b7bc9e9cf.json",
+   "from_cache": false,
+   "elapsed_seconds": 12.793,
+   "raw_output": "{\n  \"state_id\": \"sort3_state0\",\n  \"decision\": \"name\",\n  \"predicate\": \"airport\",\n  \"arg_order\": [0],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table shows that (airport x0) is known true in all observed instances and never false, whereas other predicates like 'location' are also true but less specific to the domain's semantic distinction between airports and cities. The examples consistently show objects of kind 3 being locations where airplanes fly or trucks drive from/to within a city context, specifically identified as airports.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state0",
+    "decision": "name",
+    "predicate": "airport",
+    "arg_order": [
+     0
+    ],
+    "confidence": "high",
+    "rationale": "The vote table shows that (airport x0) is known true in all observed instances and never false, whereas other predicates like 'location' are also true but less specific to the domain's semantic distinction between airports and cities. The examples consistently show objects of kind 3 being locations where airplanes fly or trucks drive from/to within a city context, specifically identified as airports."
+   },
+   "parsed_predicate_original": "airport",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "name",
+   "adopted": true
+  },
+  {
+   "unit": "sort3_state1",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 3,
+    "arity_needed": 4,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 5,
+    "n_occurrences": 16
+   },
+   "cache_file": "H45_A_sort3_state1_cbe923c1cdfa.json",
+   "from_cache": false,
+   "elapsed_seconds": 14.026,
+   "raw_output": "{\n  \"state_id\": \"sort3_state1\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The state sort3_state1 describes a location (Kind 3) that is the destination of an incoming truck drive or the origin of an outgoing one. The provided instances show no unary predicate from the vocabulary (like 'airport' or 'city') consistently true for these specific locations across all occurrences, as some are airports and others appear to be generic city locations without a shared distinguishing property in the known facts.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state1",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The state sort3_state1 describes a location (Kind 3) that is the destination of an incoming truck drive or the origin of an outgoing one. The provided instances show no unary predicate from the vocabulary (like 'airport' or 'city') consistently true for these specific locations across all occurrences, as some are airports and others appear to be generic city locations without a shared distinguishing property in the known facts."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort5_state0",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 2,
+    "arity_needed": 3,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 3,
+    "n_occurrences": 16
+   },
+   "cache_file": "H45_A_sort5_state0_4bfb4300d7d7.json",
+   "from_cache": false,
+   "elapsed_seconds": 13.221,
+   "raw_output": "{\n  \"state_id\": \"sort5_state0\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The tracked object (x0) is of kind 'city' and the state variables include a location (x1) and a truck (x2). The only unary predicate for cities in the vocabulary is '(city ?city)', which does not take arguments x1 or x2. No binary or ternary predicates exist in the provided vocabulary that relate a city to both a specific location and a truck simultaneously, nor do any existing predicates match the required argument structure [0] (unary) while being consistent with all instances without contradiction.\"\n}",
+   "parsed": {
+    "state_id": "sort5_state0",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The tracked object (x0) is of kind 'city' and the state variables include a location (x1) and a truck (x2). The only unary predicate for cities in the vocabulary is '(city ?city)', which does not take arguments x1 or x2. No binary or ternary predicates exist in the provided vocabulary that relate a city to both a specific location and a truck simultaneously, nor do any existing predicates match the required argument structure [0] (unary) while being consistent with all instances without contradiction."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  }
+ ],
+ "B": [
+  {
+   "unit": "drive-truck",
+   "input_summary": {
+    "n_static": 6,
+    "n_executions": 8
+   },
+   "cache_file": "H45_B_drive-truck_04ae6ecb4977.json",
+   "from_cache": false,
+   "elapsed_seconds": 33.434,
+   "raw_output": "{\n  \"action\": \"drive-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(city ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly includes a city parameter, implying the truck must be driving within or between locations associated with that specific city.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-from ?city)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While true in these examples where trucks drive locally, a general domain might allow inter-city trucking without requiring the start location to be strictly inside the target city parameter.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-to ?city)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to the source condition, this restricts movement too heavily for a general domain where trucks might travel between different cities or locations not strictly bound by the single city parameter.\"\n    },\n    {\n      \"literal\": \"(location ?loc-from)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires moving from a valid location, so verifying that the source is indeed a location object is necessary for type safety and semantic correctness.\"\n    },\n    {\n      \"literal\": \"(location ?loc-to)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires moving to a valid destination, making it essential to verify that the target parameter represents an actual location object.\"\n    },\n    {\n      \"literal\": \"(truck ?truck)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This is a fundamental type constraint ensuring that only objects classified as trucks can perform this specific action.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "drive-truck",
+    "decisions": [
+     {
+      "literal": "(city ?city)",
+      "verdict": "keep",
+      "rationale": "The action signature explicitly includes a city parameter, implying the truck must be driving within or between locations associated with that specific city."
+     },
+     {
+      "literal": "(in-city ?loc-from ?city)",
+      "verdict": "drop",
+      "rationale": "While true in these examples where trucks drive locally, a general domain might allow inter-city trucking without requiring the start location to be strictly inside the target city parameter."
+     },
+     {
+      "literal": "(in-city ?loc-to ?city)",
+      "verdict": "drop",
+      "rationale": "Similar to the source condition, this restricts movement too heavily for a general domain where trucks might travel between different cities or locations not strictly bound by the single city parameter."
+     },
+     {
+      "literal": "(location ?loc-from)",
+      "verdict": "keep",
+      "rationale": "The action requires moving from a valid location, so verifying that the source is indeed a location object is necessary for type safety and semantic correctness."
+     },
+     {
+      "literal": "(location ?loc-to)",
+      "verdict": "keep",
+      "rationale": "The action requires moving to a valid destination, making it essential to verify that the target parameter represents an actual location object."
+     },
+     {
+      "literal": "(truck ?truck)",
+      "verdict": "keep",
+      "rationale": "This is a fundamental type constraint ensuring that only objects classified as trucks can perform this specific action."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(city ?city)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature explicitly includes a city parameter, implying the truck must be driving within or between locations associated with that specific city.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(in-city ?loc-from ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While true in these examples where trucks drive locally, a general domain might allow inter-city trucking without requiring the start location to be strictly inside the target city parameter.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(in-city ?loc-to ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to the source condition, this restricts movement too heavily for a general domain where trucks might travel between different cities or locations not strictly bound by the single city parameter.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc-from)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires moving from a valid location, so verifying that the source is indeed a location object is necessary for type safety and semantic correctness.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(location ?loc-to)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires moving to a valid destination, making it essential to verify that the target parameter represents an actual location object.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "This is a fundamental type constraint ensuring that only objects classified as trucks can perform this specific action.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "fly-airplane",
+   "input_summary": {
+    "n_static": 5,
+    "n_executions": 10
+   },
+   "cache_file": "H45_B_fly-airplane_1faf212a7f15.json",
+   "from_cache": false,
+   "elapsed_seconds": 27.342,
+   "raw_output": "{\n  \"action\": \"fly-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action is specifically defined for airplanes, so the object must be an airplane to perform this operation.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airports are locations where planes fly from in these examples, the action signature only requires a location type, and flights could theoretically occur between other types of airfields not strictly classified as 'airports' in this specific domain logic.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-to)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to the departure location, requiring the destination to be an airport is likely a coincidence of the examples rather than a fundamental constraint on where an airplane can fly.\"\n    },\n    {\n      \"literal\": \"(location ?loc-from)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires moving from a valid location, making this type check necessary for domain consistency.\"\n    },\n    {\n      \"literal\": \"(location ?loc-to)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires flying to a valid destination, so the target must be of type location.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "fly-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action is specifically defined for airplanes, so the object must be an airplane to perform this operation."
+     },
+     {
+      "literal": "(airport ?loc-from)",
+      "verdict": "drop",
+      "rationale": "While airports are locations where planes fly from in these examples, the action signature only requires a location type, and flights could theoretically occur between other types of airfields not strictly classified as 'airports' in this specific domain logic."
+     },
+     {
+      "literal": "(airport ?loc-to)",
+      "verdict": "drop",
+      "rationale": "Similar to the departure location, requiring the destination to be an airport is likely a coincidence of the examples rather than a fundamental constraint on where an airplane can fly."
+     },
+     {
+      "literal": "(location ?loc-from)",
+      "verdict": "keep",
+      "rationale": "The action requires moving from a valid location, making this type check necessary for domain consistency."
+     },
+     {
+      "literal": "(location ?loc-to)",
+      "verdict": "keep",
+      "rationale": "The action requires flying to a valid destination, so the target must be of type location."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action is specifically defined for airplanes, so the object must be an airplane to perform this operation.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airports are locations where planes fly from in these examples, the action signature only requires a location type, and flights could theoretically occur between other types of airfields not strictly classified as 'airports' in this specific domain logic.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to the departure location, requiring the destination to be an airport is likely a coincidence of the examples rather than a fundamental constraint on where an airplane can fly.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc-from)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires moving from a valid location, making this type check necessary for domain consistency.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(location ?loc-to)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires flying to a valid destination, so the target must be of type location.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "load-airplane",
+   "input_summary": {
+    "n_static": 4,
+    "n_executions": 10
+   },
+   "cache_file": "H45_B_load-airplane_b2c414a5e6c2.json",
+   "from_cache": false,
+   "elapsed_seconds": 24.245,
+   "raw_output": "{\n  \"action\": \"load-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly requires the second argument to be an airplane, making this a necessary type constraint.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically load at airports in these examples, the fundamental requirement for loading is simply that the object and vehicle are co-located at some valid location, not specifically an airport.\"\n    },\n    {\n      \"literal\": \"(location ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The existence of a location is implied by the requirement for objects to be 'at' that location; it does not need to be explicitly stated as a precondition if (at) predicates are already required.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The type of the object being loaded is implied by its presence in the domain and the 'at' predicate; it does not need to be a separate explicit precondition for the action.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "load-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action signature explicitly requires the second argument to be an airplane, making this a necessary type constraint."
+     },
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "While airplanes typically load at airports in these examples, the fundamental requirement for loading is simply that the object and vehicle are co-located at some valid location, not specifically an airport."
+     },
+     {
+      "literal": "(location ?loc)",
+      "verdict": "drop",
+      "rationale": "The existence of a location is implied by the requirement for objects to be 'at' that location; it does not need to be explicitly stated as a precondition if (at) predicates are already required."
+     },
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "drop",
+      "rationale": "The type of the object being loaded is implied by its presence in the domain and the 'at' predicate; it does not need to be a separate explicit precondition for the action."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature explicitly requires the second argument to be an airplane, making this a necessary type constraint.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airplanes typically load at airports in these examples, the fundamental requirement for loading is simply that the object and vehicle are co-located at some valid location, not specifically an airport.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The existence of a location is implied by the requirement for objects to be 'at' that location; it does not need to be explicitly stated as a precondition if (at) predicates are already required.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The type of the object being loaded is implied by its presence in the domain and the 'at' predicate; it does not need to be a separate explicit precondition for the action.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-truck",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 7
+   },
+   "cache_file": "H45_B_load-truck_194ffa011376.json",
+   "from_cache": false,
+   "elapsed_seconds": 17.241,
+   "raw_output": "{\n  \"action\": \"load-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(location ?loc)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires the truck and object to be at a specific location, which implies that the argument must satisfy the static property of being a valid location.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This is likely an auxiliary type predicate used for domain classification rather than a functional precondition required to execute the loading action itself.\"\n    },\n    {\n      \"literal\": \"(truck ?truck)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action explicitly operates on a truck, so it is necessary that the argument satisfies the static property of being a valid truck entity.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "load-truck",
+    "decisions": [
+     {
+      "literal": "(location ?loc)",
+      "verdict": "keep",
+      "rationale": "The action requires the truck and object to be at a specific location, which implies that the argument must satisfy the static property of being a valid location."
+     },
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "drop",
+      "rationale": "This is likely an auxiliary type predicate used for domain classification rather than a functional precondition required to execute the loading action itself."
+     },
+     {
+      "literal": "(truck ?truck)",
+      "verdict": "keep",
+      "rationale": "The action explicitly operates on a truck, so it is necessary that the argument satisfies the static property of being a valid truck entity."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(location ?loc)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires the truck and object to be at a specific location, which implies that the argument must satisfy the static property of being a valid location.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This is likely an auxiliary type predicate used for domain classification rather than a functional precondition required to execute the loading action itself.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action explicitly operates on a truck, so it is necessary that the argument satisfies the static property of being a valid truck entity.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "unload-airplane",
+   "input_summary": {
+    "n_static": 4,
+    "n_executions": 10
+   },
+   "cache_file": "H45_B_unload-airplane_c47001126098.json",
+   "from_cache": false,
+   "elapsed_seconds": 25.215,
+   "raw_output": "{\n  \"action\": \"unload-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action explicitly operates on an airplane, so the object must be of type airplane for the operation to make sense.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically land at airports in this domain, the action's core requirement is simply that the location exists and matches the plane's position; restricting it strictly to 'airports' might be too specific if planes can unload at other valid locations like helipads or generic landing zones defined as locations.\"\n    },\n    {\n      \"literal\": \"(location ?loc)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires a destination location to exist for the object and airplane to be situated there, making this a fundamental precondition.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This is likely a generic type constraint that is redundant given more specific predicates like 'in' which already imply the object exists; it adds no unique semantic value to the action's execution logic.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "unload-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action explicitly operates on an airplane, so the object must be of type airplane for the operation to make sense."
+     },
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "While airplanes typically land at airports in this domain, the action's core requirement is simply that the location exists and matches the plane's position; restricting it strictly to 'airports' might be too specific if planes can unload at other valid locations like helipads or generic landing zones defined as locations."
+     },
+     {
+      "literal": "(location ?loc)",
+      "verdict": "keep",
+      "rationale": "The action requires a destination location to exist for the object and airplane to be situated there, making this a fundamental precondition."
+     },
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "drop",
+      "rationale": "This is likely a generic type constraint that is redundant given more specific predicates like 'in' which already imply the object exists; it adds no unique semantic value to the action's execution logic."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action explicitly operates on an airplane, so the object must be of type airplane for the operation to make sense.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airplanes typically land at airports in this domain, the action's core requirement is simply that the location exists and matches the plane's position; restricting it strictly to 'airports' might be too specific if planes can unload at other valid locations like helipads or generic landing zones defined as locations.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires a destination location to exist for the object and airplane to be situated there, making this a fundamental precondition.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This is likely a generic type constraint that is redundant given more specific predicates like 'in' which already imply the object exists; it adds no unique semantic value to the action's execution logic.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "unload-truck",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 7
+   },
+   "cache_file": "H45_B_unload-truck_fa792a8a9190.json",
+   "from_cache": false,
+   "elapsed_seconds": 17.742,
+   "raw_output": "{\n  \"action\": \"unload-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(location ?loc)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires the truck to be at a valid location, so the target location must exist as a defined entity in the domain.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While objects are entities, this specific predicate is likely redundant given that other predicates like 'in' and 'at' already imply the object's existence in a transport context.\"\n    },\n    {\n      \"literal\": \"(truck ?truck)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The action signature explicitly declares ?truck as an argument, making this static predicate redundant for defining the preconditions of the specific execution instance.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "unload-truck",
+    "decisions": [
+     {
+      "literal": "(location ?loc)",
+      "verdict": "keep",
+      "rationale": "The action requires the truck to be at a valid location, so the target location must exist as a defined entity in the domain."
+     },
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "drop",
+      "rationale": "While objects are entities, this specific predicate is likely redundant given that other predicates like 'in' and 'at' already imply the object's existence in a transport context."
+     },
+     {
+      "literal": "(truck ?truck)",
+      "verdict": "drop",
+      "rationale": "The action signature explicitly declares ?truck as an argument, making this static predicate redundant for defining the preconditions of the specific execution instance."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(location ?loc)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires the truck to be at a valid location, so the target location must exist as a defined entity in the domain.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While objects are entities, this specific predicate is likely redundant given that other predicates like 'in' and 'at' already imply the object's existence in a transport context.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The action signature explicitly declares ?truck as an argument, making this static predicate redundant for defining the preconditions of the specific execution instance.",
+     "adopted_drop": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (pr1 ?v1)
+  (pr2 ?v1 ?v2)
+  (pr3 ?v1)
+  (pr4 ?v1)
+  (pr5 ?v1 ?v2)
+  (pr6 ?v1 ?v2)
+  (pr7 ?v1)
+  (pr8 ?v1)
+  (pr9 ?v1)
+Actions:
+  (act1 ?v1 ?v2 ?v3)
+  (act2 ?v1 ?v2 ?v3 ?v4)
+  (act3 ?v1 ?v2 ?v3)
+  (act4 ?v1 ?v2 ?v3)
+  (act5 ?v1 ?v2 ?v3)
+  (act6 ?v1 ?v2 ?v3)
+
+## Example plans
+Plan 1:
+  1. (act5 o21 o17 o41)
+  2. (act4 o17 o41 o31)
+  3. (act3 o21 o17 o31)
+  4. (act4 o33 o32 o41)
+  5. (act5 o22 o33 o41)
+  6. (act4 o33 o41 o32)
+  7. (act3 o22 o33 o32)
+Plan 2:
+  1. (act5 o23 o8 o32)
+  2. (act4 o8 o32 o41)
+  3. (act3 o23 o8 o41)
+  4. (act5 o6 o8 o41)
+  5. (act5 o21 o8 o41)
+  6. (act4 o8 o41 o3)
+  7. (act3 o6 o8 o3)
+  8. (act3 o21 o8 o3)
+  9. (act5 o2 o29 o7)
+  10. (act4 o29 o7 o3)
+  11. (act3 o2 o29 o3)
+  12. (act5 o22 o5 o7)
+  13. (act4 o5 o7 o14)
+  14. (act3 o22 o5 o14)
+Plan 3:
+  1. (act2 o25 o41 o35 o26)
+  2. (act6 o6 o25 o35)
+  3. (act2 o25 o35 o41 o26)
+  4. (act6 o23 o25 o41)
+  5. (act1 o6 o25 o41)
+  6. (act2 o4 o31 o38 o36)
+  7. (act6 o37 o4 o38)
+  8. (act2 o4 o38 o31 o36)
+  9. (act1 o37 o4 o31)
+  10. (act5 o22 o8 o41)
+  11. (act4 o8 o41 o31)
+  12. (act3 o22 o8 o31)
+  13. (act6 o22 o4 o31)
+  14. (act2 o4 o31 o30 o36)
+  15. (act6 o21 o4 o30)
+  16. (act1 o22 o4 o30)
+  17. (act2 o4 o30 o31 o36)
+  18. (act1 o21 o4 o31)
+  19. (act5 o21 o8 o31)
+  20. (act4 o8 o31 o41)
+  21. (act3 o21 o8 o41)
+  22. (act6 o21 o25 o41)
+  23. (act2 o25 o41 o24 o26)
+  24. (act1 o23 o25 o24)
+  25. (act1 o21 o25 o24)
+Plan 4:
+  1. (act2 o34 o12 o7 o1)
+  2. (act2 o19 o10 o13 o28)
+  3. (act6 o21 o19 o13)
+  4. (act2 o19 o13 o32 o28)
+  5. (act1 o21 o19 o32)
+  6. (act2 o25 o24 o35 o26)
+  7. (act6 o2 o25 o35)
+  8. (act2 o25 o35 o41 o26)
+  9. (act1 o2 o25 o41)
+  10. (act2 o4 o38 o31 o36)
+  11. (act5 o21 o40 o32)
+  12. (act4 o40 o32 o7)
+  13. (act3 o21 o40 o7)
+  14. (act6 o21 o34 o7)
+  15. (act5 o2 o9 o41)
+  16. (act4 o9 o41 o7)
+  17. (act3 o2 o9 o7)
+  18. (act6 o2 o34 o7)
+  19. (act2 o34 o7 o12 o1)
+  20. (act1 o2 o34 o12)
+  21. (act1 o21 o34 o12)
+  22. (act5 o6 o8 o31)
+  23. (act4 o8 o31 o41)
+  24. (act3 o6 o8 o41)
+  25. (act5 o22 o5 o32)
+  26. (act4 o5 o32 o31)
+  27. (act3 o22 o5 o31)
+  28. (act6 o22 o4 o31)
+  29. (act2 o4 o31 o30 o36)
+  30. (act1 o22 o4 o30)
+
+## Action (act6 ?v1 ?v2 ?v3)
+Executions of act6 across the 4 plans (11):
+  plan 3, step 2: (act6 o6 o25 o35)
+  plan 3, step 4: (act6 o23 o25 o41)
+  plan 3, step 7: (act6 o37 o4 o38)
+  plan 3, step 13: (act6 o22 o4 o31)
+  plan 3, step 15: (act6 o21 o4 o30)
+  plan 3, step 22: (act6 o21 o25 o41)
+  plan 4, step 3: (act6 o21 o19 o13)
+  plan 4, step 7: (act6 o2 o25 o35)
+  plan 4, step 14: (act6 o21 o34 o7)
+  plan 4, step 18: (act6 o2 o34 o7)
+  plan 4, step 28: (act6 o22 o4 o31)
+Learned from the object state machines (non-LLM, not up for discussion):
+  adds (pr5 ?v1 ?v2)
+  deletes (pr6 ?v1 ?v3)
+  requires (pr6 ?v1 ?v3)
+  requires (pr6 ?v2 ?v3)
+  requires (pr9 ?v3)
+
+## Static conditions learned by intersecting initial states
+The predicates below never change during the plans. Each condition held, for every execution of act6 listed above, as a fact of the initial state of that plan:
+  (pr1 ?v1)   held for 11 of 11 execution(s), 2 plan(s)
+  (pr8 ?v2)   held for 11 of 11 execution(s), 2 plan(s)
+
+## Task
+Some of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer "keep" if the action should require it, or "drop" if it is not necessary given the meaning of the action. You cannot add conditions.
+Copy each condition exactly as written above. Answer with JSON only:
+{"action": "act6", "decisions": [{"literal": "(...)", "verdict": "keep" or "drop", "rationale": "one sentence"}]}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "action": {
+   "type": "string"
+  },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "literal": {
+      "type": "string"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "keep",
+       "drop"
+      ]
+     },
+     "rationale": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "literal",
+     "verdict",
+     "rationale"
+    ]
+   }
+  }
+ },
+ "required": [
+  "action",
+  "decisions"
+ ]
+}

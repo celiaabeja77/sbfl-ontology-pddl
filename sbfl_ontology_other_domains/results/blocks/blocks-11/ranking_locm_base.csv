@@ -1,0 +1,31 @@
+assertion_id,literal,ochiai,違反LOCM規則,規則1～5分數,best_rank,worst_rank
+pick-up.effect[3],(not (handempty)),1.0,0,2,1,2
+pick-up.add_effect_slot,⊥,1.0,0,2,1,2
+pick-up.precondition[1],(clear ?x),1.0,0,0,3,13
+pick-up.precondition[2],(ontable ?x),1.0,0,0,3,13
+pick-up.precondition[3],(handempty),1.0,0,0,3,13
+pick-up.effect[1],(not (ontable ?x)),1.0,0,0,3,13
+pick-up.effect[2],(not (clear ?x)),1.0,0,0,3,13
+put-down.precondition[1],(holding ?x),1.0,0,0,3,13
+put-down.effect[1],(not (holding ?x)),1.0,0,0,3,13
+put-down.effect[2],(clear ?x),1.0,0,0,3,13
+put-down.effect[3],(handempty),1.0,0,0,3,13
+put-down.effect[4],(ontable ?x),1.0,0,0,3,13
+put-down.add_effect_slot,⊥,1.0,0,0,3,13
+stack.precondition[1],(holding ?x),0.7071067811865475,0,0,14,24
+stack.precondition[2],(clear ?y),0.7071067811865475,0,0,14,24
+unstack.precondition[1],(on ?x ?y),0.7071067811865475,0,0,14,24
+unstack.precondition[2],(clear ?x),0.7071067811865475,0,0,14,24
+unstack.precondition[3],(handempty),0.7071067811865475,0,0,14,24
+unstack.effect[1],(holding ?x),0.7071067811865475,0,0,14,24
+unstack.effect[2],(clear ?y),0.7071067811865475,0,0,14,24
+unstack.effect[3],(not (clear ?x)),0.7071067811865475,0,0,14,24
+unstack.effect[4],(not (handempty)),0.7071067811865475,0,4,14,24
+unstack.effect[5],(not (on ?x ?y)),0.7071067811865475,0,0,14,24
+unstack.add_effect_slot,⊥,0.7071067811865475,0,0,14,24
+stack.effect[1],(not (holding ?x)),0.0,0,0,25,30
+stack.effect[2],(not (clear ?y)),0.0,0,0,25,30
+stack.effect[3],(clear ?x),0.0,0,0,25,30
+stack.effect[4],(handempty),0.0,0,0,25,30
+stack.effect[5],(on ?x ?y),0.0,0,0,25,30
+stack.add_effect_slot,⊥,0.0,0,0,25,30

@@ -1,0 +1,43 @@
+{
+ "describe": [
+  "- 第1類(?from/?to)　共同的勾：adjacent 第1格、adjacent 第2格、at 第1格、isgoal 第1格、ishill 第1格、ontrail 第1格、ontrail 第2格　（最上層）",
+  "- 「是一種」：第1類(?from/?to) 裡有 4/52 個是 isgoal → isgoal 是一種 第1類(?from/?to)"
+ ],
+ "allowed": {
+  "adjacent/1": [
+   1
+  ],
+  "adjacent/2": [
+   1
+  ],
+  "at/1": [
+   1
+  ],
+  "isgoal/1": [
+   1
+  ],
+  "ishill/1": [
+   1
+  ],
+  "ontrail/1": [
+   1
+  ],
+  "ontrail/2": [
+   1
+  ]
+ },
+ "maybe": {
+  "at/1": [
+   1
+  ],
+  "isgoal/1": [
+   1
+  ],
+  "ishill/1": [
+   1
+  ],
+  "iswater/1": [
+   1
+  ]
+ }
+}

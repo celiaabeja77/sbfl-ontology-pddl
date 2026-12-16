@@ -1,0 +1,199 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (pr1 ?v1)
+  (pr2 ?v1 ?v2)
+  (pr3 ?v1)
+  (pr4 ?v1)
+  (pr5 ?v1 ?v2)
+  (pr6 ?v1 ?v2)
+  (pr7 ?v1)
+  (pr8 ?v1)
+  (pr9 ?v1)
+Actions:
+  (act1 ?v1 ?v2 ?v3)
+  (act2 ?v1 ?v2 ?v3 ?v4)
+  (act3 ?v1 ?v2 ?v3)
+  (act4 ?v1 ?v2 ?v3)
+  (act5 ?v1 ?v2 ?v3)
+  (act6 ?v1 ?v2 ?v3)
+
+## Example plans
+Plan 1:
+  1. (act5 o28 o15 o16)
+  2. (act4 o15 o16 o32)
+  3. (act3 o28 o15 o32)
+  4. (act6 o28 o5 o32)
+  5. (act2 o5 o32 o30 o21)
+  6. (act1 o28 o5 o30)
+Plan 2:
+  1. (act2 o11 o13 o27 o17)
+  2. (act6 o3 o11 o27)
+  3. (act2 o1 o4 o16 o25)
+  4. (act6 o31 o1 o16)
+  5. (act2 o1 o16 o4 o25)
+  6. (act1 o31 o1 o4)
+  7. (act2 o11 o27 o13 o17)
+  8. (act1 o3 o11 o13)
+  9. (act6 o8 o11 o13)
+  10. (act2 o11 o13 o27 o17)
+  11. (act1 o8 o11 o27)
+  12. (act5 o28 o24 o27)
+  13. (act4 o24 o27 o29)
+  14. (act3 o28 o24 o29)
+Plan 3:
+  1. (act2 o5 o32 o30 o21)
+  2. (act6 o8 o5 o30)
+  3. (act2 o5 o30 o32 o21)
+  4. (act6 o31 o5 o32)
+  5. (act1 o8 o5 o32)
+  6. (act2 o1 o16 o4 o25)
+  7. (act6 o19 o1 o4)
+  8. (act2 o1 o4 o16 o25)
+  9. (act1 o19 o1 o16)
+  10. (act5 o28 o15 o32)
+  11. (act4 o15 o32 o16)
+  12. (act3 o28 o15 o16)
+  13. (act6 o28 o1 o16)
+  14. (act2 o1 o16 o20 o25)
+  15. (act6 o9 o1 o20)
+  16. (act1 o28 o1 o20)
+  17. (act2 o1 o20 o16 o25)
+  18. (act1 o9 o1 o16)
+  19. (act5 o9 o15 o16)
+  20. (act4 o15 o16 o32)
+  21. (act3 o9 o15 o32)
+  22. (act6 o9 o5 o32)
+  23. (act2 o5 o32 o35 o21)
+  24. (act1 o31 o5 o35)
+  25. (act1 o9 o5 o35)
+Plan 4:
+  1. (act2 o12 o14 o29 o6)
+  2. (act2 o11 o22 o13 o17)
+  3. (act6 o9 o11 o13)
+  4. (act2 o11 o13 o27 o17)
+  5. (act1 o9 o11 o27)
+  6. (act2 o5 o35 o30 o21)
+  7. (act6 o3 o5 o30)
+  8. (act2 o5 o30 o32 o21)
+  9. (act1 o3 o5 o32)
+  10. (act2 o1 o4 o16 o25)
+  11. (act5 o9 o34 o27)
+  12. (act4 o34 o27 o29)
+  13. (act3 o9 o34 o29)
+  14. (act6 o9 o12 o29)
+  15. (act5 o3 o10 o32)
+  16. (act4 o10 o32 o29)
+  17. (act3 o3 o10 o29)
+  18. (act6 o3 o12 o29)
+  19. (act2 o12 o29 o14 o6)
+  20. (act1 o3 o12 o14)
+  21. (act1 o9 o12 o14)
+  22. (act5 o8 o15 o16)
+  23. (act4 o15 o16 o32)
+  24. (act3 o8 o15 o32)
+  25. (act5 o28 o23 o27)
+  26. (act4 o23 o27 o16)
+  27. (act3 o28 o23 o16)
+  28. (act6 o28 o1 o16)
+  29. (act2 o1 o16 o20 o25)
+  30. (act1 o28 o1 o20)
+
+## Object kinds learned from the plans
+Objects are grouped into kinds by the action parameter positions where they appear, and each kind has a learned state machine (LOCM). State names such as sort3_state0 are only identifiers.
+  Kind 1: 14 object(s) over the 4 plans, e.g. o28 (plan 1), o3 (plan 2), o31 (plan 2), o8 (plan 2), o28 (plan 2), o8 (plan 3)
+  Kind 2: 7 object(s) over the 4 plans, e.g. o15 (plan 1), o24 (plan 2), o15 (plan 3), o34 (plan 4), o10 (plan 4), o15 (plan 4)
+  Kind 3: 25 object(s) over the 4 plans, e.g. o16 (plan 1), o32 (plan 1), o30 (plan 1), o13 (plan 2), o27 (plan 2), o4 (plan 2)
+  Kind 4: 9 object(s) over the 4 plans, e.g. o5 (plan 1), o11 (plan 2), o1 (plan 2), o5 (plan 3), o1 (plan 3), o12 (plan 4)
+  Kind 5: 9 object(s) over the 4 plans, e.g. o21 (plan 1), o17 (plan 2), o25 (plan 2), o21 (plan 3), o25 (plan 3), o6 (plan 4)
+
+## State to name: sort3_state3
+Objects of kind 3 pass through this state. State variables: x0 = the tracked object (kind 3), x1 = an object of kind 5, x2 = an object of kind 4, x3 = an object of kind 3.
+The tracked object is within this state:
+  - right after act2 (tracked object = ?v2; x1 = ?v4; x2 = ?v1; x3 = ?v3)
+  - right before act2 (tracked object = ?v3; x1 = ?v4; x2 = ?v1; x3 = ?v2)
+Other named states of kind 3 (from the non-LLM method):
+  - sort3_state0: (pr5 x0 x1)
+  - sort3_state1: (pr9 x0)
+  - sort3_state2: (pr5 x0 x1)
+For these states the tracked object x0 is argument number 1 of the fact.
+
+## Instances (facts known from initial states and goals; only known values are listed)
+  1. plan 1, right before step 5 (act2 o5 o32 o30 o21): x0 = o30, x1 = o21, x2 = o5, x3 = o32
+     known true: (pr2 o30 o21), (pr2 o32 o21), (pr4 o21), (pr9 o30)
+     known false: (pr1 o21), (pr1 o30), (pr2 o21 o30), (pr2 o21 o32), (pr2 o21 o5), (pr2 o30 o32), (pr2 o30 o5), (pr2 o32 o30), (pr2 o5 o21), (pr2 o5 o30), (pr3 o21), (pr3 o30), (pr4 o30), (pr5 o21 o30), (pr5 o21 o32), (pr5 o21 o5), (pr5 o30 o21), (pr5 o30 o32), (pr5 o30 o5), (pr5 o32 o21) ...
+  2. plan 2, right before step 1 (act2 o11 o13 o27 o17): x0 = o27, x1 = o17, x2 = o11, x3 = o13
+     known true: (pr2 o13 o17), (pr2 o27 o17), (pr3 o27), (pr4 o17), (pr6 o11 o13), (pr8 o11), (pr9 o13), (pr9 o27)
+     known false: (pr1 o11), (pr1 o13), (pr1 o17), (pr1 o27), (pr2 o11 o13), (pr2 o11 o17), (pr2 o11 o27), (pr2 o13 o11), (pr2 o13 o27), (pr2 o17 o11), (pr2 o17 o13), (pr2 o17 o27), (pr2 o27 o11), (pr2 o27 o13), (pr3 o11), (pr3 o13), (pr3 o17), (pr4 o11), (pr4 o13), (pr4 o27) ...
+  3. plan 3, right before step 1 (act2 o5 o32 o30 o21): x0 = o30, x1 = o21, x2 = o5, x3 = o32
+     known true: (pr2 o30 o21), (pr2 o32 o21), (pr3 o32), (pr4 o21), (pr6 o5 o32), (pr8 o5), (pr9 o30), (pr9 o32)
+     known false: (pr1 o21), (pr1 o30), (pr1 o32), (pr1 o5), (pr2 o21 o30), (pr2 o21 o32), (pr2 o21 o5), (pr2 o30 o32), (pr2 o30 o5), (pr2 o32 o30), (pr2 o32 o5), (pr2 o5 o21), (pr2 o5 o30), (pr2 o5 o32), (pr3 o21), (pr3 o30), (pr3 o5), (pr4 o30), (pr4 o32), (pr4 o5) ...
+  4. plan 4, right before step 1 (act2 o12 o14 o29 o6): x0 = o29, x1 = o6, x2 = o12, x3 = o14
+     known true: (pr2 o14 o6), (pr2 o29 o6), (pr3 o29), (pr4 o6), (pr6 o12 o14), (pr8 o12), (pr9 o14), (pr9 o29)
+     known false: (pr1 o12), (pr1 o14), (pr1 o29), (pr1 o6), (pr2 o12 o14), (pr2 o12 o29), (pr2 o12 o6), (pr2 o14 o12), (pr2 o14 o29), (pr2 o29 o12), (pr2 o29 o14), (pr2 o6 o12), (pr2 o6 o14), (pr2 o6 o29), (pr3 o12), (pr3 o14), (pr3 o6), (pr4 o12), (pr4 o14), (pr4 o29) ...
+  5. plan 2, right before step 3 (act2 o1 o4 o16 o25): x0 = o16, x1 = o25, x2 = o1, x3 = o4
+     known true: (pr2 o16 o25), (pr2 o4 o25), (pr3 o16), (pr4 o25), (pr6 o1 o4), (pr8 o1), (pr9 o16), (pr9 o4)
+     known false: (pr1 o1), (pr1 o16), (pr1 o25), (pr1 o4), (pr2 o1 o16), (pr2 o1 o25), (pr2 o1 o4), (pr2 o16 o1), (pr2 o16 o4), (pr2 o25 o1), (pr2 o25 o16), (pr2 o25 o4), (pr2 o4 o1), (pr2 o4 o16), (pr3 o1), (pr3 o25), (pr3 o4), (pr4 o1), (pr4 o16), (pr4 o4) ...
+
+## Vote table over all 42 occurrences (predicates with 4 argument(s) = 1 + number of state parameters)
+  No predicate of the vocabulary has 4 argument(s).
+Predicates with matching number of arguments: none
+
+## Task
+Which single fact, using one predicate of the vocabulary, holds for the tracked object while it is within state sort3_state3?
+arg_order gives, for each argument of the predicate from first to last, the number of the state variable that fills it (0 = x0, the tracked object; 1 = x1; ...). Example: [1, 0] means (predicate x1 x0).
+A fact known false for some occurrence cannot be the answer.
+If no predicate of the vocabulary describes this state, answer with decision "no_predicate", predicate null and an empty arg_order.
+Answer with JSON only:
+{"state_id": "sort3_state3", "decision": "name" or "no_predicate", "predicate": "..." or null, "arg_order": [...], "confidence": "high" or "medium" or "low", "rationale": "one or two sentences"}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "state_id": {
+   "type": "string"
+  },
+  "decision": {
+   "type": "string",
+   "enum": [
+    "name",
+    "no_predicate"
+   ]
+  },
+  "predicate": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "arg_order": {
+   "type": "array",
+   "items": {
+    "type": "integer"
+   }
+  },
+  "confidence": {
+   "type": "string",
+   "enum": [
+    "high",
+    "medium",
+    "low"
+   ]
+  },
+  "rationale": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "state_id",
+  "decision",
+  "predicate",
+  "arg_order",
+  "confidence",
+  "rationale"
+ ]
+}

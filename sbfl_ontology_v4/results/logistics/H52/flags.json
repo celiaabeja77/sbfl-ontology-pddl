@@ -1,0 +1,16 @@
+[
+ {
+  "assertion_id": "UNLOAD-AIRPLANE.effect[3]",
+  "literal": "(not (at ?airplane ?loc))",
+  "rules": {
+   "唯一狀態": "執行 unload-airplane 之後，?airplane 離開 1 個狀態，只進入 0 個"
+  }
+ },
+ {
+  "assertion_id": "UNLOAD-AIRPLANE.add_effect_slot",
+  "literal": "⊥",
+  "rules": {
+   "唯一狀態": "執行 unload-airplane 之後，?airplane 離開 1 個狀態，只進入 0 個"
+  }
+ }
+]

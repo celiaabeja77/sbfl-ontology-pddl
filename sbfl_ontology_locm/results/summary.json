@@ -1,0 +1,1911 @@
+{
+ "summary": {
+  "全部": {
+   "sbfl": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 0,
+    "tie_top1": 30,
+    "strict_top3": 0,
+    "tie_top3": 30,
+    "strict_top5": 1,
+    "tie_top5": 30,
+    "mean_expected_rank": 11.283333333333333,
+    "mean_top_group_size": 21.566666666666666,
+    "gold_in_top_group": 30
+   },
+   "base": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 13,
+    "tie_top1": 25,
+    "strict_top3": 21,
+    "tie_top3": 28,
+    "strict_top5": 22,
+    "tie_top5": 29,
+    "mean_expected_rank": 4.3,
+    "mean_top_group_size": 2.966666666666667,
+    "gold_in_top_group": 25
+   },
+   "locm": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 1,
+    "tie_top1": 30,
+    "strict_top3": 12,
+    "tie_top3": 30,
+    "strict_top5": 13,
+    "tie_top5": 30,
+    "mean_expected_rank": 7.15,
+    "mean_top_group_size": 13.3,
+    "gold_in_top_group": 30
+   },
+   "locm_base": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 16,
+    "tie_top1": 25,
+    "strict_top3": 24,
+    "tie_top3": 28,
+    "strict_top5": 25,
+    "tie_top5": 29,
+    "mean_expected_rank": 3.45,
+    "mean_top_group_size": 1.9333333333333333,
+    "gold_in_top_group": 25
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 11,
+    "tie_top1": 17,
+    "strict_top3": 15,
+    "tie_top3": 18,
+    "strict_top5": 19,
+    "tie_top5": 26,
+    "mean_expected_rank": 7.733333333333333,
+    "mean_top_group_size": 3.3666666666666667,
+    "gold_in_top_group": 17
+   }
+  },
+  "新增": {
+   "sbfl": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 14,
+    "strict_top3": 0,
+    "tie_top3": 14,
+    "strict_top5": 0,
+    "tie_top5": 14,
+    "mean_expected_rank": 13.571428571428571,
+    "mean_top_group_size": 26.142857142857142,
+    "gold_in_top_group": 14
+   },
+   "base": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 4,
+    "tie_top1": 12,
+    "strict_top3": 11,
+    "tie_top3": 12,
+    "strict_top5": 11,
+    "tie_top5": 13,
+    "mean_expected_rank": 4.714285714285714,
+    "mean_top_group_size": 2.857142857142857,
+    "gold_in_top_group": 12
+   },
+   "locm": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 14,
+    "strict_top3": 3,
+    "tie_top3": 14,
+    "strict_top5": 3,
+    "tie_top5": 14,
+    "mean_expected_rank": 10.571428571428571,
+    "mean_top_group_size": 20.142857142857142,
+    "gold_in_top_group": 14
+   },
+   "locm_base": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 6,
+    "tie_top1": 12,
+    "strict_top3": 12,
+    "tie_top3": 12,
+    "strict_top5": 12,
+    "tie_top5": 13,
+    "mean_expected_rank": 4.392857142857143,
+    "mean_top_group_size": 2.2142857142857144,
+    "gold_in_top_group": 12
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 3,
+    "tie_top1": 7,
+    "strict_top3": 6,
+    "tie_top3": 7,
+    "strict_top5": 9,
+    "tie_top5": 12,
+    "mean_expected_rank": 7.035714285714286,
+    "mean_top_group_size": 4.0,
+    "gold_in_top_group": 7
+   }
+  },
+  "刪除": {
+   "sbfl": {
+    "n_cases": 3,
+    "n_in_candidates": 3,
+    "strict_top1": 0,
+    "tie_top1": 3,
+    "strict_top3": 0,
+    "tie_top3": 3,
+    "strict_top5": 0,
+    "tie_top5": 3,
+    "mean_expected_rank": 10.666666666666666,
+    "mean_top_group_size": 20.333333333333332,
+    "gold_in_top_group": 3
+   },
+   "base": {
+    "n_cases": 3,
+    "n_in_candidates": 3,
+    "strict_top1": 3,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 3,
+    "strict_top5": 3,
+    "tie_top5": 3,
+    "mean_expected_rank": 1.0,
+    "mean_top_group_size": 1.0,
+    "gold_in_top_group": 3
+   },
+   "locm": {
+    "n_cases": 3,
+    "n_in_candidates": 3,
+    "strict_top1": 0,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 3,
+    "strict_top5": 3,
+    "tie_top5": 3,
+    "mean_expected_rank": 1.5,
+    "mean_top_group_size": 2.0,
+    "gold_in_top_group": 3
+   },
+   "locm_base": {
+    "n_cases": 3,
+    "n_in_candidates": 3,
+    "strict_top1": 3,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 3,
+    "strict_top5": 3,
+    "tie_top5": 3,
+    "mean_expected_rank": 1.0,
+    "mean_top_group_size": 1.0,
+    "gold_in_top_group": 3
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 3,
+    "n_in_candidates": 3,
+    "strict_top1": 3,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 3,
+    "strict_top5": 3,
+    "tie_top5": 3,
+    "mean_expected_rank": 1.0,
+    "mean_top_group_size": 1.0,
+    "gold_in_top_group": 3
+   }
+  },
+  "替換": {
+   "sbfl": {
+    "n_cases": 13,
+    "n_in_candidates": 13,
+    "strict_top1": 0,
+    "tie_top1": 13,
+    "strict_top3": 0,
+    "tie_top3": 13,
+    "strict_top5": 1,
+    "tie_top5": 13,
+    "mean_expected_rank": 8.961538461538462,
+    "mean_top_group_size": 16.923076923076923,
+    "gold_in_top_group": 13
+   },
+   "base": {
+    "n_cases": 13,
+    "n_in_candidates": 13,
+    "strict_top1": 6,
+    "tie_top1": 10,
+    "strict_top3": 7,
+    "tie_top3": 13,
+    "strict_top5": 8,
+    "tie_top5": 13,
+    "mean_expected_rank": 4.615384615384615,
+    "mean_top_group_size": 3.5384615384615383,
+    "gold_in_top_group": 10
+   },
+   "locm": {
+    "n_cases": 13,
+    "n_in_candidates": 13,
+    "strict_top1": 1,
+    "tie_top1": 13,
+    "strict_top3": 6,
+    "tie_top3": 13,
+    "strict_top5": 7,
+    "tie_top5": 13,
+    "mean_expected_rank": 4.769230769230769,
+    "mean_top_group_size": 8.538461538461538,
+    "gold_in_top_group": 13
+   },
+   "locm_base": {
+    "n_cases": 13,
+    "n_in_candidates": 13,
+    "strict_top1": 7,
+    "tie_top1": 10,
+    "strict_top3": 9,
+    "tie_top3": 13,
+    "strict_top5": 10,
+    "tie_top5": 13,
+    "mean_expected_rank": 3.0,
+    "mean_top_group_size": 1.8461538461538463,
+    "gold_in_top_group": 10
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 13,
+    "n_in_candidates": 13,
+    "strict_top1": 5,
+    "tie_top1": 7,
+    "strict_top3": 6,
+    "tie_top3": 8,
+    "strict_top5": 7,
+    "tie_top5": 11,
+    "mean_expected_rank": 10.038461538461538,
+    "mean_top_group_size": 3.230769230769231,
+    "gold_in_top_group": 7
+   }
+  }
+ },
+ "rules": {
+  "類別": {
+   "cases": 5,
+   "lines": 5,
+   "correct": 5
+  },
+  "唯一狀態": {
+   "cases": 11,
+   "lines": 23,
+   "correct": 7
+  }
+ },
+ "better": [
+  "H26",
+  "H28",
+  "H51",
+  "H52"
+ ],
+ "worse": [],
+ "per_case": [
+  {
+   "case": "H08",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.precondition[5]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 49,
+    "expected": 27.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H15",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.precondition[5]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 49,
+    "expected": 27.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H21",
+   "type": "刪除",
+   "gold": "LOAD-TRUCK.add_effect_slot",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 22,
+    "expected": 11.5,
+    "top_group_size": 22,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?obj ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H23",
+   "type": "刪除",
+   "gold": "DRIVE-TRUCK.add_effect_slot",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 14,
+    "expected": 7.5,
+    "top_group_size": 14,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[1]",
+     "literal": "(not (at ?truck ?loc-from))",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "DRIVE-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H25",
+   "type": "刪除",
+   "gold": "UNLOAD-TRUCK.add_effect_slot",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[1]",
+     "literal": "(not (in ?obj ?truck))",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H26",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 3,
+    "expected": 2.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 3,
+    "expected": 2.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "flagged": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?obj ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(in ?truck ?obj)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第4類(?truck), 第1類(?obj)) 這種狀態"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H28",
+   "type": "替換",
+   "gold": "UNLOAD-TRUCK.precondition[5]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.precondition[5]",
+     "literal": "(in ?truck ?obj)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第4類(?truck), 第1類(?obj)) 這種狀態"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H29",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[1]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 15,
+    "expected": 8.0,
+    "top_group_size": 15,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?truck ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(in ?obj ?truck)",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H32",
+   "type": "新增",
+   "gold": "DRIVE-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 19,
+    "expected": 10.0,
+    "top_group_size": 19,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 19,
+    "expected": 10.0,
+    "top_group_size": 19,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 6,
+    "expected": 5.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H33",
+   "type": "新增",
+   "gold": "DRIVE-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 19,
+    "expected": 10.0,
+    "top_group_size": 19,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 19,
+    "expected": 10.0,
+    "top_group_size": 19,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 6,
+    "expected": 5.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H34",
+   "type": "新增",
+   "gold": "FLY-AIRPLANE.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H35",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 5,
+    "expected": 5.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H36",
+   "type": "新增",
+   "gold": "DRIVE-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 5,
+    "expected": 5.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H38",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.effect[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 15,
+    "expected": 8.0,
+    "top_group_size": 15,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 15,
+    "expected": 8.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 15,
+    "expected": 8.0,
+    "top_group_size": 15,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 15,
+    "expected": 8.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 6,
+    "worst": 49,
+    "expected": 27.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H40",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 6,
+    "worst": 49,
+    "expected": 27.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H41",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.precondition[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 15,
+    "expected": 8.0,
+    "top_group_size": 15,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 15,
+    "expected": 8.0,
+    "top_group_size": 15,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 8,
+    "expected": 4.5,
+    "top_group_size": 8,
+    "in_top_group": true
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H42",
+   "type": "替換",
+   "gold": "UNLOAD-TRUCK.precondition[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 5,
+    "expected": 5.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H43",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.precondition[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 8,
+    "expected": 4.5,
+    "top_group_size": 8,
+    "in_top_group": true
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H44",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?obj ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(at ?obj ?truck)",
+     "rules": {
+      "類別": "LOCM 沒看過 at(第1類(?obj), 第4類(?truck)) 這種狀態"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H45",
+   "type": "替換",
+   "gold": "UNLOAD-TRUCK.effect[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[1]",
+     "literal": "(not (in ?obj ?truck))",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[2]",
+     "literal": "(in ?obj ?loc)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第1類(?obj), 第3類(?loc/?loc-from/?loc-to)) 這種狀態"
+     }
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H46",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.effect[2]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 15,
+    "expected": 8.0,
+    "top_group_size": 15,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[1]",
+     "literal": "(not (at ?truck ?loc-from))",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[2]",
+     "literal": "(in ?truck ?loc-to)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第4類(?truck), 第3類(?loc/?loc-from/?loc-to)) 這種狀態"
+     }
+    },
+    {
+     "assertion_id": "DRIVE-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H47",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 5,
+    "expected": 5.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H48",
+   "type": "新增",
+   "gold": "UNLOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 32,
+    "expected": 16.5,
+    "top_group_size": 32,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 32,
+    "expected": 16.5,
+    "top_group_size": 32,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 12,
+    "expected": 6.5,
+    "top_group_size": 12,
+    "in_top_group": true
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H49",
+   "type": "新增",
+   "gold": "UNLOAD-AIRPLANE.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H50",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[3]",
+     "literal": "(not (at ?truck ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H51",
+   "type": "新增",
+   "gold": "UNLOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 50,
+    "expected": 25.5,
+    "top_group_size": 50,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 8,
+    "expected": 4.5,
+    "top_group_size": 8,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[3]",
+     "literal": "(not (at ?truck ?loc))",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H52",
+   "type": "新增",
+   "gold": "UNLOAD-AIRPLANE.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "flagged": [
+    {
+     "assertion_id": "UNLOAD-AIRPLANE.effect[3]",
+     "literal": "(not (at ?airplane ?loc))",
+     "rules": {
+      "唯一狀態": "執行 unload-airplane 之後，?airplane 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "UNLOAD-AIRPLANE.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-airplane 之後，?airplane 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "gold_flagged": true
+  },
+  {
+   "case": "H53",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 39,
+    "expected": 20.0,
+    "top_group_size": 39,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 39,
+    "expected": 22.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 39,
+    "expected": 20.0,
+    "top_group_size": 39,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 39,
+    "expected": 22.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 6,
+    "worst": 50,
+    "expected": 28.0,
+    "top_group_size": 5,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H54",
+   "type": "新增",
+   "gold": "UNLOAD-TRUCK.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 39,
+    "expected": 20.0,
+    "top_group_size": 39,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 6,
+    "worst": 39,
+    "expected": 22.5,
+    "top_group_size": 5,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 39,
+    "expected": 20.0,
+    "top_group_size": 39,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 6,
+    "worst": 39,
+    "expected": 22.5,
+    "top_group_size": 5,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 8,
+    "worst": 50,
+    "expected": 29.0,
+    "top_group_size": 7,
+    "in_top_group": false
+   },
+   "flagged": [],
+   "gold_flagged": false
+  },
+  {
+   "case": "H55",
+   "type": "新增",
+   "gold": "UNLOAD-AIRPLANE.effect[3]",
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "flagged": [],
+   "gold_flagged": false
+  }
+ ]
+}

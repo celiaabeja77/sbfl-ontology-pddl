@@ -1,0 +1,99 @@
+{
+ "key": "16c47e11c8c407aeb4cd097af1eae5cb152e799f0e422da4a077986eb8cee7a3",
+ "case": "H32",
+ "task": "B",
+ "unit": "drive-truck",
+ "anonymized": true,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (pr1 ?v1)\n  (pr2 ?v1 ?v2)\n  (pr3 ?v1)\n  (pr4 ?v1)\n  (pr5 ?v1 ?v2)\n  (pr6 ?v1 ?v2)\n  (pr7 ?v1)\n  (pr8 ?v1)\n  (pr9 ?v1)\nActions:\n  (act1 ?v1 ?v2 ?v3)\n  (act2 ?v1 ?v2 ?v3 ?v4)\n  (act3 ?v1 ?v2 ?v3)\n  (act4 ?v1 ?v2 ?v3)\n  (act5 ?v1 ?v2 ?v3)\n  (act6 ?v1 ?v2 ?v3)\n\n## Example plans\nPlan 1:\n  1. (act5 o21 o17 o41)\n  2. (act4 o17 o41 o31)\n  3. (act3 o21 o17 o31)\n  4. (act4 o33 o32 o41)\n  5. (act5 o22 o33 o41)\n  6. (act4 o33 o41 o32)\n  7. (act3 o22 o33 o32)\nPlan 2:\n  1. (act5 o23 o8 o32)\n  2. (act4 o8 o32 o41)\n  3. (act3 o23 o8 o41)\n  4. (act5 o6 o8 o41)\n  5. (act5 o21 o8 o41)\n  6. (act4 o8 o41 o3)\n  7. (act3 o6 o8 o3)\n  8. (act3 o21 o8 o3)\n  9. (act5 o2 o29 o7)\n  10. (act4 o29 o7 o3)\n  11. (act3 o2 o29 o3)\n  12. (act5 o22 o5 o7)\n  13. (act4 o5 o7 o14)\n  14. (act3 o22 o5 o14)\nPlan 3:\n  1. (act2 o25 o41 o35 o26)\n  2. (act6 o6 o25 o35)\n  3. (act2 o25 o35 o41 o26)\n  4. (act6 o23 o25 o41)\n  5. (act1 o6 o25 o41)\n  6. (act2 o4 o31 o38 o36)\n  7. (act6 o37 o4 o38)\n  8. (act2 o4 o38 o31 o36)\n  9. (act1 o37 o4 o31)\n  10. (act5 o22 o8 o41)\n  11. (act4 o8 o41 o31)\n  12. (act3 o22 o8 o31)\n  13. (act6 o22 o4 o31)\n  14. (act2 o4 o31 o30 o36)\n  15. (act6 o21 o4 o30)\n  16. (act1 o22 o4 o30)\n  17. (act2 o4 o30 o31 o36)\n  18. (act1 o21 o4 o31)\n  19. (act5 o21 o8 o31)\n  20. (act4 o8 o31 o41)\n  21. (act3 o21 o8 o41)\n  22. (act6 o21 o25 o41)\n  23. (act2 o25 o41 o24 o26)\n  24. (act1 o23 o25 o24)\n  25. (act1 o21 o25 o24)\nPlan 4:\n  1. (act2 o34 o12 o7 o1)\n  2. (act2 o19 o10 o13 o28)\n  3. (act6 o21 o19 o13)\n  4. (act2 o19 o13 o32 o28)\n  5. (act1 o21 o19 o32)\n  6. (act2 o25 o24 o35 o26)\n  7. (act6 o2 o25 o35)\n  8. (act2 o25 o35 o41 o26)\n  9. (act1 o2 o25 o41)\n  10. (act2 o4 o38 o31 o36)\n  11. (act5 o21 o40 o32)\n  12. (act4 o40 o32 o7)\n  13. (act3 o21 o40 o7)\n  14. (act6 o21 o34 o7)\n  15. (act5 o2 o9 o41)\n  16. (act4 o9 o41 o7)\n  17. (act3 o2 o9 o7)\n  18. (act6 o2 o34 o7)\n  19. (act2 o34 o7 o12 o1)\n  20. (act1 o2 o34 o12)\n  21. (act1 o21 o34 o12)\n  22. (act5 o6 o8 o31)\n  23. (act4 o8 o31 o41)\n  24. (act3 o6 o8 o41)\n  25. (act5 o22 o5 o32)\n  26. (act4 o5 o32 o31)\n  27. (act3 o22 o5 o31)\n  28. (act6 o22 o4 o31)\n  29. (act2 o4 o31 o30 o36)\n  30. (act1 o22 o4 o30)\n\n## Action (act2 ?v1 ?v2 ?v3 ?v4)\nExecutions of act2 across the 4 plans (15):\n  plan 3, step 1: (act2 o25 o41 o35 o26)\n  plan 3, step 3: (act2 o25 o35 o41 o26)\n  plan 3, step 6: (act2 o4 o31 o38 o36)\n  plan 3, step 8: (act2 o4 o38 o31 o36)\n  plan 3, step 14: (act2 o4 o31 o30 o36)\n  plan 3, step 17: (act2 o4 o30 o31 o36)\n  plan 3, step 23: (act2 o25 o41 o24 o26)\n  plan 4, step 1: (act2 o34 o12 o7 o1)\n  plan 4, step 2: (act2 o19 o10 o13 o28)\n  plan 4, step 4: (act2 o19 o13 o32 o28)\n  plan 4, step 6: (act2 o25 o24 o35 o26)\n  plan 4, step 8: (act2 o25 o35 o41 o26)\n  plan 4, step 10: (act2 o4 o38 o31 o36)\n  plan 4, step 19: (act2 o34 o7 o12 o1)\n  plan 4, step 29: (act2 o4 o31 o30 o36)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (pr6 ?v1 ?v3)\n  adds (pr9 ?v3)\n  deletes (pr6 ?v1 ?v2)\n  deletes (pr9 ?v2)\n  requires (pr6 ?v1 ?v2)\n  requires (pr9 ?v2)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of act2 listed above, as a fact of the initial state of that plan:\n  (pr2 ?v2 ?v4)   held for 15 of 15 execution(s), 2 plan(s)\n  (pr2 ?v3 ?v4)   held for 15 of 15 execution(s), 2 plan(s)\n  (pr4 ?v4)   held for 15 of 15 execution(s), 2 plan(s)\n  (pr8 ?v1)   held for 15 of 15 execution(s), 2 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"act2\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"act2\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr2 ?v2 ?v4)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr2 likely represents a static relationship between the second argument (a resource or location) and the fourth argument (the target object), which is necessary for act2 to operate on that specific pair.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v3 ?v4)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"Similar to pr2(?v2,?v4), this condition likely ensures the third argument (another resource or location) is validly associated with the fourth argument before the action can proceed.\"\n    },\n    {\n      \"literal\": \"(pr4 ?v4)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr4 appears to be a type constraint on the fourth argument, ensuring it is an object capable of being acted upon by act2 (e.g., a valid destination or container).\"\n    },\n    {\n      \"literal\": \"(pr8 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr8 likely serves as a type constraint on the first argument, ensuring it is an agent or entity capable of performing the act2 operation.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "act2",
+  "decisions": [
+   {
+    "literal": "(pr2 ?v2 ?v4)",
+    "verdict": "keep",
+    "rationale": "The predicate pr2 likely represents a static relationship between the second argument (a resource or location) and the fourth argument (the target object), which is necessary for act2 to operate on that specific pair."
+   },
+   {
+    "literal": "(pr2 ?v3 ?v4)",
+    "verdict": "keep",
+    "rationale": "Similar to pr2(?v2,?v4), this condition likely ensures the third argument (another resource or location) is validly associated with the fourth argument before the action can proceed."
+   },
+   {
+    "literal": "(pr4 ?v4)",
+    "verdict": "keep",
+    "rationale": "The predicate pr4 appears to be a type constraint on the fourth argument, ensuring it is an object capable of being acted upon by act2 (e.g., a valid destination or container)."
+   },
+   {
+    "literal": "(pr8 ?v1)",
+    "verdict": "keep",
+    "rationale": "The predicate pr8 likely serves as a type constraint on the first argument, ensuring it is an agent or entity capable of performing the act2 operation."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 28.377,
+ "timestamp": "2026-12-03T20:26:56+00:00",
+ "ollama_stats": {
+  "total_duration": 28375994984,
+  "load_duration": 245246843,
+  "prompt_eval_count": 2451,
+  "eval_count": 313,
+  "eval_duration": 24848881000,
+  "done_reason": "stop"
+ }
+}

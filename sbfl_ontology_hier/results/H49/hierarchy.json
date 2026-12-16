@@ -1,0 +1,110 @@
+{
+ "describe": [
+  "- 第1類(?obj)、第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)、第6類(?city)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)　共同的勾：in 第2格　；上一層：第1類(?obj)、第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)、第6類(?city)",
+  "- 第1類(?obj)、第2類(?airplane)、第4類(?truck)　共同的勾：at 第1格　；上一層：第1類(?obj)、第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)、第6類(?city)",
+  "- 第1類(?obj)、第4類(?truck)、第5類(?loc/?loc-to)　共同的勾：in 第1格　；上一層：第1類(?obj)、第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)、第6類(?city)",
+  "- 第1類(?obj)、第4類(?truck)　共同的勾：at 第1格、in 第1格　；上一層：第1類(?obj)、第2類(?airplane)、第4類(?truck)／第1類(?obj)、第4類(?truck)、第5類(?loc/?loc-to)",
+  "- 第2類(?airplane)、第4類(?truck)　共同的勾：at 第1格、in 第2格　；上一層：第1類(?obj)、第2類(?airplane)、第4類(?truck)／第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)",
+  "- 第3類(?loc/?loc-from/?loc-to)、第5類(?loc/?loc-to)　共同的勾：at 第2格、in 第2格、in-city 第1格、location 第1格　；上一層：第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)",
+  "- 第4類(?truck)、第5類(?loc/?loc-to)　共同的勾：in 第1格、in 第2格　；上一層：第1類(?obj)、第4類(?truck)、第5類(?loc/?loc-to)／第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)",
+  "- 第1類(?obj)　共同的勾：at 第1格、in 第1格、obj 第1格　；上一層：第1類(?obj)、第4類(?truck)",
+  "- 第2類(?airplane)　共同的勾：airplane 第1格、at 第1格、in 第2格　；上一層：第2類(?airplane)、第4類(?truck)",
+  "- 第3類(?loc/?loc-from/?loc-to)　共同的勾：airport 第1格、at 第2格、in 第2格、in-city 第1格、location 第1格　；上一層：第3類(?loc/?loc-from/?loc-to)、第5類(?loc/?loc-to)",
+  "- 第4類(?truck)　共同的勾：at 第1格、in 第1格、in 第2格、truck 第1格　；上一層：第1類(?obj)、第4類(?truck)／第2類(?airplane)、第4類(?truck)／第4類(?truck)、第5類(?loc/?loc-to)",
+  "- 第5類(?loc/?loc-to)　共同的勾：at 第2格、in 第1格、in 第2格、in-city 第1格、location 第1格　；上一層：第3類(?loc/?loc-from/?loc-to)、第5類(?loc/?loc-to)／第4類(?truck)、第5類(?loc/?loc-to)",
+  "- 第6類(?city)　共同的勾：city 第1格、in-city 第2格　；上一層：第1類(?obj)、第2類(?airplane)、第3類(?loc/?loc-from/?loc-to)、第4類(?truck)、第5類(?loc/?loc-to)、第6類(?city)"
+ ],
+ "allowed": {
+  "airplane/1": [
+   2
+  ],
+  "airport/1": [
+   3
+  ],
+  "at/1": [
+   1,
+   2,
+   4
+  ],
+  "at/2": [
+   3,
+   5
+  ],
+  "city/1": [
+   6
+  ],
+  "in/1": [
+   1,
+   4,
+   5
+  ],
+  "in/2": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "in-city/1": [
+   3,
+   5
+  ],
+  "in-city/2": [
+   6
+  ],
+  "location/1": [
+   3,
+   5
+  ],
+  "obj/1": [
+   1
+  ],
+  "truck/1": [
+   4
+  ]
+ },
+ "maybe": {
+  "airplane/1": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "airport/1": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "city/1": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "location/1": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "obj/1": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "truck/1": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ]
+ }
+}

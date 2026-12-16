@@ -1,0 +1,84 @@
+nohup: ignoring input
+== ontology_build.py 
+built 30
+== llm_supplement.py 
+H08: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H15: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H21: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H23: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H25: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H26: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H28: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H29: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H32: A 採用 0、no_predicate 2、驗證失敗 0｜B 剔除 6
+H33: A 採用 0、no_predicate 2、驗證失敗 0｜B 剔除 6
+H34: A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 6
+H35: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H36: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H38: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H40: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H41: A 採用 0、no_predicate 1、驗證失敗 0｜B 剔除 4
+H42: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H43: A 採用 0、no_predicate 1、驗證失敗 0｜B 剔除 4
+H44: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H45: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H46: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H47: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H48: A 採用 0、no_predicate 2、驗證失敗 0｜B 剔除 5
+H49: A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 6
+H50: A 採用 1、no_predicate 2、驗證失敗 0｜B 剔除 12
+H51: A 採用 0、no_predicate 1、驗證失敗 0｜B 剔除 4
+H52: A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 6
+H53: A 採用 0、no_predicate 1、驗證失敗 1｜B 剔除 5
+H54: A 採用 0、no_predicate 1、驗證失敗 0｜B 剔除 4
+H55: A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 6
+LLM 呼叫：新 262、快取 0；耗時 4936.9 秒
+== llm_supplement.py --anonymize
+H08 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H15 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H21 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H23 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H25 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H26 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H28 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H29 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H32 (anon): A 採用 0、no_predicate 1、驗證失敗 1｜B 剔除 9
+H33 (anon): A 採用 0、no_predicate 1、驗證失敗 1｜B 剔除 9
+H34 (anon): A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 7
+H35 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H36 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H38 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H40 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H41 (anon): A 採用 0、no_predicate 0、驗證失敗 1｜B 剔除 10
+H42 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H43 (anon): A 採用 0、no_predicate 0、驗證失敗 1｜B 剔除 10
+H44 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H45 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H46 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H47 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H48 (anon): A 採用 0、no_predicate 1、驗證失敗 1｜B 剔除 11
+H49 (anon): A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 7
+H50 (anon): A 採用 1、no_predicate 1、驗證失敗 1｜B 剔除 22
+H51 (anon): A 採用 0、no_predicate 0、驗證失敗 1｜B 剔除 10
+H52 (anon): A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 7
+H53 (anon): A 採用 0、no_predicate 1、驗證失敗 1｜B 剔除 7
+H54 (anon): A 採用 0、no_predicate 0、驗證失敗 1｜B 剔除 10
+H55 (anon): A 採用 0、no_predicate 5、驗證失敗 0｜B 剔除 7
+LLM 呼叫：新 262、快取 0；耗時 5771.2 秒
+== rerank.py 
+reranked 30 cases; methods: sbfl, base_r14, base, llmA, llmB, llmAB, llmA_anon, llmB_anon, llmAB_anon
+== evaluate.py 
+SBFL-only                    Strict 0/0/1  Tie 30/30/30  期望 11.28  群組 21.57
+規則1～4（非LLM，舊 plan）           Strict 8/9/10  Tie 17/27/28  期望 9.13  群組 5.43
+規則1～5（非LLM，舊 plan_del）       Strict 13/21/22  Tie 25/28/29  期望 4.30  群組 2.97
+規則1～5＋LLM命名                  Strict 1/13/22  Tie 22/24/27  期望 5.18  群組 3.57
+規則1～5＋LLM剔除靜態                Strict 14/16/17  Tie 23/28/30  期望 5.83  群組 4.77
+規則1～5＋LLM命名＋剔除               Strict 3/9/17  Tie 19/23/28  期望 6.72  群組 4.57
+規則1～5＋LLM命名（匿名）              Strict 1/13/22  Tie 22/24/27  期望 5.18  群組 3.57
+規則1～5＋LLM剔除靜態（匿名）            Strict 11/14/15  Tie 24/28/30  期望 6.65  群組 6.60
+規則1～5＋LLM命名＋剔除（匿名）           Strict 3/9/15  Tie 17/21/28  期望 7.53  群組 4.57
+{'base_r14': (9, 13), 'base': (22, 5), 'llmA': (0, 18), 'llmB': (6, 5), 'llmAB': (6, 22), 'llmA_anon': (0, 18), 'llmB_anon': (4, 7), 'llmAB_anon': (4, 21)}
+gold matches SBFL summary: True
+== make_report.py 
+report written
+done

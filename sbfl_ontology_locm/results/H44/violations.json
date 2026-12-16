@@ -1,0 +1,23 @@
+[
+ {
+  "assertion_id": "LOAD-TRUCK.effect[1]",
+  "literal": "(not (at ?obj ?loc))",
+  "rules": {
+   "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+  }
+ },
+ {
+  "assertion_id": "LOAD-TRUCK.effect[2]",
+  "literal": "(at ?obj ?truck)",
+  "rules": {
+   "類別": "LOCM 沒看過 at(第1類(?obj), 第4類(?truck)) 這種狀態"
+  }
+ },
+ {
+  "assertion_id": "LOAD-TRUCK.add_effect_slot",
+  "literal": "⊥",
+  "rules": {
+   "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+  }
+ }
+]

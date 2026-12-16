@@ -1,0 +1,424 @@
+{
+ "domains": [
+  {
+   "domain": "blocks-01",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-02",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p10"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-03",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p15"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p25"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-04",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p05"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-05",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p06"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p16"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-06",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-07",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-08",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-09",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p08"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-10",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-11",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-12",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p15"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p25"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-13",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-14",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p15"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p25"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-15",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-16",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-17",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p15"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p25"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-18",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-19",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p07"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "blocks-20",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p11"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p13"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p00"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p01"
+    }
+   ]
+  }
+ ]
+}

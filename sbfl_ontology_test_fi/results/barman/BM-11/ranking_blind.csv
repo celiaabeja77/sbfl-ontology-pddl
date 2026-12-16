@@ -1,0 +1,111 @@
+case_id,assertion_id,action,section,component_type,literal,ef,ep,total_failure_traces,ochiai,best_rank,worst_rank,average_rank,tie_group_size
+BM-11,grasp.precondition[1],grasp,precondition,precondition_positive,(ontable ?c),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,grasp.precondition[2],grasp,precondition,precondition_positive,(handempty ?h),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,grasp.effect[1],grasp,effect,delete_effect,(not (ontable ?c)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,grasp.effect[2],grasp,effect,delete_effect,(not (handempty ?h)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,grasp.effect[3],grasp,effect,add_effect,(holding ?h ?c),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,leave.precondition[1],leave,precondition,precondition_positive,(holding ?h ?c),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,leave.effect[1],leave,effect,delete_effect,(not (holding ?h ?c)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,leave.effect[2],leave,effect,add_effect,(handempty ?h),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,leave.effect[3],leave,effect,add_effect,(ontable ?c),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.precondition[1],fill-shot,precondition,precondition_positive,(holding ?h1 ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.precondition[2],fill-shot,precondition,precondition_positive,(handempty ?h2),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.precondition[3],fill-shot,precondition,precondition_positive,(dispenses ?d ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.precondition[4],fill-shot,precondition,precondition_positive,(empty ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.precondition[5],fill-shot,precondition,precondition_positive,(clean ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.effect[1],fill-shot,effect,delete_effect,(not (empty ?s)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.effect[2],fill-shot,effect,add_effect,(contains ?s ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.effect[3],fill-shot,effect,delete_effect,(not (clean ?s)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.effect[4],fill-shot,effect,add_effect,(used ?s ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shot.precondition[1],empty-shot,precondition,precondition_positive,(holding ?h ?p),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shot.precondition[2],empty-shot,precondition,precondition_positive,(contains ?p ?b),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shot.effect[1],empty-shot,effect,delete_effect,(not (contains ?p ?b)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shot.effect[2],empty-shot,effect,add_effect,(empty ?p),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.precondition[1],clean-shot,precondition,precondition_positive,(holding ?h1 ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.precondition[2],clean-shot,precondition,precondition_positive,(handempty ?h2),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.precondition[3],clean-shot,precondition,precondition_positive,(empty ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.precondition[4],clean-shot,precondition,precondition_positive,(used ?s ?b),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.effect[1],clean-shot,effect,delete_effect,(not (used ?s ?b)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.effect[2],clean-shot,effect,add_effect,(clean ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.precondition[1],pour-shot-to-clean-shaker,precondition,precondition_positive,(holding ?h1 ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.precondition[2],pour-shot-to-clean-shaker,precondition,precondition_positive,(contains ?s ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.precondition[3],pour-shot-to-clean-shaker,precondition,precondition_positive,(empty ?d),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.precondition[4],pour-shot-to-clean-shaker,precondition,precondition_positive,(clean ?d),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.precondition[5],pour-shot-to-clean-shaker,precondition,precondition_positive,(shaker-level ?d ?l),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.precondition[6],pour-shot-to-clean-shaker,precondition,precondition_positive,(next ?l ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[1],pour-shot-to-clean-shaker,effect,delete_effect,(not (contains ?s ?i)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[2],pour-shot-to-clean-shaker,effect,add_effect,(empty ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[3],pour-shot-to-clean-shaker,effect,add_effect,(contains ?d ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[4],pour-shot-to-clean-shaker,effect,delete_effect,(not (empty ?d)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[5],pour-shot-to-clean-shaker,effect,delete_effect,(not (clean ?d)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[6],pour-shot-to-clean-shaker,effect,add_effect,(unshaked ?d),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[7],pour-shot-to-clean-shaker,effect,delete_effect,(not (shaker-level ?d ?l)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.effect[8],pour-shot-to-clean-shaker,effect,add_effect,(shaker-level ?d ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.precondition[1],pour-shot-to-used-shaker,precondition,precondition_positive,(holding ?h1 ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.precondition[2],pour-shot-to-used-shaker,precondition,precondition_positive,(contains ?s ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.precondition[3],pour-shot-to-used-shaker,precondition,precondition_positive,(unshaked ?d),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.precondition[4],pour-shot-to-used-shaker,precondition,precondition_positive,(shaker-level ?d ?l),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.precondition[5],pour-shot-to-used-shaker,precondition,precondition_positive,(next ?l ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.effect[1],pour-shot-to-used-shaker,effect,delete_effect,(not (contains ?s ?i)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.effect[2],pour-shot-to-used-shaker,effect,add_effect,(contains ?d ?i),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.effect[3],pour-shot-to-used-shaker,effect,add_effect,(empty ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.effect[4],pour-shot-to-used-shaker,effect,delete_effect,(not (shaker-level ?d ?l)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.effect[5],pour-shot-to-used-shaker,effect,add_effect,(shaker-level ?d ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.precondition[1],empty-shaker,precondition,precondition_positive,(holding ?h ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.precondition[2],empty-shaker,precondition,precondition_positive,(contains ?s ?b),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.precondition[3],empty-shaker,precondition,precondition_positive,(shaked ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.precondition[4],empty-shaker,precondition,precondition_positive,(shaker-level ?s ?l),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.precondition[5],empty-shaker,precondition,precondition_positive,(shaker-empty-level ?s ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.effect[1],empty-shaker,effect,delete_effect,(not (shaked ?s)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.effect[2],empty-shaker,effect,delete_effect,(not (shaker-level ?s ?l)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.effect[3],empty-shaker,effect,add_effect,(shaker-level ?s ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.effect[4],empty-shaker,effect,delete_effect,(not (contains ?s ?b)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.effect[5],empty-shaker,effect,add_effect,(empty ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shaker.precondition[1],clean-shaker,precondition,precondition_positive,(holding ?h1 ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shaker.precondition[2],clean-shaker,precondition,precondition_positive,(handempty ?h2),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shaker.precondition[3],clean-shaker,precondition,precondition_positive,(empty ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shaker.effect[1],clean-shaker,effect,add_effect,(clean ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[1],shake,precondition,precondition_positive,(holding ?h1 ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[2],shake,precondition,precondition_positive,(handempty ?h2),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[3],shake,precondition,precondition_positive,(contains ?s ?d1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[4],shake,precondition,precondition_positive,(contains ?s ?d2),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[5],shake,precondition,precondition_positive,(cocktail-part1 ?b ?d1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[6],shake,precondition,precondition_positive,(cocktail-part2 ?b ?d2),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.precondition[7],shake,precondition,precondition_positive,(unshaked ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.effect[1],shake,effect,delete_effect,(not (unshaked ?s)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.effect[2],shake,effect,delete_effect,(not (contains ?s ?d1)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.effect[3],shake,effect,delete_effect,(not (contains ?s ?d2)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.effect[4],shake,effect,add_effect,(shaked ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.effect[5],shake,effect,add_effect,(contains ?s ?b),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.effect[6],shake,effect,delete_effect,(not (cocktail-part1 ?b ?d1)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[1],pour-shaker-to-shot,precondition,precondition_positive,(holding ?h ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[2],pour-shaker-to-shot,precondition,precondition_positive,(shaked ?s),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[3],pour-shaker-to-shot,precondition,precondition_positive,(empty ?d),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[4],pour-shaker-to-shot,precondition,precondition_positive,(clean ?d),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[5],pour-shaker-to-shot,precondition,precondition_positive,(contains ?s ?b),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[6],pour-shaker-to-shot,precondition,precondition_positive,(shaker-level ?s ?l),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.precondition[7],pour-shaker-to-shot,precondition,precondition_positive,(next ?l1 ?l),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.effect[1],pour-shaker-to-shot,effect,delete_effect,(not (clean ?d)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.effect[2],pour-shaker-to-shot,effect,delete_effect,(not (empty ?d)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.effect[3],pour-shaker-to-shot,effect,add_effect,(contains ?d ?b),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.effect[4],pour-shaker-to-shot,effect,add_effect,(shaker-level ?s ?l1),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.effect[5],pour-shaker-to-shot,effect,delete_effect,(not (shaker-level ?s ?l)),2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,grasp.add_effect_slot,grasp,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,leave.add_effect_slot,leave,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,fill-shot.add_effect_slot,fill-shot,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shot.add_effect_slot,empty-shot,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shot.add_effect_slot,clean-shot,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-clean-shaker.add_effect_slot,pour-shot-to-clean-shaker,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shot-to-used-shaker.add_effect_slot,pour-shot-to-used-shaker,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,empty-shaker.add_effect_slot,empty-shaker,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,clean-shaker.add_effect_slot,clean-shaker,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,shake.add_effect_slot,shake,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,pour-shaker-to-shot.add_effect_slot,pour-shaker-to-shot,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,1,102,51.5,102
+BM-11,refill-shot.precondition[1],refill-shot,precondition,precondition_positive,(holding ?h1 ?s),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.precondition[2],refill-shot,precondition,precondition_positive,(handempty ?h2),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.precondition[3],refill-shot,precondition,precondition_positive,(dispenses ?d ?i),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.precondition[4],refill-shot,precondition,precondition_positive,(empty ?s),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.precondition[5],refill-shot,precondition,precondition_positive,(used ?s ?i),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.effect[1],refill-shot,effect,delete_effect,(not (empty ?s)),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.effect[2],refill-shot,effect,add_effect,(contains ?s ?i),0,2,2,0.0,103,110,106.5,8
+BM-11,refill-shot.add_effect_slot,refill-shot,effect,add_effect_slot,⊥,0,2,2,0.0,103,110,106.5,8

@@ -1,0 +1,340 @@
+{
+ "domains": [
+  {
+   "domain": "ferry-01",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-02",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p09"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p22"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-03",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p09"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p22"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-04",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-05",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-06",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p09"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p22"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-07",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-08",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-09",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p09"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p22"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p02"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-10",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-11",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-12",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-13",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-14",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-15",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  },
+  {
+   "domain": "ferry-16",
+   "traces": [
+    {
+     "trace_id": "S1",
+     "problem_id": "all_p01"
+    },
+    {
+     "trace_id": "S2",
+     "problem_id": "all_p04"
+    },
+    {
+     "trace_id": "F1",
+     "problem_id": "all_p02"
+    },
+    {
+     "trace_id": "F2",
+     "problem_id": "all_p05"
+    }
+   ]
+  }
+ ]
+}

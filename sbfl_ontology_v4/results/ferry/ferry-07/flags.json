@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "board.effect[3]",
+  "literal": "(not (empty-ferry))",
+  "rules": {
+   "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+  }
+ }
+]

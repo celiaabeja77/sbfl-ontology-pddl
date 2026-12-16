@@ -1,0 +1,78 @@
+{
+ "describe": [
+  "- 第1類(?p)、第2類(?from/?to)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第1類(?p)　共同的勾：at 第1格、oriented-down 第1格、oriented-left 第1格、oriented-right 第1格　；上一層：第1類(?p)、第2類(?from/?to)",
+  "- 第2類(?from/?to)　共同的勾：at 第2格、clear 第1格、is-goal 第1格、move-dir-down 第1格、move-dir-down 第2格、move-dir-left 第1格、move-dir-left 第2格、move-dir-right 第1格、move-dir-right 第2格、move-dir-up 第1格、move-dir-up 第2格　；上一層：第1類(?p)、第2類(?from/?to)",
+  "- 「是一種」：第1類(?p) 裡有 1/4 個是 oriented-down → oriented-down 是一種 第1類(?p)",
+  "- 「是一種」：第1類(?p) 裡有 1/4 個是 oriented-left → oriented-left 是一種 第1類(?p)",
+  "- 「是一種」：第1類(?p) 裡有 2/4 個是 oriented-right → oriented-right 是一種 第1類(?p)",
+  "- 「是一種」：第2類(?from/?to) 裡有 4/34 個是 is-goal → is-goal 是一種 第2類(?from/?to)"
+ ],
+ "allowed": {
+  "at/1": [
+   1
+  ],
+  "at/2": [
+   2
+  ],
+  "clear/1": [
+   2
+  ],
+  "is-goal/1": [
+   2
+  ],
+  "move-dir-down/1": [
+   2
+  ],
+  "move-dir-down/2": [
+   2
+  ],
+  "move-dir-left/1": [
+   2
+  ],
+  "move-dir-left/2": [
+   2
+  ],
+  "move-dir-right/1": [
+   2
+  ],
+  "move-dir-right/2": [
+   2
+  ],
+  "move-dir-up/1": [
+   2
+  ],
+  "move-dir-up/2": [
+   2
+  ],
+  "oriented-down/1": [
+   1
+  ],
+  "oriented-left/1": [
+   1
+  ],
+  "oriented-right/1": [
+   1
+  ]
+ },
+ "maybe": {
+  "clear/1": [
+   2
+  ],
+  "is-goal/1": [
+   2
+  ],
+  "oriented-down/1": [
+   2
+  ],
+  "oriented-left/1": [
+   2
+  ],
+  "oriented-right/1": [
+   2
+  ],
+  "oriented-up/1": [
+   2
+  ]
+ }
+}

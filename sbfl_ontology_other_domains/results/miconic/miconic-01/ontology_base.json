@@ -1,0 +1,1253 @@
+{
+ "case": "miconic-01",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "destin",
+  "lift-at",
+  "origin"
+ ],
+ "learned_state_predicates": [
+  "above",
+  "boarded",
+  "floor",
+  "passenger",
+  "served"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "floor",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "floor",
+     [
+      0
+     ],
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [
+    1
+   ],
+   "name": "above",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "above",
+     [
+      0,
+      1
+     ],
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state2",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": "投票平手",
+   "perms": [],
+   "top_votes": [
+    [
+     "floor",
+     [
+      0
+     ],
+     4,
+     0
+    ],
+    [
+     "lift-at",
+     [
+      0
+     ],
+     4,
+     0
+    ]
+   ],
+   "tie": [
+    "floor",
+    "lift-at"
+   ]
+  },
+  {
+   "id": "sort1_state3",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state0",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "passenger",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "passenger",
+     [
+      0
+     ],
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state1",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "boarded",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state2",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "served",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "served",
+     [
+      0
+     ],
+     9,
+     0
+    ]
+   ]
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "floor",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   },
+   {
+    "predicate": "above",
+    "tracked_pos": 0,
+    "state": "sort1_state1"
+   }
+  ],
+  "2": [
+   {
+    "predicate": "passenger",
+    "tracked_pos": 0,
+    "state": "sort2_state0"
+   },
+   {
+    "predicate": "boarded",
+    "tracked_pos": 0,
+    "state": "sort2_state1"
+   },
+   {
+    "predicate": "served",
+    "tracked_pos": 0,
+    "state": "sort2_state2"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "board": {
+   "0": 1,
+   "1": 2
+  },
+  "up": {
+   "0": 1,
+   "1": 1
+  },
+  "depart": {
+   "0": 1,
+   "1": 2
+  },
+  "down": {
+   "1": 1,
+   "0": 1
+  }
+ },
+ "actions": {
+  "board": {
+   "parameters": [
+    "?f",
+    "?p"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "passenger",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "origin",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?f"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 9
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "boarded",
+     "state": "sort2_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "passenger",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f",
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?p",
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?f"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f",
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "depart": {
+   "parameters": [
+    "?f",
+    "?p"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "boarded",
+     "state": "sort2_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "destin",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?f"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 9
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "served",
+     "state": "sort2_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "boarded",
+     "state": "sort2_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f",
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f",
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?p",
+      "?f"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "down": {
+   "parameters": [
+    "?f1",
+    "?f2"
+   ],
+   "requires": [
+    {
+     "predicate": "above",
+     "state": "sort1_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f2",
+       "?f1"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f1"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f2"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state3",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f1"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "above",
+     "state": "sort1_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f2",
+       "?f1"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f1"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f1",
+      "?f1"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f1",
+      "?f2"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?f2",
+      "?f1"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?f2",
+      "?f2"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?f1"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?f2"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f1",
+      "?f1"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f1",
+      "?f2"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?f2",
+      "?f1"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?f2",
+      "?f2"
+     ],
+     "violated_in_plans": 2
+    }
+   ]
+  },
+  "up": {
+   "parameters": [
+    "?f1",
+    "?f2"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f1"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "floor",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f2"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "above",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f1",
+       "?f2"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f2"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f1"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "floor",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?f2"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f1",
+      "?f1"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f1",
+      "?f2"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?f2",
+      "?f1"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "destin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?f2",
+      "?f2"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?f1"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "lift-at",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?f2"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?f1",
+      "?f1"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?f1",
+      "?f2"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?f2",
+      "?f1"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "origin",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?f2",
+      "?f2"
+     ],
+     "violated_in_plans": 3
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 0,
+ "goal_predicates_treated_dynamic": [
+  "served"
+ ],
+ "plan_ids": {
+  "S1": "all_p00",
+  "S2": "all_p02",
+  "F1": "all_p01",
+  "F2": "all_p04"
+ }
+}

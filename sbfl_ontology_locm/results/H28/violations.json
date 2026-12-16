@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "UNLOAD-TRUCK.precondition[5]",
+  "literal": "(in ?truck ?obj)",
+  "rules": {
+   "類別": "LOCM 沒看過 in(第4類(?truck), 第1類(?obj)) 這種狀態"
+  }
+ }
+]

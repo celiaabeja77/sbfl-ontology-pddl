@@ -1,0 +1,44 @@
+assertion_id,literal,ochiai,違反LOCM規則,規則1～5分數,best_rank,worst_rank
+load.add_effect_slot,⊥,0.7071067811865475,0,4,1,1
+drive.precondition[1],(at ?x ?y),0.7071067811865475,0,0,2,36
+drive.effect[1],(not (at ?x ?y)),0.7071067811865475,0,0,2,36
+drive.effect[2],(at ?x ?z),0.7071067811865475,0,0,2,36
+lift.precondition[1],(at ?x ?p),0.7071067811865475,0,0,2,36
+lift.precondition[2],(available ?x),0.7071067811865475,0,0,2,36
+lift.precondition[3],(at ?y ?p),0.7071067811865475,0,0,2,36
+lift.precondition[4],(on ?y ?z),0.7071067811865475,0,0,2,36
+lift.precondition[5],(clear ?y),0.7071067811865475,0,0,2,36
+lift.effect[1],(not (at ?y ?p)),0.7071067811865475,0,0,2,36
+lift.effect[2],(lifting ?x ?y),0.7071067811865475,0,0,2,36
+lift.effect[3],(not (clear ?y)),0.7071067811865475,0,0,2,36
+lift.effect[4],(not (available ?x)),0.7071067811865475,0,0,2,36
+lift.effect[5],(clear ?z),0.7071067811865475,0,0,2,36
+lift.effect[6],(not (on ?y ?z)),0.7071067811865475,0,0,2,36
+lift.effect[7],(not (at ?z ?p)),0.7071067811865475,0,0,2,36
+drop.precondition[1],(at ?x ?p),0.7071067811865475,0,0,2,36
+drop.precondition[2],(at ?z ?p),0.7071067811865475,0,0,2,36
+drop.precondition[3],(clear ?z),0.7071067811865475,0,0,2,36
+drop.precondition[4],(lifting ?x ?y),0.7071067811865475,0,0,2,36
+load.precondition[1],(at ?x ?p),0.7071067811865475,0,0,2,36
+load.precondition[2],(at ?z ?p),0.7071067811865475,0,0,2,36
+load.precondition[3],(lifting ?x ?y),0.7071067811865475,0,0,2,36
+load.effect[1],(not (lifting ?x ?y)),0.7071067811865475,0,0,2,36
+load.effect[2],(in ?y ?z),0.7071067811865475,0,0,2,36
+load.effect[3],(available ?x),0.7071067811865475,0,0,2,36
+unload.precondition[1],(at ?x ?p),0.7071067811865475,0,0,2,36
+unload.precondition[2],(at ?z ?p),0.7071067811865475,0,0,2,36
+unload.precondition[3],(available ?x),0.7071067811865475,0,0,2,36
+unload.precondition[4],(in ?y ?z),0.7071067811865475,0,0,2,36
+unload.effect[1],(not (in ?y ?z)),0.7071067811865475,0,0,2,36
+unload.effect[2],(not (available ?x)),0.7071067811865475,0,0,2,36
+unload.effect[3],(lifting ?x ?y),0.7071067811865475,0,0,2,36
+drive.add_effect_slot,⊥,0.7071067811865475,0,0,2,36
+lift.add_effect_slot,⊥,0.7071067811865475,0,0,2,36
+unload.add_effect_slot,⊥,0.7071067811865475,0,0,2,36
+drop.effect[1],(available ?x),0.0,0,0,37,43
+drop.effect[2],(not (lifting ?x ?y)),0.0,0,0,37,43
+drop.effect[3],(at ?y ?p),0.0,0,0,37,43
+drop.effect[4],(not (clear ?z)),0.0,0,0,37,43
+drop.effect[5],(clear ?y),0.0,0,0,37,43
+drop.effect[6],(on ?y ?z),0.0,0,0,37,43
+drop.add_effect_slot,⊥,0.0,0,4,37,43

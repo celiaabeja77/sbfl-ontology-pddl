@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "UNLOAD-TRUCK.effect[3]",
+  "literal": "(not (OBJ ?obj))",
+  "rules": {
+   "動到固定的事": "obj 是固定不變的，效果卻拿掉它"
+  }
+ }
+]

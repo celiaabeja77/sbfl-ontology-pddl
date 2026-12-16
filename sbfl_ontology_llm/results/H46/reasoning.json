@@ -1,0 +1,5112 @@
+{
+ "case": "H46",
+ "sbfl": {
+  "ontology_file": null,
+  "rules": null,
+  "statuses": null,
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 15,
+  "ontology_plans": {},
+  "constraint_log": []
+ },
+ "base_r14": {
+  "ontology_file": "ontology_base.json",
+  "rules": "1-4",
+  "statuses": [
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 1,
+  "ontology_plans": {
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "FLY-AIRPLANE.precondition[2]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "FLY-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "UNLOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(city ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-from ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-to ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[2]",
+    "target_literal": "(AIRPORT ?loc-from)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[3]",
+    "target_literal": "(AIRPORT ?loc-to)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "base": {
+  "ontology_file": "ontology_base.json",
+  "rules": "1-5",
+  "statuses": [
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 1,
+  "ontology_plans": {
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "FLY-AIRPLANE.precondition[2]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "FLY-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "UNLOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(city ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-from ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-to ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[2]",
+    "target_literal": "(AIRPORT ?loc-from)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[3]",
+    "target_literal": "(AIRPORT ?loc-to)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "llmA": {
+  "ontology_file": "ontology_llmA.json",
+  "rules": "1-5",
+  "statuses": [
+   "LLM命名",
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 4,
+  "ontology_plans": {
+   "DRIVE-TRUCK.precondition[2]": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.add_effect_slot": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "FLY-AIRPLANE.precondition[2]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "FLY-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ],
+   "UNLOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "UNLOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.precondition[2]",
+    "target_literal": "(LOCATION ?loc-from)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(city ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-from ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-to ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(3) 找不到對應的 add → add effect 空位",
+    "target": "DRIVE-TRUCK.add_effect_slot"
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "找不到對應，但非 add，不加分",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[2]",
+    "target_literal": "(AIRPORT ?loc-from)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[3]",
+    "target_literal": "(AIRPORT ?loc-to)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "llmB": {
+  "ontology_file": "ontology_llmB.json",
+  "rules": "1-5",
+  "statuses": [
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 1,
+  "ontology_plans": {
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "FLY-AIRPLANE.precondition[2]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "FLY-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(city ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[2]",
+    "target_literal": "(AIRPORT ?loc-from)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[3]",
+    "target_literal": "(AIRPORT ?loc-to)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "llmAB": {
+  "ontology_file": "ontology_llmAB.json",
+  "rules": "1-5",
+  "statuses": [
+   "LLM命名",
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 4,
+  "ontology_plans": {
+   "DRIVE-TRUCK.precondition[2]": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.add_effect_slot": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "FLY-AIRPLANE.precondition[2]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "FLY-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ],
+   "UNLOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "UNLOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.precondition[2]",
+    "target_literal": "(LOCATION ?loc-from)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(city ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(3) 找不到對應的 add → add effect 空位",
+    "target": "DRIVE-TRUCK.add_effect_slot"
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "找不到對應，但非 add，不加分",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[2]",
+    "target_literal": "(AIRPORT ?loc-from)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[3]",
+    "target_literal": "(AIRPORT ?loc-to)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "llmA_anon": {
+  "ontology_file": "ontology_llmA_anon.json",
+  "rules": "1-5",
+  "statuses": [
+   "LLM命名",
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 4,
+  "ontology_plans": {
+   "DRIVE-TRUCK.precondition[2]": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.add_effect_slot": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "FLY-AIRPLANE.precondition[2]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "FLY-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ],
+   "UNLOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "UNLOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.precondition[2]",
+    "target_literal": "(LOCATION ?loc-from)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(city ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-from ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(in-city ?loc-to ?city)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(3) 找不到對應的 add → add effect 空位",
+    "target": "DRIVE-TRUCK.add_effect_slot"
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "找不到對應，但非 add，不加分",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-from)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[2]",
+    "target_literal": "(AIRPORT ?loc-from)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc-to)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "FLY-AIRPLANE.precondition[3]",
+    "target_literal": "(AIRPORT ?loc-to)"
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(location ?loc)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(truck ?truck)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "llmB_anon": {
+  "ontology_file": "ontology_llmB_anon.json",
+  "rules": "1-5",
+  "statuses": [
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 1,
+  "ontology_plans": {
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ },
+ "llmAB_anon": {
+  "ontology_file": "ontology_llmAB_anon.json",
+  "rules": "1-5",
+  "statuses": [
+   "LLM命名",
+   "已命名",
+   "靜態"
+  ],
+  "sbfl_top_group_size": 15,
+  "reranked_top_group_size": 4,
+  "ontology_plans": {
+   "DRIVE-TRUCK.precondition[2]": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.add_effect_slot": [
+    "F1",
+    "F2"
+   ],
+   "DRIVE-TRUCK.effect[2]": [
+    "F1",
+    "F2"
+   ],
+   "LOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "LOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ],
+   "UNLOAD-AIRPLANE.precondition[3]": [
+    "F1",
+    "F2",
+    "S1",
+    "S2"
+   ],
+   "UNLOAD-TRUCK.precondition[3]": [
+    "F1",
+    "F2"
+   ]
+  },
+  "constraint_log": [
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.precondition[2]",
+    "target_literal": "(LOCATION ?loc-from)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(3) 找不到對應的 add → add effect 空位",
+    "target": "DRIVE-TRUCK.add_effect_slot"
+   },
+   {
+    "action": "drive-truck",
+    "part": "add effect",
+    "constraint": "(at ?truck ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "DRIVE-TRUCK.effect[2]",
+    "target_literal": "(in ?truck ?loc-to)"
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "找不到對應，但非 add，不加分",
+    "target": null
+   },
+   {
+    "action": "drive-truck",
+    "part": "delete effect",
+    "constraint": "(at ?truck ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-from)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc-to)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "add effect",
+    "constraint": "(at ?airplane ?loc-to)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "fly-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?airplane ?loc-from)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(airplane ?airplane)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "precondition",
+    "constraint": "(obj ?obj)",
+    "source": "初始狀態交集",
+    "status": "靜態",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "add effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-airplane",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "LOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "load-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "add effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "load-truck",
+    "part": "delete effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(at ?airplane ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-AIRPLANE.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-airplane",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-airplane",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?airplane)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2",
+     "S1",
+     "S2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(airport ?loc)",
+    "source": "LOCM",
+    "status": "LLM命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(2) 疑似替換",
+    "target": "UNLOAD-TRUCK.precondition[3]",
+    "target_literal": "(LOCATION ?loc)"
+   },
+   {
+    "action": "unload-truck",
+    "part": "precondition",
+    "constraint": "(at ?truck ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "add effect",
+    "constraint": "(at ?obj ?loc)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   },
+   {
+    "action": "unload-truck",
+    "part": "delete effect",
+    "constraint": "(in ?obj ?truck)",
+    "source": "LOCM",
+    "status": "已命名",
+    "support_plans": [
+     "F1",
+     "F2"
+    ],
+    "rule": "(1) 滿足",
+    "target": null
+   }
+  ]
+ }
+}

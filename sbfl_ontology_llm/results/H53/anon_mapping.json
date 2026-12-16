@@ -1,0 +1,127 @@
+{
+ "seed": 0,
+ "code_to_original": {
+  "predicates": {
+   "pr1": "obj",
+   "pr2": "in-city",
+   "pr3": "airport",
+   "pr4": "city",
+   "pr5": "in",
+   "pr6": "at",
+   "pr7": "airplane",
+   "pr8": "truck",
+   "pr9": "location"
+  },
+  "actions": {
+   "act1": "unload-truck",
+   "act2": "drive-truck",
+   "act3": "unload-airplane",
+   "act4": "fly-airplane",
+   "act5": "load-airplane",
+   "act6": "load-truck"
+  },
+  "types": {},
+  "objects": {
+   "o1": "t0",
+   "o2": "a1",
+   "o3": "p3",
+   "o4": "l01",
+   "o5": "t1",
+   "o6": "c3",
+   "o7": "a0",
+   "o8": "p2",
+   "o9": "p1",
+   "o10": "a7",
+   "o11": "t2",
+   "o12": "t3",
+   "o13": "l21",
+   "o14": "l32",
+   "o15": "a5",
+   "o16": "l00",
+   "o17": "c2",
+   "o18": "l31",
+   "o19": "p5",
+   "o20": "l02",
+   "o21": "c1",
+   "o22": "l22",
+   "o23": "a2",
+   "o24": "a3",
+   "o25": "c0",
+   "o26": "a4",
+   "o27": "l20",
+   "o28": "p0",
+   "o29": "l30",
+   "o30": "l11",
+   "o31": "p4",
+   "o32": "l10",
+   "o33": "a6",
+   "o34": "a8",
+   "o35": "l12"
+  },
+  "action_parameters": {
+   "act6": {
+    "?v1": "?obj",
+    "?v2": "?truck",
+    "?v3": "?loc"
+   },
+   "act5": {
+    "?v1": "?obj",
+    "?v2": "?airplane",
+    "?v3": "?loc"
+   },
+   "act1": {
+    "?v1": "?obj",
+    "?v2": "?truck",
+    "?v3": "?loc"
+   },
+   "act3": {
+    "?v1": "?obj",
+    "?v2": "?airplane",
+    "?v3": "?loc"
+   },
+   "act2": {
+    "?v1": "?truck",
+    "?v2": "?loc-from",
+    "?v3": "?loc-to",
+    "?v4": "?city"
+   },
+   "act4": {
+    "?v1": "?airplane",
+    "?v2": "?loc-from",
+    "?v3": "?loc-to"
+   }
+  },
+  "predicate_parameters": {
+   "pr1": {
+    "?v1": "?obj"
+   },
+   "pr8": {
+    "?v1": "?truck"
+   },
+   "pr9": {
+    "?v1": "?loc"
+   },
+   "pr7": {
+    "?v1": "?airplane"
+   },
+   "pr4": {
+    "?v1": "?city"
+   },
+   "pr3": {
+    "?v1": "?airport"
+   },
+   "pr6": {
+    "?v1": "?obj",
+    "?v2": "?loc"
+   },
+   "pr5": {
+    "?v1": "?obj1",
+    "?v2": "?obj2"
+   },
+   "pr2": {
+    "?v1": "?obj",
+    "?v2": "?city"
+   }
+  }
+ }
+}

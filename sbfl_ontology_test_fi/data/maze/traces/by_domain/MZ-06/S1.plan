@@ -1,0 +1,7 @@
+(move-down player-1 loc-3-7 loc-4-7)
+(move-down player-1 loc-4-7 loc-5-7)
+(move-down player-1 loc-5-7 loc-6-7)
+(move-down player-1 loc-6-7 loc-7-7)
+(move-left player-1 loc-7-7 loc-7-6)
+(move-left player-1 loc-7-6 loc-7-5)
+(move-left player-1 loc-7-5 loc-7-4)

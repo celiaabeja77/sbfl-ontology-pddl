@@ -1,0 +1,10 @@
+{
+ "不知道": [
+  "isgoal",
+  "iswater"
+ ],
+ "還是固定的": [
+  "adjacent",
+  "ontrail"
+ ]
+}

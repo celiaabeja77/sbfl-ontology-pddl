@@ -1,0 +1,99 @@
+{
+ "key": "b2c414a5e6c214fc828c564e53dea8bd0ff5f5ca176f0d8a77b890c5ed65957f",
+ "case": "H28",
+ "task": "B",
+ "unit": "load-airplane",
+ "anonymized": false,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (airplane ?airplane)\n  (airport ?airport)\n  (at ?obj ?loc)\n  (city ?city)\n  (in ?obj1 ?obj2)\n  (in-city ?obj ?city)\n  (location ?loc)\n  (obj ?obj)\n  (truck ?truck)\nActions:\n  (drive-truck ?truck ?loc-from ?loc-to ?city)\n  (fly-airplane ?airplane ?loc-from ?loc-to)\n  (load-airplane ?obj ?airplane ?loc)\n  (load-truck ?obj ?truck ?loc)\n  (unload-airplane ?obj ?airplane ?loc)\n  (unload-truck ?obj ?truck ?loc)\n\n## Example plans\nPlan 1:\n  1. (load-airplane p1 a1 l10)\n  2. (fly-airplane a1 l10 l00)\n  3. (unload-airplane p1 a1 l00)\n  4. (fly-airplane a4 l20 l10)\n  5. (load-airplane p0 a4 l10)\n  6. (fly-airplane a4 l10 l20)\n  7. (unload-airplane p0 a4 l20)\nPlan 2:\n  1. (load-airplane p4 a5 l20)\n  2. (fly-airplane a5 l20 l10)\n  3. (unload-airplane p4 a5 l10)\n  4. (load-airplane p2 a5 l10)\n  5. (load-airplane p1 a5 l10)\n  6. (fly-airplane a5 l10 l50)\n  7. (unload-airplane p2 a5 l50)\n  8. (unload-airplane p1 a5 l50)\n  9. (load-airplane p3 a3 l30)\n  10. (fly-airplane a3 l30 l50)\n  11. (unload-airplane p3 a3 l50)\n  12. (load-airplane p0 a2 l30)\n  13. (fly-airplane a2 l30 l40)\n  14. (unload-airplane p0 a2 l40)\nPlan 3:\n  1. (load-airplane p0 a5 l00)\n  2. (fly-airplane a5 l00 l10)\n  3. (unload-airplane p0 a5 l10)\n  4. (load-truck p0 t1 l10)\n  5. (drive-truck t1 l10 l11 c1)\n  6. (unload-truck p0 t1 l11)\nPlan 4:\n  1. (drive-truck t1 l10 l11 c1)\n  2. (load-truck p2 t1 l11)\n  3. (drive-truck t1 l11 l10 c1)\n  4. (load-truck p4 t1 l10)\n  5. (unload-truck p2 t1 l10)\n  6. (drive-truck t0 l00 l01 c0)\n  7. (load-truck p5 t0 l01)\n  8. (drive-truck t0 l01 l00 c0)\n  9. (unload-truck p5 t0 l00)\n  10. (load-airplane p0 a5 l10)\n  11. (fly-airplane a5 l10 l00)\n  12. (unload-airplane p0 a5 l00)\n  13. (load-truck p0 t0 l00)\n  14. (drive-truck t0 l00 l02 c0)\n  15. (load-truck p1 t0 l02)\n  16. (unload-truck p0 t0 l02)\n  17. (drive-truck t0 l02 l00 c0)\n  18. (unload-truck p1 t0 l00)\n  19. (load-airplane p1 a5 l00)\n  20. (fly-airplane a5 l00 l10)\n  21. (unload-airplane p1 a5 l10)\n  22. (load-truck p1 t1 l10)\n  23. (drive-truck t1 l10 l12 c1)\n  24. (unload-truck p4 t1 l12)\n  25. (unload-truck p1 t1 l12)\n\n## Action (load-airplane ?obj ?airplane ?loc)\nExecutions of load-airplane across the 4 plans (10):\n  plan 1, step 1: (load-airplane p1 a1 l10)\n  plan 1, step 5: (load-airplane p0 a4 l10)\n  plan 2, step 1: (load-airplane p4 a5 l20)\n  plan 2, step 4: (load-airplane p2 a5 l10)\n  plan 2, step 5: (load-airplane p1 a5 l10)\n  plan 2, step 9: (load-airplane p3 a3 l30)\n  plan 2, step 12: (load-airplane p0 a2 l30)\n  plan 3, step 1: (load-airplane p0 a5 l00)\n  plan 4, step 10: (load-airplane p0 a5 l10)\n  plan 4, step 19: (load-airplane p1 a5 l00)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (in ?obj ?airplane)\n  deletes (at ?obj ?loc)\n  requires (at ?airplane ?loc)\n  requires (at ?obj ?loc)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of load-airplane listed above, as a fact of the initial state of that plan:\n  (airplane ?airplane)   held for 10 of 10 execution(s), 4 plan(s)\n  (airport ?loc)   held for 10 of 10 execution(s), 4 plan(s)\n  (location ?loc)   held for 10 of 10 execution(s), 4 plan(s)\n  (obj ?obj)   held for 10 of 10 execution(s), 4 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"load-airplane\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"load-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly requires the second argument to be an airplane, making this a necessary type constraint.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically load at airports in these examples, the fundamental requirement for loading is simply that the object and vehicle are co-located at some valid location, not specifically an airport.\"\n    },\n    {\n      \"literal\": \"(location ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The existence of a location is implied by the requirement for objects to be 'at' that location; it does not need to be explicitly stated as a precondition if (at) predicates are already required.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The type of the object being loaded is implied by its presence in the domain and the 'at' predicate; it does not need to be a separate explicit precondition for the action.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "load-airplane",
+  "decisions": [
+   {
+    "literal": "(airplane ?airplane)",
+    "verdict": "keep",
+    "rationale": "The action signature explicitly requires the second argument to be an airplane, making this a necessary type constraint."
+   },
+   {
+    "literal": "(airport ?loc)",
+    "verdict": "drop",
+    "rationale": "While airplanes typically load at airports in these examples, the fundamental requirement for loading is simply that the object and vehicle are co-located at some valid location, not specifically an airport."
+   },
+   {
+    "literal": "(location ?loc)",
+    "verdict": "drop",
+    "rationale": "The existence of a location is implied by the requirement for objects to be 'at' that location; it does not need to be explicitly stated as a precondition if (at) predicates are already required."
+   },
+   {
+    "literal": "(obj ?obj)",
+    "verdict": "drop",
+    "rationale": "The type of the object being loaded is implied by its presence in the domain and the 'at' predicate; it does not need to be a separate explicit precondition for the action."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 24.219,
+ "timestamp": "2026-12-03T18:57:04+00:00",
+ "ollama_stats": {
+  "total_duration": 24217774832,
+  "load_duration": 241516201,
+  "prompt_eval_count": 1783,
+  "eval_count": 286,
+  "eval_duration": 22663840000,
+  "done_reason": "stop"
+ }
+}

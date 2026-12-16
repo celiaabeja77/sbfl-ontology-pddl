@@ -1,0 +1,275 @@
+{
+ "ferry-01": {
+  "type": "新增",
+  "gold": "debark.effect[4]",
+  "action": "debark",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at-ferry",
+    "?loc"
+   ]
+  ]
+ },
+ "ferry-02": {
+  "type": "新增",
+  "gold": "sail.effect[3]",
+  "action": "sail",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "empty-ferry"
+   ]
+  ]
+ },
+ "ferry-03": {
+  "type": "新增",
+  "gold": "sail.effect[3]",
+  "action": "sail",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "location",
+    "?from"
+   ]
+  ]
+ },
+ "ferry-04": {
+  "type": "新增",
+  "gold": "debark.effect[4]",
+  "action": "debark",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "location",
+    "?loc"
+   ]
+  ]
+ },
+ "ferry-05": {
+  "type": "新增",
+  "gold": "sail.effect[3]",
+  "action": "sail",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "not-eq",
+    "?from",
+    "?to"
+   ]
+  ]
+ },
+ "ferry-06": {
+  "type": "新增",
+  "gold": "sail.effect[3]",
+  "action": "sail",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "not-eq",
+    "?to",
+    "?from"
+   ]
+  ]
+ },
+ "ferry-07": {
+  "type": "刪除",
+  "gold": "debark.add_effect_slot",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "empty-ferry"
+   ]
+  ],
+  "new": null
+ },
+ "ferry-08": {
+  "type": "替換",
+  "gold": "debark.effect[2]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "empty-ferry"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "location",
+    "?loc"
+   ]
+  ]
+ },
+ "ferry-09": {
+  "type": "替換",
+  "gold": "sail.effect[2]",
+  "action": "sail",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "at-ferry",
+    "?from"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "empty-ferry"
+   ]
+  ]
+ },
+ "ferry-10": {
+  "type": "替換",
+  "gold": "debark.effect[3]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "on",
+    "?car"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "location",
+    "?loc"
+   ]
+  ]
+ },
+ "ferry-11": {
+  "type": "替換",
+  "gold": "debark.effect[2]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "empty-ferry"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "on",
+    "?loc"
+   ]
+  ]
+ },
+ "ferry-12": {
+  "type": "替換",
+  "gold": "sail.effect[2]",
+  "action": "sail",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "at-ferry",
+    "?from"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "not-eq",
+    "?from",
+    "?to"
+   ]
+  ]
+ },
+ "ferry-13": {
+  "type": "替換",
+  "gold": "debark.effect[2]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "empty-ferry"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "car",
+    "?car"
+   ]
+  ]
+ },
+ "ferry-14": {
+  "type": "替換",
+  "gold": "debark.effect[2]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "empty-ferry"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "location",
+    "?car"
+   ]
+  ]
+ },
+ "ferry-15": {
+  "type": "替換",
+  "gold": "debark.effect[2]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "empty-ferry"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "car",
+    "?loc"
+   ]
+  ]
+ },
+ "ferry-16": {
+  "type": "替換",
+  "gold": "debark.effect[3]",
+  "action": "debark",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "on",
+    "?car"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at-ferry",
+    "?loc"
+   ]
+  ]
+ }
+}

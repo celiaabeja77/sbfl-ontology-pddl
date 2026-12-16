@@ -1,0 +1,26 @@
+assertion_id,literal,ochiai,違反LOCM規則,規則1～5分數,best_rank,worst_rank
+board.effect[3],(not (empty-ferry)),0.7071067811865475,0,4,1,2
+debark.effect[4],(not (location ?loc)),0.7071067811865475,0,4,1,2
+sail.precondition[1],(not-eq ?from ?to),0.7071067811865475,0,0,3,25
+sail.precondition[2],(location ?from),0.7071067811865475,0,0,3,25
+sail.precondition[3],(location ?to),0.7071067811865475,0,0,3,25
+sail.precondition[4],(at-ferry ?from),0.7071067811865475,0,0,3,25
+sail.effect[1],(at-ferry ?to),0.7071067811865475,0,0,3,25
+sail.effect[2],(not (at-ferry ?from)),0.7071067811865475,0,0,3,25
+board.precondition[1],(car ?car),0.7071067811865475,0,0,3,25
+board.precondition[2],(location ?loc),0.7071067811865475,0,0,3,25
+board.precondition[3],(at ?car ?loc),0.7071067811865475,0,0,3,25
+board.precondition[4],(at-ferry ?loc),0.7071067811865475,0,0,3,25
+board.precondition[5],(empty-ferry),0.7071067811865475,0,0,3,25
+board.effect[1],(on ?car),0.7071067811865475,0,0,3,25
+board.effect[2],(not (at ?car ?loc)),0.7071067811865475,0,0,3,25
+debark.precondition[1],(car ?car),0.7071067811865475,0,0,3,25
+debark.precondition[2],(location ?loc),0.7071067811865475,0,0,3,25
+debark.precondition[3],(on ?car),0.7071067811865475,0,0,3,25
+debark.precondition[4],(at-ferry ?loc),0.7071067811865475,0,0,3,25
+debark.effect[1],(at ?car ?loc),0.7071067811865475,0,0,3,25
+debark.effect[2],(empty-ferry),0.7071067811865475,0,0,3,25
+debark.effect[3],(not (on ?car)),0.7071067811865475,0,0,3,25
+sail.add_effect_slot,⊥,0.7071067811865475,0,0,3,25
+board.add_effect_slot,⊥,0.7071067811865475,0,0,3,25
+debark.add_effect_slot,⊥,0.7071067811865475,0,0,3,25

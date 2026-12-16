@@ -1,0 +1,334 @@
+{
+ "blocks-01": {
+  "type": "新增",
+  "gold": "pick-up.precondition[4]",
+  "action": "pick-up",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "holding",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-02": {
+  "type": "新增",
+  "gold": "stack.precondition[3]",
+  "action": "stack",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "ontable",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-03": {
+  "type": "新增",
+  "gold": "unstack.precondition[4]",
+  "action": "unstack",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "holding",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-04": {
+  "type": "新增",
+  "gold": "unstack.effect[6]",
+  "action": "unstack",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "ontable",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-05": {
+  "type": "新增",
+  "gold": "stack.effect[6]",
+  "action": "stack",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "ontable",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-06": {
+  "type": "新增",
+  "gold": "put-down.precondition[2]",
+  "action": "put-down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "handempty"
+   ]
+  ]
+ },
+ "blocks-07": {
+  "type": "新增",
+  "gold": "put-down.precondition[2]",
+  "action": "put-down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "clear",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-08": {
+  "type": "新增",
+  "gold": "put-down.precondition[2]",
+  "action": "put-down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "ontable",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-09": {
+  "type": "新增",
+  "gold": "unstack.precondition[4]",
+  "action": "unstack",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "ontable",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-10": {
+  "type": "刪除",
+  "gold": "put-down.add_effect_slot",
+  "action": "put-down",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "handempty"
+   ]
+  ],
+  "new": null
+ },
+ "blocks-11": {
+  "type": "刪除",
+  "gold": "pick-up.add_effect_slot",
+  "action": "pick-up",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "holding",
+    "?x"
+   ]
+  ],
+  "new": null
+ },
+ "blocks-12": {
+  "type": "替換",
+  "gold": "unstack.precondition[3]",
+  "action": "unstack",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "handempty"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "clear",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-13": {
+  "type": "替換",
+  "gold": "put-down.precondition[1]",
+  "action": "put-down",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "holding",
+    "?x"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "clear",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-14": {
+  "type": "替換",
+  "gold": "unstack.precondition[2]",
+  "action": "unstack",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "clear",
+    "?x"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "on",
+    "?y",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-15": {
+  "type": "替換",
+  "gold": "pick-up.precondition[3]",
+  "action": "pick-up",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "handempty"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "holding",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-16": {
+  "type": "替換",
+  "gold": "unstack.effect[2]",
+  "action": "unstack",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "clear",
+    "?y"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "holding",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-17": {
+  "type": "替換",
+  "gold": "unstack.precondition[1]",
+  "action": "unstack",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "on",
+    "?x",
+    "?y"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "ontable",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-18": {
+  "type": "替換",
+  "gold": "unstack.effect[2]",
+  "action": "unstack",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "clear",
+    "?y"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "ontable",
+    "?y"
+   ]
+  ]
+ },
+ "blocks-19": {
+  "type": "替換",
+  "gold": "stack.effect[4]",
+  "action": "stack",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "handempty"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "on",
+    "?y",
+    "?x"
+   ]
+  ]
+ },
+ "blocks-20": {
+  "type": "替換",
+  "gold": "pick-up.precondition[2]",
+  "action": "pick-up",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "ontable",
+    "?x"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "holding",
+    "?x"
+   ]
+  ]
+ }
+}

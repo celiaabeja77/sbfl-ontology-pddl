@@ -1,0 +1,652 @@
+[
+ {
+  "assertion_id": "get-right.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "get-right 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-right.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "get-right 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-right.effect[2]",
+  "literal": "(not (gripper-obstacle ?ox ?gyabs))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-right.effect[4]",
+  "literal": "(holding ?r ?o)",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-up.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "gripper-up 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-up.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?cgyrel)",
+  "rules": {
+   "唯一狀態": "gripper-up 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-down.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "gripper-down 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-down.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?cgyrel)",
+  "rules": {
+   "唯一狀態": "gripper-down 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-down.effect[3]",
+  "literal": "(not (gripper-obstacle ?gxabs ?cgyabs))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-down.effect[4]",
+  "literal": "(gripper-obstacle ?gxabs ?dgyabs)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-right.effect[3]",
+  "literal": "(not (base-obstacle ?cx ?y))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-right.effect[4]",
+  "literal": "(base-obstacle ?dx ?y)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-right.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "gripper-right 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-right.precondition[3]",
+  "literal": "(gripper-rel ?r ?cgxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "gripper-right 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-right.effect[3]",
+  "literal": "(not (gripper-obstacle ?cgxabs ?gyabs))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-right.effect[4]",
+  "literal": "(gripper-obstacle ?dgxabs ?gyabs)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-up.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "get-up 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-up.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "get-up 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-up.effect[2]",
+  "literal": "(not (gripper-obstacle ?gxabs ?oy))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-up.effect[4]",
+  "literal": "(holding ?r ?o)",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-up.effect[3]",
+  "literal": "(not (base-obstacle ?x ?cy))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-up.effect[4]",
+  "literal": "(base-obstacle ?x ?dy)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-up.effect[3]",
+  "literal": "(not (gripper-obstacle ?gxabs ?cgyabs))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-up.effect[4]",
+  "literal": "(gripper-obstacle ?gxabs ?dgyabs)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-down.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "put-down 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-down.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "put-down 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-down.effect[1]",
+  "literal": "(not (holding ?r ?o))",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-down.effect[3]",
+  "literal": "(gripper-obstacle ?gxabs ?oy)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-down.effect[3]",
+  "literal": "(not (base-obstacle ?x ?cy))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-down.effect[4]",
+  "literal": "(base-obstacle ?x ?dy)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-left.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "gripper-left 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-left.precondition[3]",
+  "literal": "(gripper-rel ?r ?cgxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "gripper-left 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "gripper-left.effect[3]",
+  "literal": "(not (gripper-obstacle ?cgxabs ?gyabs))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "gripper-left.effect[4]",
+  "literal": "(gripper-obstacle ?dgxabs ?gyabs)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-left.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "put-left 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-left.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "put-left 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "base-left.effect[3]",
+  "literal": "(not (base-obstacle ?cx ?y))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-left.effect[4]",
+  "literal": "(base-obstacle ?dx ?y)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-left.effect[5]",
+  "literal": "(not (base-obstacle ?x1 ?y))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-left.effect[6]",
+  "literal": "(base-obstacle ?x2 ?y)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-left.effect[7]",
+  "literal": "(not (base-obstacle ?cx1 ?cy))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-left.effect[8]",
+  "literal": "(base-obstacle ?cx2 ?cy)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-right.effect[5]",
+  "literal": "(not (base-obstacle ?x1 ?y))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-right.effect[6]",
+  "literal": "(base-obstacle ?x2 ?y)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-right.effect[7]",
+  "literal": "(not (base-obstacle ?cx1 ?cy))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-right.effect[8]",
+  "literal": "(base-obstacle ?cx2 ?cy)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-up.effect[5]",
+  "literal": "(not (base-obstacle ?x ?y1))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-up.effect[6]",
+  "literal": "(base-obstacle ?x ?y2)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-up.effect[7]",
+  "literal": "(not (base-obstacle ?cx ?cy2))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-up.effect[8]",
+  "literal": "(base-obstacle ?cx ?cy2)",
+  "rules": {
+   "拿掉又加回": "base-cart-up 拿掉 (base-obstacle ?cx ?cy2) 又加回同一條，等於沒有改變",
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-down.effect[5]",
+  "literal": "(not (base-obstacle ?x ?y1))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-down.effect[6]",
+  "literal": "(base-obstacle ?x ?y2)",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-down.effect[7]",
+  "literal": "(not (base-obstacle ?cx ?cy2))",
+  "rules": {
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "base-cart-down.effect[8]",
+  "literal": "(base-obstacle ?cx ?cy2)",
+  "rules": {
+   "拿掉又加回": "base-cart-down 拿掉 (base-obstacle ?cx ?cy2) 又加回同一條，等於沒有改變",
+   "動到固定的事": "base-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "grasp-cart-left.effect[1]",
+  "literal": "(pushing ?r ?c)",
+  "rules": {
+   "動到固定的事": "pushing 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "grasp-cart-right.effect[1]",
+  "literal": "(pushing ?r ?c)",
+  "rules": {
+   "動到固定的事": "pushing 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "grasp-cart-above.effect[1]",
+  "literal": "(pushing ?r ?c)",
+  "rules": {
+   "動到固定的事": "pushing 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "grasp-cart-below.effect[1]",
+  "literal": "(pushing ?r ?c)",
+  "rules": {
+   "動到固定的事": "pushing 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "ungrasp-cart.effect[1]",
+  "literal": "(not (pushing ?r ?c))",
+  "rules": {
+   "動到固定的事": "pushing 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-left.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "get-left 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-left.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "get-left 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-left.effect[2]",
+  "literal": "(not (gripper-obstacle ?ox ?gyabs))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-left.effect[4]",
+  "literal": "(holding ?r ?o)",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-down.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "get-down 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-down.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "get-down 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "get-down.effect[2]",
+  "literal": "(not (gripper-obstacle ?gxabs ?oy))",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-down.effect[4]",
+  "literal": "(holding ?r ?o)",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-from-cart.effect[1]",
+  "literal": "(holding ?r ?o)",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "get-from-cart.effect[3]",
+  "literal": "(not (on-cart ?o ?c))",
+  "rules": {
+   "動到固定的事": "on-cart 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-left.effect[1]",
+  "literal": "(not (holding ?r ?o))",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-left.effect[3]",
+  "literal": "(gripper-obstacle ?ox ?gyabs)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-right.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "put-right 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-right.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "put-right 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-right.effect[1]",
+  "literal": "(not (holding ?r ?o))",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-right.effect[3]",
+  "literal": "(gripper-obstacle ?ox ?gyabs)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-up.precondition[2]",
+  "literal": "(base-pos ?r ?basex ?basey)",
+  "rules": {
+   "唯一狀態": "put-up 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-up.precondition[3]",
+  "literal": "(gripper-rel ?r ?gxrel ?gyrel)",
+  "rules": {
+   "唯一狀態": "put-up 要求 ?r 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-up.effect[1]",
+  "literal": "(not (holding ?r ?o))",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-up.effect[3]",
+  "literal": "(gripper-obstacle ?gxabs ?oy)",
+  "rules": {
+   "動到固定的事": "gripper-obstacle 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-on-cart.effect[1]",
+  "literal": "(not (holding ?r ?o))",
+  "rules": {
+   "動到固定的事": "holding 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "put-on-cart.effect[2]",
+  "literal": "(on-cart ?o ?c)",
+  "rules": {
+   "動到固定的事": "on-cart 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "sort": 1,
+  "transitions": [
+   "pick-up.1",
+   "stack.1",
+   "stack.2",
+   "unstack.1",
+   "put-down.1",
+   "unstack.2"
+  ],
+  "holes": [
+   [
+    "stack.1",
+    "pick-up.1"
+   ],
+   [
+    "stack.1",
+    "unstack.1"
+   ],
+   [
+    "put-down.1",
+    "unstack.1"
+   ]
+  ],
+  "unsolved": [],
+  "extra_machines": [
+   [
+    "pick-up.1",
+    "put-down.1",
+    "stack.1",
+    "unstack.1"
+   ]
+  ]
+ }
+]

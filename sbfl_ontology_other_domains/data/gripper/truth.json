@@ -1,0 +1,257 @@
+{
+ "gripper-01": {
+  "type": "新增",
+  "gold": "drop.effect[4]",
+  "action": "drop",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at-robby",
+    "?room"
+   ]
+  ]
+ },
+ "gripper-02": {
+  "type": "新增",
+  "gold": "move.effect[3]",
+  "action": "move",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "room",
+    "?from"
+   ]
+  ]
+ },
+ "gripper-03": {
+  "type": "新增",
+  "gold": "drop.effect[4]",
+  "action": "drop",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "gripper",
+    "?gripper"
+   ]
+  ]
+ },
+ "gripper-04": {
+  "type": "新增",
+  "gold": "drop.effect[4]",
+  "action": "drop",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "room",
+    "?room"
+   ]
+  ]
+ },
+ "gripper-05": {
+  "type": "刪除",
+  "gold": "drop.add_effect_slot",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": null
+ },
+ "gripper-06": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "ball",
+    "?obj"
+   ]
+  ]
+ },
+ "gripper-07": {
+  "type": "替換",
+  "gold": "move.effect[2]",
+  "action": "move",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "at-robby",
+    "?from"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "room",
+    "?from"
+   ]
+  ]
+ },
+ "gripper-08": {
+  "type": "替換",
+  "gold": "drop.effect[3]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "carry",
+    "?obj",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "gripper",
+    "?gripper"
+   ]
+  ]
+ },
+ "gripper-09": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "free",
+    "?room"
+   ]
+  ]
+ },
+ "gripper-10": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "room",
+    "?gripper"
+   ]
+  ]
+ },
+ "gripper-11": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "at",
+    "?room",
+    "?gripper"
+   ]
+  ]
+ },
+ "gripper-12": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "at",
+    "?gripper",
+    "?room"
+   ]
+  ]
+ },
+ "gripper-13": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "carry",
+    "?obj",
+    "?room"
+   ]
+  ]
+ },
+ "gripper-14": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "free",
+    "?gripper"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "carry",
+    "?gripper",
+    "?room"
+   ]
+  ]
+ }
+}

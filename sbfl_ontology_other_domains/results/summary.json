@@ -1,0 +1,5135 @@
+{
+ "summary": {
+  "gripper": {
+   "sbfl": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 14,
+    "strict_top3": 0,
+    "tie_top3": 14,
+    "strict_top5": 0,
+    "tie_top5": 14,
+    "mean_expected_rank": 12.464285714285714,
+    "mean_top_group_size": 23.928571428571427,
+    "gold_in_top_group": 14
+   },
+   "base": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 14,
+    "strict_top5": 5,
+    "tie_top5": 14,
+    "mean_expected_rank": 9.642857142857142,
+    "mean_top_group_size": 2.2142857142857144,
+    "gold_in_top_group": 5
+   },
+   "locm": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 14,
+    "strict_top3": 0,
+    "tie_top3": 14,
+    "strict_top5": 0,
+    "tie_top5": 14,
+    "mean_expected_rank": 12.464285714285714,
+    "mean_top_group_size": 23.928571428571427,
+    "gold_in_top_group": 14
+   },
+   "locm_base": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 14,
+    "strict_top5": 5,
+    "tie_top5": 14,
+    "mean_expected_rank": 9.642857142857142,
+    "mean_top_group_size": 2.2142857142857144,
+    "gold_in_top_group": 5
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 0,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 14,
+    "strict_top5": 5,
+    "tie_top5": 14,
+    "mean_expected_rank": 9.714285714285714,
+    "mean_top_group_size": 2.357142857142857,
+    "gold_in_top_group": 5
+   }
+  },
+  "ferry": {
+   "sbfl": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 0,
+    "tie_top1": 16,
+    "strict_top3": 0,
+    "tie_top3": 16,
+    "strict_top5": 0,
+    "tie_top5": 16,
+    "mean_expected_rank": 11.40625,
+    "mean_top_group_size": 21.8125,
+    "gold_in_top_group": 16
+   },
+   "base": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.15625,
+    "mean_top_group_size": 1.1875,
+    "gold_in_top_group": 5
+   },
+   "locm": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 0,
+    "tie_top1": 16,
+    "strict_top3": 0,
+    "tie_top3": 16,
+    "strict_top5": 0,
+    "tie_top5": 16,
+    "mean_expected_rank": 11.40625,
+    "mean_top_group_size": 21.8125,
+    "gold_in_top_group": 16
+   },
+   "locm_base": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.15625,
+    "mean_top_group_size": 1.1875,
+    "gold_in_top_group": 5
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 0,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.46875,
+    "mean_top_group_size": 1.3125,
+    "gold_in_top_group": 5
+   }
+  },
+  "miconic": {
+   "sbfl": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 0,
+    "tie_top1": 20,
+    "strict_top3": 0,
+    "tie_top3": 20,
+    "strict_top5": 15,
+    "tie_top5": 20,
+    "mean_expected_rank": 3.4,
+    "mean_top_group_size": 5.8,
+    "gold_in_top_group": 20
+   },
+   "base": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 3,
+    "tie_top1": 20,
+    "strict_top3": 3,
+    "tie_top3": 20,
+    "strict_top5": 17,
+    "tie_top5": 20,
+    "mean_expected_rank": 3.05,
+    "mean_top_group_size": 5.1,
+    "gold_in_top_group": 20
+   },
+   "locm": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 0,
+    "tie_top1": 19,
+    "strict_top3": 0,
+    "tie_top3": 19,
+    "strict_top5": 15,
+    "tie_top5": 20,
+    "mean_expected_rank": 3.475,
+    "mean_top_group_size": 4.85,
+    "gold_in_top_group": 19
+   },
+   "locm_base": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 3,
+    "tie_top1": 19,
+    "strict_top3": 3,
+    "tie_top3": 19,
+    "strict_top5": 17,
+    "tie_top5": 20,
+    "mean_expected_rank": 3.125,
+    "mean_top_group_size": 4.15,
+    "gold_in_top_group": 19
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 0,
+    "tie_top1": 0,
+    "strict_top3": 0,
+    "tie_top3": 0,
+    "strict_top5": 3,
+    "tie_top5": 20,
+    "mean_expected_rank": 14.85,
+    "mean_top_group_size": 3.0,
+    "gold_in_top_group": 0
+   }
+  },
+  "blocks": {
+   "sbfl": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 18,
+    "strict_top3": 7,
+    "tie_top3": 18,
+    "strict_top5": 10,
+    "tie_top5": 18,
+    "mean_expected_rank": 6.175,
+    "mean_top_group_size": 9.55,
+    "gold_in_top_group": 18
+   },
+   "base": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 14,
+    "strict_top3": 8,
+    "tie_top3": 18,
+    "strict_top5": 11,
+    "tie_top5": 18,
+    "mean_expected_rank": 6.05,
+    "mean_top_group_size": 3.85,
+    "gold_in_top_group": 14
+   },
+   "locm": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 17,
+    "strict_top3": 7,
+    "tie_top3": 17,
+    "strict_top5": 10,
+    "tie_top5": 17,
+    "mean_expected_rank": 6.3,
+    "mean_top_group_size": 8.45,
+    "gold_in_top_group": 17
+   },
+   "locm_base": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 14,
+    "strict_top3": 8,
+    "tie_top3": 17,
+    "strict_top5": 11,
+    "tie_top5": 17,
+    "mean_expected_rank": 6.175,
+    "mean_top_group_size": 4.05,
+    "gold_in_top_group": 14
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 0,
+    "tie_top1": 2,
+    "strict_top3": 4,
+    "tie_top3": 19,
+    "strict_top5": 4,
+    "tie_top5": 19,
+    "mean_expected_rank": 14.35,
+    "mean_top_group_size": 1.5,
+    "gold_in_top_group": 2
+   }
+  },
+  "depot": {
+   "sbfl": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 0,
+    "tie_top1": 16,
+    "strict_top3": 0,
+    "tie_top3": 16,
+    "strict_top5": 0,
+    "tie_top5": 16,
+    "mean_expected_rank": 18.84375,
+    "mean_top_group_size": 36.6875,
+    "gold_in_top_group": 16
+   },
+   "base": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 1,
+    "tie_top1": 3,
+    "strict_top3": 1,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.65625,
+    "mean_top_group_size": 2.5625,
+    "gold_in_top_group": 3
+   },
+   "locm": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 0,
+    "tie_top1": 16,
+    "strict_top3": 2,
+    "tie_top3": 16,
+    "strict_top5": 2,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.3125,
+    "mean_top_group_size": 31.625,
+    "gold_in_top_group": 16
+   },
+   "locm_base": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 3,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.4375,
+    "mean_top_group_size": 2.125,
+    "gold_in_top_group": 3
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 18.96875,
+    "mean_top_group_size": 2.625,
+    "gold_in_top_group": 3
+   }
+  },
+  "全部": {
+   "sbfl": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 1,
+    "tie_top1": 84,
+    "strict_top3": 7,
+    "tie_top3": 84,
+    "strict_top5": 25,
+    "tie_top5": 84,
+    "mean_expected_rank": 9.883720930232558,
+    "mean_top_group_size": 18.348837209302324,
+    "gold_in_top_group": 84
+   },
+   "base": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 7,
+    "tie_top1": 47,
+    "strict_top3": 22,
+    "tie_top3": 78,
+    "strict_top5": 41,
+    "tie_top5": 84,
+    "mean_expected_rank": 8.488372093023257,
+    "mean_top_group_size": 3.13953488372093,
+    "gold_in_top_group": 47
+   },
+   "locm": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 1,
+    "tie_top1": 82,
+    "strict_top3": 9,
+    "tie_top3": 82,
+    "strict_top5": 27,
+    "tie_top5": 83,
+    "mean_expected_rank": 9.459302325581396,
+    "mean_top_group_size": 16.930232558139537,
+    "gold_in_top_group": 82
+   },
+   "locm_base": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 9,
+    "tie_top1": 46,
+    "strict_top3": 24,
+    "tie_top3": 76,
+    "strict_top5": 41,
+    "tie_top5": 83,
+    "mean_expected_rank": 8.494186046511627,
+    "mean_top_group_size": 2.883720930232558,
+    "gold_in_top_group": 46
+   },
+   "nosbfl_locm_base": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 2,
+    "tie_top1": 15,
+    "strict_top3": 17,
+    "tie_top3": 59,
+    "strict_top5": 20,
+    "tie_top5": 85,
+    "mean_expected_rank": 13.662790697674419,
+    "mean_top_group_size": 2.1627906976744184,
+    "gold_in_top_group": 15
+   }
+  }
+ },
+ "per_case": [
+  {
+   "domain": "gripper",
+   "case": "gripper-01",
+   "type": "新增",
+   "gold": "drop.effect[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 26,
+    "expected": 14.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 26,
+    "expected": 14.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 26,
+    "expected": 14.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-02",
+   "type": "新增",
+   "gold": "move.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 17,
+    "expected": 9.0,
+    "top_group_size": 17,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 17,
+    "expected": 9.0,
+    "top_group_size": 17,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-03",
+   "type": "新增",
+   "gold": "drop.effect[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-04",
+   "type": "新增",
+   "gold": "drop.effect[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-05",
+   "type": "刪除",
+   "gold": "drop.add_effect_slot",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-06",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-07",
+   "type": "替換",
+   "gold": "move.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 16,
+    "expected": 8.5,
+    "top_group_size": 16,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-08",
+   "type": "替換",
+   "gold": "drop.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-09",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-10",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-11",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-12",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-13",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-14",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 3,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-01",
+   "type": "新增",
+   "gold": "debark.effect[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-02",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 13,
+    "expected": 7.0,
+    "top_group_size": 13,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 13,
+    "expected": 7.0,
+    "top_group_size": 13,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-03",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 17,
+    "expected": 9.0,
+    "top_group_size": 17,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 17,
+    "expected": 9.0,
+    "top_group_size": 17,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-04",
+   "type": "新增",
+   "gold": "debark.effect[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-05",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 25,
+    "expected": 13.0,
+    "top_group_size": 25,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-06",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 17,
+    "expected": 9.0,
+    "top_group_size": 17,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 17,
+    "expected": 9.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 17,
+    "expected": 9.0,
+    "top_group_size": 17,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 17,
+    "expected": 9.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-07",
+   "type": "刪除",
+   "gold": "debark.add_effect_slot",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 23,
+    "expected": 12.0,
+    "top_group_size": 23,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-08",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-09",
+   "type": "替換",
+   "gold": "sail.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 12,
+    "expected": 6.5,
+    "top_group_size": 12,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 12,
+    "expected": 6.5,
+    "top_group_size": 12,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-10",
+   "type": "替換",
+   "gold": "debark.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-11",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-12",
+   "type": "替換",
+   "gold": "sail.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-13",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-14",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-15",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-16",
+   "type": "替換",
+   "gold": "debark.effect[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 24,
+    "expected": 12.5,
+    "top_group_size": 24,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-01",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-02",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-03",
+   "type": "新增",
+   "gold": "up.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-04",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-05",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-06",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-07",
+   "type": "新增",
+   "gold": "depart.effect[3]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 22,
+    "expected": 11.5,
+    "top_group_size": 22,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 22,
+    "expected": 11.5,
+    "top_group_size": 22,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 22,
+    "expected": 13.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 22,
+    "expected": 13.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 29,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-08",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-09",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 29,
+    "expected": 17.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-10",
+   "type": "刪除",
+   "gold": "up.add_effect_slot",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 4,
+    "expected": 4.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-11",
+   "type": "刪除",
+   "gold": "down.add_effect_slot",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 27,
+    "expected": 16.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-12",
+   "type": "替換",
+   "gold": "down.precondition[2]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-13",
+   "type": "替換",
+   "gold": "up.precondition[3]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-14",
+   "type": "替換",
+   "gold": "up.precondition[2]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-15",
+   "type": "替換",
+   "gold": "down.precondition[3]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-16",
+   "type": "替換",
+   "gold": "down.precondition[4]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 5,
+    "expected": 5.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-17",
+   "type": "替換",
+   "gold": "down.precondition[1]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-18",
+   "type": "替換",
+   "gold": "up.effect[1]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 4,
+    "expected": 4.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-19",
+   "type": "替換",
+   "gold": "up.precondition[4]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-20",
+   "type": "替換",
+   "gold": "down.effect[1]",
+   "flagged": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 2,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 28,
+    "expected": 16.5,
+    "top_group_size": 3,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-01",
+   "type": "新增",
+   "gold": "pick-up.precondition[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 10,
+    "expected": 5.5,
+    "top_group_size": 10,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 10,
+    "expected": 5.5,
+    "top_group_size": 10,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 10,
+    "expected": 5.5,
+    "top_group_size": 10,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 10,
+    "expected": 5.5,
+    "top_group_size": 10,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-02",
+   "type": "新增",
+   "gold": "stack.precondition[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 32,
+    "expected": 16.5,
+    "top_group_size": 32,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 32,
+    "expected": 16.5,
+    "top_group_size": 32,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-03",
+   "type": "新增",
+   "gold": "unstack.precondition[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-04",
+   "type": "新增",
+   "gold": "unstack.effect[6]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 19,
+    "expected": 10.0,
+    "top_group_size": 19,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 19,
+    "expected": 10.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 19,
+    "expected": 10.0,
+    "top_group_size": 19,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 19,
+    "expected": 10.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-05",
+   "type": "新增",
+   "gold": "stack.effect[6]",
+   "flagged": [
+    {
+     "assertion_id": "put-down.effect[1]",
+     "literal": "(not (holding ?x))",
+     "rules": {
+      "唯一狀態": "執行 put-down 之後，?x 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "stack.effect[5]",
+     "literal": "(on ?x ?y)",
+     "rules": {
+      "唯一狀態": "執行 stack 之後，?y 進入 1 個狀態，只離開 0 個"
+     }
+    },
+    {
+     "assertion_id": "unstack.effect[5]",
+     "literal": "(not (on ?x ?y))",
+     "rules": {
+      "唯一狀態": "執行 unstack 之後，?y 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "put-down.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 put-down 之後，?x 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "unstack.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unstack 之後，?y 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "pick-up.effect[4]",
+     "literal": "(holding ?x)",
+     "rules": {
+      "唯一狀態": "執行 pick-up 之後，?x 進入 1 個狀態，只離開 0 個"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 27,
+    "expected": 14.0,
+    "top_group_size": 27,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 6,
+    "worst": 27,
+    "expected": 16.5,
+    "top_group_size": 5,
+    "in_top_group": false
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 27,
+    "expected": 17.0,
+    "top_group_size": 5,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 9,
+    "worst": 32,
+    "expected": 20.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-06",
+   "type": "新增",
+   "gold": "put-down.precondition[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-07",
+   "type": "新增",
+   "gold": "put-down.precondition[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-08",
+   "type": "新增",
+   "gold": "put-down.precondition[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-09",
+   "type": "新增",
+   "gold": "unstack.precondition[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-10",
+   "type": "刪除",
+   "gold": "put-down.add_effect_slot",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 30,
+    "expected": 16.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-11",
+   "type": "刪除",
+   "gold": "pick-up.add_effect_slot",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 13,
+    "expected": 7.0,
+    "top_group_size": 13,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 13,
+    "expected": 7.0,
+    "top_group_size": 13,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 3,
+    "expected": 2.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-12",
+   "type": "替換",
+   "gold": "unstack.precondition[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-13",
+   "type": "替換",
+   "gold": "put-down.precondition[1]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 3,
+    "expected": 2.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-14",
+   "type": "替換",
+   "gold": "unstack.precondition[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-15",
+   "type": "替換",
+   "gold": "pick-up.precondition[3]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-16",
+   "type": "替換",
+   "gold": "unstack.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-17",
+   "type": "替換",
+   "gold": "unstack.precondition[1]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-18",
+   "type": "替換",
+   "gold": "unstack.effect[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-19",
+   "type": "替換",
+   "gold": "stack.effect[4]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 31,
+    "expected": 16.0,
+    "top_group_size": 31,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 31,
+    "expected": 16.0,
+    "top_group_size": 31,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-20",
+   "type": "替換",
+   "gold": "pick-up.precondition[2]",
+   "flagged": [],
+   "checked": 0,
+   "all": 1,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-01",
+   "type": "新增",
+   "gold": "drop.effect[7]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 43,
+    "expected": 22.0,
+    "top_group_size": 43,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 43,
+    "expected": 22.0,
+    "top_group_size": 43,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-02",
+   "type": "新增",
+   "gold": "lift.effect[7]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 36,
+    "expected": 18.5,
+    "top_group_size": 36,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 36,
+    "expected": 19.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 36,
+    "expected": 18.5,
+    "top_group_size": 36,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 36,
+    "expected": 19.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 43,
+    "expected": 23.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-03",
+   "type": "新增",
+   "gold": "load.effect[4]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 28,
+    "expected": 14.5,
+    "top_group_size": 28,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 28,
+    "expected": 15.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 28,
+    "expected": 14.5,
+    "top_group_size": 28,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 28,
+    "expected": 15.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 43,
+    "expected": 23.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-04",
+   "type": "新增",
+   "gold": "drop.effect[7]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 43,
+    "expected": 22.0,
+    "top_group_size": 43,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 43,
+    "expected": 22.0,
+    "top_group_size": 43,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-05",
+   "type": "新增",
+   "gold": "unload.effect[4]",
+   "flagged": [
+    {
+     "assertion_id": "unload.effect[4]",
+     "literal": "(not (at ?z ?p))",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "unload.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 43,
+    "expected": 22.0,
+    "top_group_size": 43,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-06",
+   "type": "刪除",
+   "gold": "lift.add_effect_slot",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 34,
+    "expected": 17.5,
+    "top_group_size": 34,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 34,
+    "expected": 18.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 34,
+    "expected": 17.5,
+    "top_group_size": 34,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 34,
+    "expected": 18.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 41,
+    "expected": 22.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-07",
+   "type": "刪除",
+   "gold": "load.add_effect_slot",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 26,
+    "expected": 13.5,
+    "top_group_size": 26,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-08",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-09",
+   "type": "替換",
+   "gold": "lift.effect[1]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 35,
+    "expected": 18.0,
+    "top_group_size": 35,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 35,
+    "expected": 18.0,
+    "top_group_size": 35,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 42,
+    "expected": 22.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-10",
+   "type": "替換",
+   "gold": "drop.effect[3]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-11",
+   "type": "替換",
+   "gold": "lift.effect[3]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 35,
+    "expected": 18.0,
+    "top_group_size": 35,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 35,
+    "expected": 18.0,
+    "top_group_size": 35,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 42,
+    "expected": 22.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-12",
+   "type": "替換",
+   "gold": "unload.effect[2]",
+   "flagged": [
+    {
+     "assertion_id": "unload.effect[2]",
+     "literal": "(not (at ?z ?p))",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     }
+    },
+    {
+     "assertion_id": "unload.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     }
+    }
+   ],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-13",
+   "type": "替換",
+   "gold": "load.effect[3]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 27,
+    "expected": 14.0,
+    "top_group_size": 27,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 27,
+    "expected": 14.0,
+    "top_group_size": 27,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 42,
+    "expected": 22.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-14",
+   "type": "替換",
+   "gold": "drop.effect[5]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-15",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 42,
+    "expected": 21.5,
+    "top_group_size": 42,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-16",
+   "type": "替換",
+   "gold": "load.effect[1]",
+   "flagged": [],
+   "checked": 1,
+   "all": 4,
+   "sbfl": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 27,
+    "expected": 14.0,
+    "top_group_size": 27,
+    "in_top_group": true
+   },
+   "base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "locm": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 27,
+    "expected": 14.0,
+    "top_group_size": 27,
+    "in_top_group": true
+   },
+   "locm_base": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "nosbfl_locm_base": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 42,
+    "expected": 22.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  }
+ ]
+}

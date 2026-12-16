@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.effect[2]",
+  "literal": "(at ?truck ?loc-from)",
+  "rules": {
+   "拿掉又加回": "drive-truck 拿掉 (at ?truck ?loc-from) 又加回同一條，等於沒有改變"
+  }
+ }
+]

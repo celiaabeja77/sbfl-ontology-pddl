@@ -1,0 +1,298 @@
+{
+ "depot-01": {
+  "type": "新增",
+  "gold": "drop.effect[7]",
+  "action": "drop",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at",
+    "?x",
+    "?p"
+   ]
+  ]
+ },
+ "depot-02": {
+  "type": "新增",
+  "gold": "lift.effect[7]",
+  "action": "lift",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-03": {
+  "type": "新增",
+  "gold": "load.effect[4]",
+  "action": "load",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at",
+    "?x",
+    "?p"
+   ]
+  ]
+ },
+ "depot-04": {
+  "type": "新增",
+  "gold": "drop.effect[7]",
+  "action": "drop",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-05": {
+  "type": "新增",
+  "gold": "unload.effect[4]",
+  "action": "unload",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-06": {
+  "type": "刪除",
+  "gold": "lift.add_effect_slot",
+  "action": "lift",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "clear",
+    "?z"
+   ]
+  ],
+  "new": null
+ },
+ "depot-07": {
+  "type": "刪除",
+  "gold": "load.add_effect_slot",
+  "action": "load",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "available",
+    "?x"
+   ]
+  ],
+  "new": null
+ },
+ "depot-08": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "lifting",
+    "?x",
+    "?y"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-09": {
+  "type": "替換",
+  "gold": "lift.effect[1]",
+  "action": "lift",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "at",
+    "?y",
+    "?p"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-10": {
+  "type": "替換",
+  "gold": "drop.effect[3]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "at",
+    "?y",
+    "?p"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-11": {
+  "type": "替換",
+  "gold": "lift.effect[3]",
+  "action": "lift",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "clear",
+    "?y"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-12": {
+  "type": "替換",
+  "gold": "unload.effect[2]",
+  "action": "unload",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "available",
+    "?x"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-13": {
+  "type": "替換",
+  "gold": "load.effect[3]",
+  "action": "load",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "available",
+    "?x"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "clear",
+    "?y"
+   ]
+  ]
+ },
+ "depot-14": {
+  "type": "替換",
+  "gold": "drop.effect[5]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "clear",
+    "?y"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "at",
+    "?z",
+    "?p"
+   ]
+  ]
+ },
+ "depot-15": {
+  "type": "替換",
+  "gold": "drop.effect[2]",
+  "action": "drop",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "lifting",
+    "?x",
+    "?y"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at",
+    "?x",
+    "?p"
+   ]
+  ]
+ },
+ "depot-16": {
+  "type": "替換",
+  "gold": "load.effect[1]",
+  "action": "load",
+  "section": "effect",
+  "old": [
+   true,
+   [
+    "lifting",
+    "?x",
+    "?y"
+   ]
+  ],
+  "new": [
+   true,
+   [
+    "at",
+    "?x",
+    "?p"
+   ]
+  ]
+ }
+}

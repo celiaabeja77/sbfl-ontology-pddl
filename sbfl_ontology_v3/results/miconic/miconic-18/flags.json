@@ -1,0 +1,31 @@
+[
+ {
+  "assertion_id": "up.effect[1]",
+  "literal": "(destin ?f1 ?f2)",
+  "rules": {
+   "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)",
+   "動到固定的事": "destin 是固定不變的，效果卻加上它"
+  }
+ },
+ {
+  "assertion_id": "board.effect[1]",
+  "literal": "(boarded ?p)",
+  "rules": {
+   "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+  }
+ },
+ {
+  "assertion_id": "depart.precondition[2]",
+  "literal": "(passenger ?p)",
+  "rules": {
+   "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+  }
+ },
+ {
+  "assertion_id": "depart.precondition[5]",
+  "literal": "(boarded ?p)",
+  "rules": {
+   "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+  }
+ }
+]

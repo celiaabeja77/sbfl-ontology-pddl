@@ -1,0 +1,50 @@
+[
+ {
+  "sort": 1,
+  "transitions": [
+   "unstack.1",
+   "stack.1",
+   "unstack.2",
+   "stack.2",
+   "put-down.1",
+   "pick-up.1"
+  ],
+  "holes": [
+   [
+    "stack.1",
+    "unstack.1"
+   ],
+   [
+    "stack.1",
+    "pick-up.1"
+   ],
+   [
+    "put-down.1",
+    "unstack.1"
+   ],
+   [
+    "pick-up.1",
+    "put-down.1"
+   ]
+  ],
+  "unsolved": [],
+  "extra_machines": [
+   [
+    "stack.1",
+    "unstack.1"
+   ],
+   [
+    "pick-up.1",
+    "stack.1"
+   ],
+   [
+    "put-down.1",
+    "unstack.1"
+   ],
+   [
+    "pick-up.1",
+    "put-down.1"
+   ]
+  ]
+ }
+]

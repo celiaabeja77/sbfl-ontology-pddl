@@ -1,0 +1,141 @@
+[
+ {
+  "assertion_id": "sample_soil.effect[1]",
+  "literal": "(not (empty ?s))",
+  "rules": {
+   "動到固定的事": "empty 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "sample_soil.effect[2]",
+  "literal": "(full ?s)",
+  "rules": {
+   "動到固定的事": "full 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "sample_soil.effect[4]",
+  "literal": "(not (at_soil_sample ?p))",
+  "rules": {
+   "動到固定的事": "at_soil_sample 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "sample_rock.effect[1]",
+  "literal": "(not (empty ?s))",
+  "rules": {
+   "動到固定的事": "empty 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "sample_rock.effect[2]",
+  "literal": "(full ?s)",
+  "rules": {
+   "動到固定的事": "full 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "sample_rock.effect[4]",
+  "literal": "(not (at_rock_sample ?p))",
+  "rules": {
+   "動到固定的事": "at_rock_sample 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_soil_data.effect[2]",
+  "literal": "(not (channel_free ?l))",
+  "rules": {
+   "動到固定的事": "channel_free 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_soil_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_soil_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變",
+   "動到固定的事": "channel_free 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_soil_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_soil_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "drop.effect[1]",
+  "literal": "(not (full ?y))",
+  "rules": {
+   "動到固定的事": "full 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "drop.effect[2]",
+  "literal": "(empty ?y)",
+  "rules": {
+   "動到固定的事": "empty 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[2]",
+  "literal": "(not (channel_free ?l))",
+  "rules": {
+   "動到固定的事": "channel_free 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_rock_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變",
+   "動到固定的事": "channel_free 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_rock_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[2]",
+  "literal": "(not (channel_free ?l))",
+  "rules": {
+   "動到固定的事": "channel_free 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_image_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變",
+   "動到固定的事": "channel_free 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_image_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ }
+]

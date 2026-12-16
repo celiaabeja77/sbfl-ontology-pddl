@@ -1,0 +1,2805 @@
+{
+ "case": "H34",
+ "config": "plan_4.4+llmA",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters",
+  "LLM 看到：錯誤 Domain 的 :types/:predicates（名稱、參數、型別）與動作名稱、:parameters；4 條計畫動作序列（標成 plan 1～4，不標成功或失敗）；由 problem :init/:goal 推得的已知事實（每個狀態 3～5 個出現實例）；非 LLM Ontology 的 LOCM 狀態、sort、param_sorts、出現的（動作, 參數位置）start/end、投票表、平手、刪去法候選、同 sort 已命名狀態與被追蹤位置、元數相符的候選 predicate；子任務 B 另有該動作的執行實例、靜態前提與支持次數、LOCM 已命名的該動作條目",
+  "LLM 沒看到：錯誤 Domain 的 pre/effect、正確 Domain、*.trace.json、case_manifest、SBFL 排名或分數、哪個動作可能有錯、哪些計畫失敗"
+ ],
+ "static_predicates": [
+  "airplane",
+  "airport",
+  "in-city"
+ ],
+ "learned_state_predicates": [
+  "at",
+  "city",
+  "in",
+  "location",
+  "obj",
+  "truck"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "obj",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "obj",
+     [
+      0
+     ],
+     10,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [
+    2
+   ],
+   "name": "in",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 0 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort1_state2",
+   "sort": 1,
+   "param_sorts": [
+    3
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0,
+      1
+     ],
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state3",
+   "sort": 1,
+   "param_sorts": [
+    4
+   ],
+   "name": "in",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 0 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort1_state4",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [],
+   "llm_decision": "no_predicate"
+  },
+  {
+   "id": "sort2_state0",
+   "sort": 2,
+   "param_sorts": [
+    3
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0,
+      1
+     ],
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort3_state0",
+   "sort": 3,
+   "param_sorts": [
+    2
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     1,
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      1,
+      0
+     ],
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort3_state1",
+   "sort": 3,
+   "param_sorts": [
+    4
+   ],
+   "name": "in",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     1,
+     0
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 1 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort3_state2",
+   "sort": 3,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [],
+   "llm_decision": "no_predicate"
+  },
+  {
+   "id": "sort4_state0",
+   "sort": 4,
+   "param_sorts": [],
+   "name": "truck",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "truck",
+     [
+      0
+     ],
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort4_state1",
+   "sort": 4,
+   "param_sorts": [
+    3
+   ],
+   "name": "in",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 0 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort4_state2",
+   "sort": 4,
+   "param_sorts": [
+    5
+   ],
+   "name": "in",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 0 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort4_state3",
+   "sort": 4,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [],
+   "llm_decision": "no_predicate"
+  },
+  {
+   "id": "sort5_state0",
+   "sort": 5,
+   "param_sorts": [],
+   "name": "location",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "location",
+     [
+      0
+     ],
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort5_state1",
+   "sort": 5,
+   "param_sorts": [
+    4
+   ],
+   "name": "in",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [],
+   "order_rule": "被追蹤物件放第 0 位（同 sort 其他已命名狀態）"
+  },
+  {
+   "id": "sort5_state2",
+   "sort": 5,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [],
+   "llm_decision": "no_predicate"
+  },
+  {
+   "id": "sort6_state0",
+   "sort": 6,
+   "param_sorts": [],
+   "name": "city",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "city",
+     [
+      0
+     ],
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort6_state1",
+   "sort": 6,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [],
+   "llm_decision": "no_predicate"
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "obj",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   },
+   {
+    "predicate": "in",
+    "tracked_pos": 0,
+    "state": "sort1_state1"
+   },
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort1_state2"
+   },
+   {
+    "predicate": "in",
+    "tracked_pos": 0,
+    "state": "sort1_state3"
+   }
+  ],
+  "2": [
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort2_state0"
+   }
+  ],
+  "3": [
+   {
+    "predicate": "at",
+    "tracked_pos": 1,
+    "state": "sort3_state0"
+   },
+   {
+    "predicate": "in",
+    "tracked_pos": 1,
+    "state": "sort3_state1"
+   }
+  ],
+  "4": [
+   {
+    "predicate": "truck",
+    "tracked_pos": 0,
+    "state": "sort4_state0"
+   },
+   {
+    "predicate": "in",
+    "tracked_pos": 0,
+    "state": "sort4_state1"
+   },
+   {
+    "predicate": "in",
+    "tracked_pos": 0,
+    "state": "sort4_state2"
+   }
+  ],
+  "5": [
+   {
+    "predicate": "location",
+    "tracked_pos": 0,
+    "state": "sort5_state0"
+   },
+   {
+    "predicate": "in",
+    "tracked_pos": 0,
+    "state": "sort5_state1"
+   }
+  ],
+  "6": [
+   {
+    "predicate": "city",
+    "tracked_pos": 0,
+    "state": "sort6_state0"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "load-airplane": {
+   "0": 1,
+   "1": 2,
+   "2": 3
+  },
+  "unload-airplane": {
+   "0": 1,
+   "1": 2,
+   "2": 3
+  },
+  "load-truck": {
+   "0": 1,
+   "2": 3,
+   "1": 4
+  },
+  "unload-truck": {
+   "0": 1,
+   "1": 4,
+   "2": 5
+  },
+  "fly-airplane": {
+   "0": 2,
+   "1": 3,
+   "2": 3
+  },
+  "drive-truck": {
+   "1": 3,
+   "0": 4,
+   "2": 5,
+   "3": 6
+  }
+ },
+ "actions": {
+  "drive-truck": {
+   "parameters": [
+    "?truck",
+    "?loc-from",
+    "?loc-to",
+    "?city"
+   ],
+   "requires": [
+    {
+     "predicate": "in",
+     "state": "sort3_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort5_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "city",
+     "state": "sort6_state0",
+     "tracked_idx": 3,
+     "alternatives_idx": [
+      [
+       3
+      ]
+     ],
+     "alternatives": [
+      [
+       "?city"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "airport",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 1
+    },
+    {
+     "predicate": "in-city",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       3
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from",
+       "?city"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 1
+    },
+    {
+     "predicate": "in-city",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       3
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to",
+       "?city"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 1
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort3_state2",
+     "state": "sort3_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort4_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort5_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to",
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "未命名:sort6_state1",
+     "state": "sort6_state1",
+     "tracked_idx": 3,
+     "alternatives_idx": [
+      [
+       3
+      ]
+     ],
+     "alternatives": [
+      [
+       "?city"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "in",
+     "state": "sort3_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort5_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "city",
+     "state": "sort6_state0",
+     "tracked_idx": 3,
+     "alternatives_idx": [
+      [
+       3
+      ]
+     ],
+     "alternatives": [
+      [
+       "?city"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      3
+     ],
+     "args": [
+      "?city"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      3
+     ],
+     "args": [
+      "?city"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?loc-from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc-to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      3
+     ],
+     "args": [
+      "?truck",
+      "?city"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      3,
+      0
+     ],
+     "args": [
+      "?city",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      3,
+      1
+     ],
+     "args": [
+      "?city",
+      "?loc-from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      3,
+      2
+     ],
+     "args": [
+      "?city",
+      "?loc-to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      3,
+      3
+     ],
+     "args": [
+      "?city",
+      "?city"
+     ],
+     "violated_in_plans": 1
+    }
+   ]
+  },
+  "fly-airplane": {
+   "parameters": [
+    "?airplane",
+    "?loc-from",
+    "?loc-to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       null,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?",
+       "?loc-to"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "airplane",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    },
+    {
+     "predicate": "airport",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    },
+    {
+     "predicate": "airport",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane",
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       null,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?",
+       "?loc-from"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       null,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?",
+       "?loc-to"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?airplane",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?airplane",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?airplane",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "load-airplane": {
+   "parameters": [
+    "?obj",
+    "?airplane",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "obj",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "airplane",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    },
+    {
+     "predicate": "airport",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "in",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?airplane"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "obj",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?airplane",
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?airplane",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?airplane",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "load-truck": {
+   "parameters": [
+    "?obj",
+    "?truck",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       null,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?",
+       "?loc"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "truck",
+     "state": "sort4_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "airport",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 1
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "in",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort3_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       null,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?",
+       "?loc"
+      ]
+     ],
+     "status": "參數缺失",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "truck",
+     "state": "sort4_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    }
+   ]
+  },
+  "unload-airplane": {
+   "parameters": [
+    "?obj",
+    "?airplane",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "in",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?airplane"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "airplane",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?airplane"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    },
+    {
+     "predicate": "airport",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 10
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "in",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?airplane"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?airplane",
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?airplane",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?airplane",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?airplane"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "unload-truck": {
+   "parameters": [
+    "?obj",
+    "?truck",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "in",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort4_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort5_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc",
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort1_state4",
+     "state": "sort1_state4",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "未命名:sort4_state3",
+     "state": "sort4_state3",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "未命名:sort5_state2",
+     "state": "sort5_state2",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "in",
+     "state": "sort1_state3",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort4_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "in",
+     "state": "sort5_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc",
+       "?truck"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airplane",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "airport",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "in-city",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 1
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 3,
+ "goal_predicates_treated_dynamic": [
+  "at"
+ ],
+ "plan_ids": {
+  "S1": "train_problem2",
+  "S2": "train_problem3",
+  "F1": "train_problem0",
+  "F2": "train_problem1"
+ },
+ "llm_named_state_predicates": [],
+ "llm": {
+  "model": "qwen3.5:27b",
+  "model_name": "qwen3_5_27b",
+  "base_url": [
+   "http://localhost:11434"
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "think": false,
+  "anonymized": false,
+  "anon_seed": null
+ }
+}

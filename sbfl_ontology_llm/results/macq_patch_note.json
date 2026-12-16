@@ -1,0 +1,7 @@
+{
+ "file": "macq/extract/locm.py (macq 0.4.1)",
+ "line_916_original": "if end_state != start_state:",
+ "line_916_patched": "if end_state != start_state or start_binding != end_binding:",
+ "reason": "物件前後在同一個 LOCM 狀態、但狀態參數換成動作的另一個參數時（如 drive-truck 把卡車從 ?from 開到 ?to），原條件不寫出 effect，導致學出的模型沒有移動效果。",
+ "line_878_885": "fluent 快取改為以 (動作, 參數位置, 起/訖) 為 key，避免同名狀態在同一動作內共用並重複附加參數。"
+}

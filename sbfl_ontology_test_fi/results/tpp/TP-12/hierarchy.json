@@ -1,0 +1,109 @@
+{
+ "describe": [
+  "- 第1類(?t)、第2類(?d/?from/?m/?to)、第3類(?g)、第4類(?l1/?l2/?l3/?l4)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第1類(?t)　共同的勾：at 第1格、loaded 第2格　；上一層：第1類(?t)、第2類(?d/?from/?m/?to)、第3類(?g)、第4類(?l1/?l2/?l3/?l4)",
+  "- 第2類(?d/?from/?m/?to)　共同的勾：at 第2格、connected 第1格、connected 第2格、on-sale 第2格、ready-to-load 第2格　；上一層：第1類(?t)、第2類(?d/?from/?m/?to)、第3類(?g)、第4類(?l1/?l2/?l3/?l4)",
+  "- 第3類(?g)　共同的勾：loaded 第1格、on-sale 第1格、ready-to-load 第1格、stored 第1格　；上一層：第1類(?t)、第2類(?d/?from/?m/?to)、第3類(?g)、第4類(?l1/?l2/?l3/?l4)",
+  "- 第4類(?l1/?l2/?l3/?l4)　共同的勾：loaded 第3格、next 第1格、next 第2格、on-sale 第3格、ready-to-load 第3格、stored 第2格　；上一層：第1類(?t)、第2類(?d/?from/?m/?to)、第3類(?g)、第4類(?l1/?l2/?l3/?l4)"
+ ],
+ "allowed": {
+  "at/1": [
+   1
+  ],
+  "at/2": [
+   2
+  ],
+  "connected/1": [
+   2
+  ],
+  "connected/2": [
+   2
+  ],
+  "loaded/1": [
+   3
+  ],
+  "loaded/2": [
+   1
+  ],
+  "loaded/3": [
+   4
+  ],
+  "next/1": [
+   4
+  ],
+  "next/2": [
+   4
+  ],
+  "on-sale/1": [
+   3
+  ],
+  "on-sale/2": [
+   2
+  ],
+  "on-sale/3": [
+   4
+  ],
+  "ready-to-load/1": [
+   3
+  ],
+  "ready-to-load/2": [
+   2
+  ],
+  "ready-to-load/3": [
+   4
+  ],
+  "stored/1": [
+   3
+  ],
+  "stored/2": [
+   4
+  ]
+ },
+ "maybe": {
+  "loaded/1": [
+   1,
+   2,
+   4
+  ],
+  "loaded/2": [
+   1,
+   2,
+   4
+  ],
+  "loaded/3": [
+   1,
+   2,
+   4
+  ],
+  "on-sale/1": [
+   1,
+   2,
+   4
+  ],
+  "on-sale/2": [
+   1,
+   2,
+   4
+  ],
+  "on-sale/3": [
+   1,
+   2,
+   4
+  ],
+  "ready-to-load/1": [
+   1,
+   2,
+   4
+  ],
+  "ready-to-load/2": [
+   1,
+   2,
+   4
+  ],
+  "ready-to-load/3": [
+   1,
+   2,
+   4
+  ]
+ }
+}

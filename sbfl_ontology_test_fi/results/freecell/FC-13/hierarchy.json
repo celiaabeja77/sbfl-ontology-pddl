@@ -1,0 +1,111 @@
+{
+ "describe": [
+  "- 第1類(?card/?homecard/?oldcard)、第2類(?suit)、第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第1類(?card/?homecard/?oldcard)　共同的勾：bottomcol 第1格、canstack 第1格、canstack 第2格、clear 第1格、home 第1格、incell 第1格、on 第1格、on 第2格、suit 第1格、value 第1格　；上一層：第1類(?card/?homecard/?oldcard)、第2類(?suit)、第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)",
+  "- 第2類(?suit)　共同的勾：suit 第2格　；上一層：第1類(?card/?homecard/?oldcard)、第2類(?suit)、第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)",
+  "- 第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)　共同的勾：cellspace 第1格、colspace 第1格、successor 第1格、successor 第2格、value 第2格　；上一層：第1類(?card/?homecard/?oldcard)、第2類(?suit)、第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)",
+  "- 「是一種」：第1類(?card/?homecard/?oldcard) 裡有 21/52 個是 bottomcol → bottomcol 是一種 第1類(?card/?homecard/?oldcard)",
+  "- 「是一種」：第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard) 裡有 4/29 個是 cellspace → cellspace 是一種 第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)",
+  "- 「是一種」：第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard) 裡有 4/29 個是 colspace → colspace 是一種 第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)"
+ ],
+ "allowed": {
+  "bottomcol/1": [
+   1
+  ],
+  "canstack/1": [
+   1
+  ],
+  "canstack/2": [
+   1
+  ],
+  "cellspace/1": [
+   3
+  ],
+  "clear/1": [
+   1
+  ],
+  "colspace/1": [
+   3
+  ],
+  "home/1": [
+   1
+  ],
+  "incell/1": [
+   1
+  ],
+  "on/1": [
+   1
+  ],
+  "on/2": [
+   1
+  ],
+  "successor/1": [
+   3
+  ],
+  "successor/2": [
+   3
+  ],
+  "suit/1": [
+   1
+  ],
+  "suit/2": [
+   2
+  ],
+  "value/1": [
+   1
+  ],
+  "value/2": [
+   3
+  ]
+ },
+ "maybe": {
+  "bottomcol/1": [
+   1
+  ],
+  "canstack/1": [
+   3
+  ],
+  "canstack/2": [
+   3
+  ],
+  "cellspace/1": [
+   1
+  ],
+  "clear/1": [
+   1
+  ],
+  "colspace/1": [
+   1
+  ],
+  "home/1": [
+   1
+  ],
+  "incell/1": [
+   1
+  ],
+  "on/1": [
+   3
+  ],
+  "on/2": [
+   3
+  ],
+  "successor/1": [
+   3
+  ],
+  "successor/2": [
+   3
+  ],
+  "suit/1": [
+   3
+  ],
+  "suit/2": [
+   3
+  ],
+  "value/1": [
+   3
+  ],
+  "value/2": [
+   3
+  ]
+ }
+}

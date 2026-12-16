@@ -1,0 +1,8 @@
+(board f0 p1)
+(board f0 p2)
+(up f0 f1)
+(board f1 p0)
+(depart f1 p2)
+(depart f1 p1)
+(down f1 f0)
+(depart f0 p0)

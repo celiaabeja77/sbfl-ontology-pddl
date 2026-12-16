@@ -1,0 +1,30 @@
+assertion_id,literal,ochiai,違反LOCM規則,規則1～5分數,best_rank,worst_rank
+down.precondition[1],(floor ?f1),1.0,0,0,1,5
+down.precondition[2],(floor ?f2),1.0,0,0,1,5
+down.precondition[3],(lift-at ?f1),1.0,0,0,1,5
+down.precondition[4],(above ?f2 ?f1),1.0,0,0,1,5
+down.precondition[5],(destin ?f2 ?f1),1.0,0,0,1,5
+board.precondition[1],(floor ?f),0.7071067811865475,0,0,6,11
+board.precondition[2],(passenger ?p),0.7071067811865475,0,0,6,11
+board.precondition[3],(lift-at ?f),0.7071067811865475,0,0,6,11
+board.precondition[4],(origin ?p ?f),0.7071067811865475,0,0,6,11
+board.effect[1],(boarded ?p),0.7071067811865475,1,0,6,11
+board.add_effect_slot,⊥,0.7071067811865475,0,0,6,11
+depart.precondition[1],(floor ?f),0.4082482904638631,0,0,12,26
+depart.precondition[2],(passenger ?p),0.4082482904638631,1,0,12,26
+depart.precondition[3],(lift-at ?f),0.4082482904638631,0,0,12,26
+depart.precondition[4],(destin ?p ?f),0.4082482904638631,0,0,12,26
+depart.precondition[5],(boarded ?p),0.4082482904638631,1,0,12,26
+depart.effect[1],(not (boarded ?p)),0.4082482904638631,0,0,12,26
+depart.effect[2],(served ?p),0.4082482904638631,0,0,12,26
+up.precondition[1],(floor ?f1),0.4082482904638631,0,0,12,26
+up.precondition[2],(floor ?f2),0.4082482904638631,0,0,12,26
+up.precondition[3],(lift-at ?f1),0.4082482904638631,0,0,12,26
+up.precondition[4],(above ?f1 ?f2),0.4082482904638631,0,0,12,26
+up.effect[1],(lift-at ?f2),0.4082482904638631,0,0,12,26
+up.effect[2],(not (lift-at ?f1)),0.4082482904638631,0,0,12,26
+depart.add_effect_slot,⊥,0.4082482904638631,0,0,12,26
+up.add_effect_slot,⊥,0.4082482904638631,0,3,12,26
+down.effect[1],(lift-at ?f2),0.0,0,0,27,29
+down.effect[2],(not (lift-at ?f1)),0.0,0,0,27,29
+down.add_effect_slot,⊥,0.0,0,0,27,29

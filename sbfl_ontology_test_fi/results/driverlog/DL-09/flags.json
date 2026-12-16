@@ -1,0 +1,18 @@
+[
+ {
+  "assertion_id": "BOARD-TRUCK.effect[3]",
+  "literal": "(not (empty ?truck))",
+  "rules": {
+   "動到固定的事": "empty 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": true
+ },
+ {
+  "assertion_id": "DISEMBARK-TRUCK.effect[3]",
+  "literal": "(empty ?truck)",
+  "rules": {
+   "動到固定的事": "empty 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": true
+ }
+]

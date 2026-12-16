@@ -1,0 +1,9 @@
+[
+ {
+  "assertion_id": "LOAD-TRUCK.effect[2]",
+  "literal": "(at ?obj ?loc)",
+  "rules": {
+   "拿掉又加回": "load-truck 拿掉 (at ?obj ?loc) 又加回同一條，等於沒有改變"
+  }
+ }
+]

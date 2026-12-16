@@ -1,0 +1,90 @@
+{
+ "key": "76b23a296537398c7f91400aadb87b1acc0a4feb0a9f7f2a01af3b5f07a6f752",
+ "case": "H49",
+ "task": "A",
+ "unit": "sort3_state2",
+ "anonymized": true,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "state_id": {
+     "type": "string"
+    },
+    "decision": {
+     "type": "string",
+     "enum": [
+      "name",
+      "no_predicate"
+     ]
+    },
+    "predicate": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "arg_order": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "confidence": {
+     "type": "string",
+     "enum": [
+      "high",
+      "medium",
+      "low"
+     ]
+    },
+    "rationale": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "state_id",
+    "decision",
+    "predicate",
+    "arg_order",
+    "confidence",
+    "rationale"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (pr1 ?v1)\n  (pr2 ?v1 ?v2)\n  (pr3 ?v1)\n  (pr4 ?v1)\n  (pr5 ?v1 ?v2)\n  (pr6 ?v1 ?v2)\n  (pr7 ?v1)\n  (pr8 ?v1)\n  (pr9 ?v1)\nActions:\n  (act1 ?v1 ?v2 ?v3)\n  (act2 ?v1 ?v2 ?v3 ?v4)\n  (act3 ?v1 ?v2 ?v3)\n  (act4 ?v1 ?v2 ?v3)\n  (act5 ?v1 ?v2 ?v3)\n  (act6 ?v1 ?v2 ?v3)\n\n## Example plans\nPlan 1:\n  1. (act5 o12 o1 o28)\n  2. (act4 o1 o28 o19)\n  3. (act3 o12 o1 o19)\n  4. (act4 o24 o31 o28)\n  5. (act5 o6 o24 o28)\n  6. (act4 o24 o28 o31)\n  7. (act3 o6 o24 o31)\nPlan 2:\n  1. (act5 o6 o14 o19)\n  2. (act4 o14 o19 o28)\n  3. (act3 o6 o14 o28)\n  4. (act6 o6 o26 o28)\n  5. (act2 o26 o28 o34 o20)\n  6. (act1 o6 o26 o34)\nPlan 3:\n  1. (act5 o18 o14 o31)\n  2. (act4 o14 o31 o28)\n  3. (act3 o18 o14 o28)\n  4. (act5 o30 o14 o28)\n  5. (act5 o12 o14 o28)\n  6. (act4 o14 o28 o27)\n  7. (act3 o30 o14 o27)\n  8. (act3 o12 o14 o27)\n  9. (act5 o13 o22 o5)\n  10. (act4 o22 o5 o27)\n  11. (act3 o13 o22 o27)\n  12. (act5 o6 o21 o5)\n  13. (act4 o21 o5 o17)\n  14. (act3 o6 o21 o17)\nPlan 4:\n  1. (act5 o30 o24 o28)\n  2. (act4 o24 o28 o5)\n  3. (act5 o13 o24 o5)\n  4. (act3 o30 o24 o5)\n  5. (act4 o24 o5 o31)\n  6. (act3 o13 o24 o31)\n  7. (act5 o12 o22 o5)\n  8. (act4 o22 o5 o17)\n  9. (act3 o12 o22 o17)\n\n## Object kinds learned from the plans\nObjects are grouped into kinds by the action parameter positions where they appear, and each kind has a learned state machine (LOCM). State names such as sort3_state0 are only identifiers.\n  Kind 1: 11 object(s) over the 4 plans, e.g. o12 (plan 1), o6 (plan 1), o6 (plan 2), o18 (plan 3), o30 (plan 3), o12 (plan 3)\n  Kind 2: 8 object(s) over the 4 plans, e.g. o1 (plan 1), o24 (plan 1), o14 (plan 2), o14 (plan 3), o22 (plan 3), o21 (plan 3)\n  Kind 3: 14 object(s) over the 4 plans, e.g. o28 (plan 1), o19 (plan 1), o31 (plan 1), o19 (plan 2), o28 (plan 2), o31 (plan 3)\n  Kind 4: 1 object(s) over the 4 plans, e.g. o26 (plan 2)\n  Kind 5: 1 object(s) over the 4 plans, e.g. o34 (plan 2)\n  Kind 6: 1 object(s) over the 4 plans, e.g. o20 (plan 2)\n\n## State to name: sort3_state2\nObjects of kind 3 pass through this state. State variables: x0 = the tracked object (kind 3).\nThe tracked object is within this state:\n  - right after act2 (tracked object = ?v2)\nOther named states of kind 3 (from the non-LLM method):\n  - sort3_state0: (pr6 x1 x0)\n  - sort3_state1: (pr5 x1 x0)\nFor these states the tracked object x0 is argument number 2 of the fact.\n\n## Instances (facts known from initial states and goals; only known values are listed)\n  1. plan 2, right after step 5 (act2 o26 o28 o34 o20): x0 = o28\n     known true: none\n     known false: none\n\n## Vote table over all 1 occurrences (predicates with 1 argument(s) = 1 + number of state parameters)\n  No candidate fact was ever known true or false.\nPredicates with matching number of arguments: pr1, pr3, pr4, pr7, pr8, pr9\n\n## Task\nWhich single fact, using one predicate of the vocabulary, holds for the tracked object while it is within state sort3_state2?\narg_order gives, for each argument of the predicate from first to last, the number of the state variable that fills it (0 = x0, the tracked object; 1 = x1; ...). Example: [1, 0] means (predicate x1 x0).\nA fact known false for some occurrence cannot be the answer.\nIf no predicate of the vocabulary describes this state, answer with decision \"no_predicate\", predicate null and an empty arg_order.\nAnswer with JSON only:\n{\"state_id\": \"sort3_state2\", \"decision\": \"name\" or \"no_predicate\", \"predicate\": \"...\" or null, \"arg_order\": [...], \"confidence\": \"high\" or \"medium\" or \"low\", \"rationale\": \"one or two sentences\"}",
+ "raw_response": "{\n  \"state_id\": \"sort3_state2\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) to distinguish this state from others, and all other named states rely on specific predicates like pr5 or pr6 which are absent here, no single predicate can be identified.\"\n}",
+ "thinking": "",
+ "parsed": {
+  "state_id": "sort3_state2",
+  "decision": "no_predicate",
+  "predicate": null,
+  "arg_order": [],
+  "confidence": "high",
+  "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) to distinguish this state from others, and all other named states rely on specific predicates like pr5 or pr6 which are absent here, no single predicate can be identified."
+ },
+ "parse_error": null,
+ "elapsed_seconds": 11.482,
+ "timestamp": "2026-12-03T21:12:37+00:00",
+ "ollama_stats": {
+  "total_duration": 11481578530,
+  "load_duration": 267640134,
+  "prompt_eval_count": 1708,
+  "eval_count": 125,
+  "eval_duration": 9873119000,
+  "done_reason": "stop"
+ }
+}

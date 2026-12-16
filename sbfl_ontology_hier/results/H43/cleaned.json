@@ -1,0 +1,18 @@
+[
+ {
+  "action": "drive-truck",
+  "literal": "(location ?loc-from)"
+ },
+ {
+  "action": "drive-truck",
+  "literal": "(location ?loc-to)"
+ },
+ {
+  "action": "fly-airplane",
+  "literal": "(location ?loc-from)"
+ },
+ {
+  "action": "load-airplane",
+  "literal": "(location ?loc)"
+ }
+]

@@ -1,0 +1,349 @@
+{
+ "miconic-01": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "origin",
+    "?f1",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-02": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "boarded",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-03": {
+  "type": "新增",
+  "gold": "up.precondition[5]",
+  "action": "up",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "above",
+    "?f2",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-04": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "above",
+    "?f1",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-05": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "passenger",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-06": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "served",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-07": {
+  "type": "新增",
+  "gold": "depart.effect[3]",
+  "action": "depart",
+  "section": "effect",
+  "old": null,
+  "new": [
+   true,
+   [
+    "floor",
+    "?f"
+   ]
+  ]
+ },
+ "miconic-08": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "served",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-09": {
+  "type": "新增",
+  "gold": "down.precondition[5]",
+  "action": "down",
+  "section": "precondition",
+  "old": null,
+  "new": [
+   false,
+   [
+    "destin",
+    "?f2",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-10": {
+  "type": "刪除",
+  "gold": "up.add_effect_slot",
+  "action": "up",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "lift-at",
+    "?f2"
+   ]
+  ],
+  "new": null
+ },
+ "miconic-11": {
+  "type": "刪除",
+  "gold": "down.add_effect_slot",
+  "action": "down",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "lift-at",
+    "?f2"
+   ]
+  ],
+  "new": null
+ },
+ "miconic-12": {
+  "type": "替換",
+  "gold": "down.precondition[2]",
+  "action": "down",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "floor",
+    "?f2"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "above",
+    "?f1",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-13": {
+  "type": "替換",
+  "gold": "up.precondition[3]",
+  "action": "up",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "lift-at",
+    "?f1"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "passenger",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-14": {
+  "type": "替換",
+  "gold": "up.precondition[2]",
+  "action": "up",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "floor",
+    "?f2"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "destin",
+    "?f2",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-15": {
+  "type": "替換",
+  "gold": "down.precondition[3]",
+  "action": "down",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "lift-at",
+    "?f1"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "destin",
+    "?f2",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-16": {
+  "type": "替換",
+  "gold": "down.precondition[4]",
+  "action": "down",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "above",
+    "?f2",
+    "?f1"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "destin",
+    "?f2",
+    "?f1"
+   ]
+  ]
+ },
+ "miconic-17": {
+  "type": "替換",
+  "gold": "down.precondition[1]",
+  "action": "down",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "floor",
+    "?f1"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "origin",
+    "?f1",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-18": {
+  "type": "替換",
+  "gold": "up.effect[1]",
+  "action": "up",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "lift-at",
+    "?f2"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "destin",
+    "?f1",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-19": {
+  "type": "替換",
+  "gold": "up.precondition[4]",
+  "action": "up",
+  "section": "precondition",
+  "old": [
+   false,
+   [
+    "above",
+    "?f1",
+    "?f2"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "passenger",
+    "?f2"
+   ]
+  ]
+ },
+ "miconic-20": {
+  "type": "替換",
+  "gold": "down.effect[1]",
+  "action": "down",
+  "section": "effect",
+  "old": [
+   false,
+   [
+    "lift-at",
+    "?f2"
+   ]
+  ],
+  "new": [
+   false,
+   [
+    "destin",
+    "?f2",
+    "?f1"
+   ]
+  ]
+ }
+}

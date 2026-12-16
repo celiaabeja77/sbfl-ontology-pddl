@@ -1,0 +1,53 @@
+case_id,assertion_id,action,section,component_type,literal,ef,ep,total_failure_traces,ochiai,best_rank,worst_rank,average_rank,tie_group_size
+DL-22,DISEMBARK-TRUCK.precondition[1],DISEMBARK-TRUCK,precondition,precondition_positive,(DRIVER ?driver),2,0,2,1.0,1,5,3.0,5
+DL-22,DISEMBARK-TRUCK.precondition[2],DISEMBARK-TRUCK,precondition,precondition_positive,(TRUCK ?truck),2,0,2,1.0,1,5,3.0,5
+DL-22,DISEMBARK-TRUCK.precondition[4],DISEMBARK-TRUCK,precondition,precondition_positive,(at ?truck ?loc),2,0,2,1.0,1,5,3.0,5
+DL-22,DISEMBARK-TRUCK.precondition[5],DISEMBARK-TRUCK,precondition,precondition_positive,(driving ?driver ?truck),2,0,2,1.0,1,5,3.0,5
+DL-22,BOARD-TRUCK.precondition[1],BOARD-TRUCK,precondition,precondition_positive,(DRIVER ?driver),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.precondition[2],BOARD-TRUCK,precondition,precondition_positive,(TRUCK ?truck),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.precondition[3],BOARD-TRUCK,precondition,precondition_positive,(LOCATION ?loc),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.precondition[4],BOARD-TRUCK,precondition,precondition_positive,(at ?truck ?loc),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.precondition[5],BOARD-TRUCK,precondition,precondition_positive,(at ?driver ?loc),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.precondition[6],BOARD-TRUCK,precondition,precondition_positive,(empty ?truck),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.effect[1],BOARD-TRUCK,effect,delete_effect,(not (at ?driver ?loc)),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.effect[2],BOARD-TRUCK,effect,add_effect,(driving ?driver ?truck),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.effect[3],BOARD-TRUCK,effect,delete_effect,(not (empty ?truck)),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[1],DRIVE-TRUCK,precondition,precondition_positive,(TRUCK ?truck),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[2],DRIVE-TRUCK,precondition,precondition_positive,(LOCATION ?loc-from),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[3],DRIVE-TRUCK,precondition,precondition_positive,(LOCATION ?loc-to),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[4],DRIVE-TRUCK,precondition,precondition_positive,(DRIVER ?driver),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[5],DRIVE-TRUCK,precondition,precondition_positive,(at ?truck ?loc-from),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[6],DRIVE-TRUCK,precondition,precondition_positive,(driving ?driver ?truck),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.precondition[7],DRIVE-TRUCK,precondition,precondition_positive,(link ?loc-from ?loc-to),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.effect[1],DRIVE-TRUCK,effect,delete_effect,(not (at ?truck ?loc-from)),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.effect[2],DRIVE-TRUCK,effect,add_effect,(at ?truck ?loc-to),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.precondition[1],WALK,precondition,precondition_positive,(DRIVER ?driver),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.precondition[2],WALK,precondition,precondition_positive,(LOCATION ?loc-from),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.precondition[3],WALK,precondition,precondition_positive,(LOCATION ?loc-to),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.precondition[4],WALK,precondition,precondition_positive,(at ?driver ?loc-from),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.precondition[5],WALK,precondition,precondition_positive,(path ?loc-from ?loc-to),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.effect[1],WALK,effect,delete_effect,(not (at ?driver ?loc-from)),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.effect[2],WALK,effect,add_effect,(at ?driver ?loc-to),2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,BOARD-TRUCK.add_effect_slot,BOARD-TRUCK,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,DRIVE-TRUCK.add_effect_slot,DRIVE-TRUCK,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,WALK.add_effect_slot,WALK,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,6,33,19.5,28
+DL-22,LOAD-TRUCK.precondition[1],LOAD-TRUCK,precondition,precondition_positive,(OBJ ?obj),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.precondition[2],LOAD-TRUCK,precondition,precondition_positive,(TRUCK ?truck),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.precondition[3],LOAD-TRUCK,precondition,precondition_positive,(LOCATION ?loc),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.precondition[4],LOAD-TRUCK,precondition,precondition_positive,(at ?truck ?loc),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.precondition[5],LOAD-TRUCK,precondition,precondition_positive,(at ?obj ?loc),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.effect[1],LOAD-TRUCK,effect,delete_effect,(not (at ?obj ?loc)),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.effect[2],LOAD-TRUCK,effect,add_effect,(in ?obj ?truck),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.precondition[1],UNLOAD-TRUCK,precondition,precondition_positive,(OBJ ?obj),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.precondition[2],UNLOAD-TRUCK,precondition,precondition_positive,(TRUCK ?truck),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.precondition[3],UNLOAD-TRUCK,precondition,precondition_positive,(LOCATION ?loc),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.precondition[4],UNLOAD-TRUCK,precondition,precondition_positive,(at ?truck ?loc),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.precondition[5],UNLOAD-TRUCK,precondition,precondition_positive,(in ?obj ?truck),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.effect[1],UNLOAD-TRUCK,effect,delete_effect,(not (in ?obj ?truck)),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.effect[2],UNLOAD-TRUCK,effect,add_effect,(at ?obj ?loc),1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,LOAD-TRUCK.add_effect_slot,LOAD-TRUCK,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,UNLOAD-TRUCK.add_effect_slot,UNLOAD-TRUCK,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,34,49,41.5,16
+DL-22,DISEMBARK-TRUCK.effect[1],DISEMBARK-TRUCK,effect,delete_effect,(not (driving ?driver ?truck)),0,0,2,0.0,50,53,51.5,4
+DL-22,DISEMBARK-TRUCK.effect[2],DISEMBARK-TRUCK,effect,add_effect,(at ?driver ?loc),0,0,2,0.0,50,53,51.5,4
+DL-22,DISEMBARK-TRUCK.effect[3],DISEMBARK-TRUCK,effect,add_effect,(empty ?truck),0,0,2,0.0,50,53,51.5,4
+DL-22,DISEMBARK-TRUCK.add_effect_slot,DISEMBARK-TRUCK,effect,add_effect_slot,⊥,0,0,2,0.0,50,53,51.5,4

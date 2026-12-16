@@ -1,0 +1,33 @@
+assertion_id,action,literal,ochiai,位置錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank
+pick-up.precondition[1],pick-up,(clear ?x),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.precondition[2],pick-up,(ontable ?x),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.precondition[3],pick-up,(handempty),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.effect[1],pick-up,(not (ontable ?x)),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.effect[2],pick-up,(not (clear ?x)),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.effect[3],pick-up,(not (handempty)),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.effect[4],pick-up,(holding ?x),0.7071067811865475,0,0,0,1,32,16.5
+put-down.precondition[1],put-down,(holding ?x),0.7071067811865475,0,0,0,1,32,16.5
+put-down.effect[1],put-down,(not (holding ?x)),0.7071067811865475,0,0,0,1,32,16.5
+put-down.effect[2],put-down,(clear ?x),0.7071067811865475,0,0,0,1,32,16.5
+put-down.effect[3],put-down,(handempty),0.7071067811865475,0,0,0,1,32,16.5
+put-down.effect[4],put-down,(ontable ?x),0.7071067811865475,0,0,0,1,32,16.5
+stack.precondition[1],stack,(holding ?x),0.7071067811865475,0,0,0,1,32,16.5
+stack.precondition[2],stack,(clear ?y),0.7071067811865475,0,0,0,1,32,16.5
+stack.precondition[3],stack,(ontable ?y),0.7071067811865475,0,0,0,1,32,16.5
+stack.effect[1],stack,(not (holding ?x)),0.7071067811865475,0,0,0,1,32,16.5
+stack.effect[2],stack,(not (clear ?y)),0.7071067811865475,0,0,0,1,32,16.5
+stack.effect[3],stack,(clear ?x),0.7071067811865475,0,0,0,1,32,16.5
+stack.effect[4],stack,(handempty),0.7071067811865475,0,0,0,1,32,16.5
+stack.effect[5],stack,(on ?x ?y),0.7071067811865475,0,0,0,1,32,16.5
+unstack.precondition[1],unstack,(on ?x ?y),0.7071067811865475,0,0,0,1,32,16.5
+unstack.precondition[2],unstack,(clear ?x),0.7071067811865475,0,0,0,1,32,16.5
+unstack.precondition[3],unstack,(handempty),0.7071067811865475,0,0,0,1,32,16.5
+unstack.effect[1],unstack,(holding ?x),0.7071067811865475,0,0,0,1,32,16.5
+unstack.effect[2],unstack,(clear ?y),0.7071067811865475,0,0,0,1,32,16.5
+unstack.effect[3],unstack,(not (clear ?x)),0.7071067811865475,0,0,0,1,32,16.5
+unstack.effect[4],unstack,(not (handempty)),0.7071067811865475,0,0,0,1,32,16.5
+unstack.effect[5],unstack,(not (on ?x ?y)),0.7071067811865475,0,0,0,1,32,16.5
+pick-up.add_effect_slot,pick-up,⊥,0.7071067811865475,0,0,0,1,32,16.5
+put-down.add_effect_slot,put-down,⊥,0.7071067811865475,0,0,0,1,32,16.5
+stack.add_effect_slot,stack,⊥,0.7071067811865475,0,0,0,1,32,16.5
+unstack.add_effect_slot,unstack,⊥,0.7071067811865475,0,0,0,1,32,16.5

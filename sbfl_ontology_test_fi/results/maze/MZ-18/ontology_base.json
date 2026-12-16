@@ -1,0 +1,3355 @@
+{
+ "case": "MZ-18",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "is-goal",
+  "move-dir-down",
+  "move-dir-left",
+  "move-dir-right",
+  "move-dir-up",
+  "oriented-down",
+  "oriented-left",
+  "oriented-right",
+  "oriented-up"
+ ],
+ "learned_state_predicates": [
+  "at",
+  "clear"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [
+    2
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0,
+      1
+     ],
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state0",
+   "sort": 2,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state1",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state2",
+   "sort": 2,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state3",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     8,
+     0
+    ],
+    [
+     "is-goal",
+     [
+      0
+     ],
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state4",
+   "sort": 2,
+   "param_sorts": [
+    1
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     1,
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      1,
+      0
+     ],
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state5",
+   "sort": 2,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state6",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state7",
+   "sort": 2,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state8",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "clear",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "clear",
+     [
+      0
+     ],
+     9,
+     0
+    ],
+    [
+     "is-goal",
+     [
+      0
+     ],
+     1,
+     8
+    ]
+   ]
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   }
+  ],
+  "2": [
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort2_state1"
+   },
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort2_state3"
+   },
+   {
+    "predicate": "at",
+    "tracked_pos": 1,
+    "state": "sort2_state4"
+   },
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort2_state6"
+   },
+   {
+    "predicate": "clear",
+    "tracked_pos": 0,
+    "state": "sort2_state8"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "move-down": {
+   "0": 1,
+   "1": 2,
+   "2": 2
+  },
+  "move-left": {
+   "0": 1,
+   "1": 2,
+   "2": 2
+  },
+  "move-right": {
+   "0": 1,
+   "1": 2,
+   "2": 2
+  },
+  "move-up": {
+   "0": 1,
+   "1": 2,
+   "2": 2
+  }
+ },
+ "actions": {
+  "move-down": {
+   "parameters": [
+    "?p",
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "move-dir-down",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 4
+    },
+    {
+     "predicate": "oriented-down",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ],
+     "executions": 4
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state0",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state1",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 1,
+     "support_plans": [
+      "S1"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 1
+    }
+   ]
+  },
+  "move-left": {
+   "parameters": [
+    "?p",
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state3",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "move-dir-left",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 8
+    },
+    {
+     "predicate": "move-dir-right",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 8
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state2",
+     "state": "sort2_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state3",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "move-right": {
+   "parameters": [
+    "?p",
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state6",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "move-dir-left",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ],
+     "executions": 3
+    },
+    {
+     "predicate": "move-dir-right",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ],
+     "executions": 3
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state5",
+     "state": "sort2_state5",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state6",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    }
+   ]
+  },
+  "move-up": {
+   "parameters": [
+    "?p",
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state8",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "move-dir-down",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ],
+     "executions": 9
+    },
+    {
+     "predicate": "move-dir-up",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ],
+     "executions": 9
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort2_state7",
+     "state": "sort2_state7",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?p",
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "predicate": "clear",
+     "state": "sort2_state8",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "F1",
+      "F2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "is-goal",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-down",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-left",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-right",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?p",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?p",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?p",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?from",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?to",
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "move-dir-up",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-down",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-left",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 1
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-right",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?p"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "oriented-up",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 0,
+ "goal_predicates_treated_dynamic": [
+  "at"
+ ],
+ "plan_ids": {
+  "S1": "all_MZ-18__S1",
+  "S2": "all_MZ-18__S2",
+  "F1": "all_MZ-18__F1",
+  "F2": "all_MZ-18__F2"
+ }
+}

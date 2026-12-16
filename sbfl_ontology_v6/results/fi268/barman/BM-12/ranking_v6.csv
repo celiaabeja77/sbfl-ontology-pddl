@@ -1,0 +1,111 @@
+assertion_id,action,literal,ochiai,位置錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank
+empty-shot.precondition[1],empty-shot,(holding ?h ?p),1.0,0,0,0,1,6,3.5
+empty-shot.precondition[2],empty-shot,(contains ?p ?b),1.0,0,0,0,1,6,3.5
+empty-shot.effect[1],empty-shot,(not (contains ?p ?b)),1.0,0,0,0,1,6,3.5
+empty-shot.effect[2],empty-shot,(empty ?p),1.0,0,0,0,1,6,3.5
+empty-shot.effect[3],empty-shot,(not (used ?p ?b)),1.0,0,0,0,1,6,3.5
+empty-shot.add_effect_slot,empty-shot,⊥,1.0,0,0,0,1,6,3.5
+refill-shot.precondition[1],refill-shot,(holding ?h1 ?s),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.precondition[2],refill-shot,(handempty ?h2),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.precondition[3],refill-shot,(dispenses ?d ?i),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.precondition[4],refill-shot,(empty ?s),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.precondition[5],refill-shot,(used ?s ?i),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.effect[1],refill-shot,(not (empty ?s)),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.effect[2],refill-shot,(contains ?s ?i),0.8164965809277261,0,0,0,7,14,10.5
+refill-shot.add_effect_slot,refill-shot,⊥,0.8164965809277261,0,0,0,7,14,10.5
+grasp.precondition[1],grasp,(ontable ?c),0.7071067811865475,0,0,0,15,110,62.5
+grasp.precondition[2],grasp,(handempty ?h),0.7071067811865475,0,0,0,15,110,62.5
+grasp.effect[1],grasp,(not (ontable ?c)),0.7071067811865475,0,0,0,15,110,62.5
+grasp.effect[2],grasp,(not (handempty ?h)),0.7071067811865475,0,0,4,15,110,62.5
+grasp.effect[3],grasp,(holding ?h ?c),0.7071067811865475,0,0,0,15,110,62.5
+leave.precondition[1],leave,(holding ?h ?c),0.7071067811865475,0,0,0,15,110,62.5
+leave.effect[1],leave,(not (holding ?h ?c)),0.7071067811865475,0,0,0,15,110,62.5
+leave.effect[2],leave,(handempty ?h),0.7071067811865475,0,0,0,15,110,62.5
+leave.effect[3],leave,(ontable ?c),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.precondition[1],fill-shot,(holding ?h1 ?s),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.precondition[2],fill-shot,(handempty ?h2),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.precondition[3],fill-shot,(dispenses ?d ?i),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.precondition[4],fill-shot,(empty ?s),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.precondition[5],fill-shot,(clean ?s),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.effect[1],fill-shot,(not (empty ?s)),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.effect[2],fill-shot,(contains ?s ?i),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.effect[3],fill-shot,(not (clean ?s)),0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.effect[4],fill-shot,(used ?s ?i),0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.precondition[1],clean-shot,(holding ?h1 ?s),0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.precondition[2],clean-shot,(handempty ?h2),0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.precondition[3],clean-shot,(empty ?s),0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.precondition[4],clean-shot,(used ?s ?b),0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.effect[1],clean-shot,(not (used ?s ?b)),0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.effect[2],clean-shot,(clean ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.precondition[1],pour-shot-to-clean-shaker,(holding ?h1 ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.precondition[2],pour-shot-to-clean-shaker,(contains ?s ?i),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.precondition[3],pour-shot-to-clean-shaker,(empty ?d),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.precondition[4],pour-shot-to-clean-shaker,(clean ?d),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.precondition[5],pour-shot-to-clean-shaker,(shaker-level ?d ?l),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.precondition[6],pour-shot-to-clean-shaker,(next ?l ?l1),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[1],pour-shot-to-clean-shaker,(not (contains ?s ?i)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[2],pour-shot-to-clean-shaker,(empty ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[3],pour-shot-to-clean-shaker,(contains ?d ?i),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[4],pour-shot-to-clean-shaker,(not (empty ?d)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[5],pour-shot-to-clean-shaker,(not (clean ?d)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[6],pour-shot-to-clean-shaker,(unshaked ?d),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[7],pour-shot-to-clean-shaker,(not (shaker-level ?d ?l)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.effect[8],pour-shot-to-clean-shaker,(shaker-level ?d ?l1),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.precondition[1],pour-shot-to-used-shaker,(holding ?h1 ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.precondition[2],pour-shot-to-used-shaker,(contains ?s ?i),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.precondition[3],pour-shot-to-used-shaker,(unshaked ?d),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.precondition[4],pour-shot-to-used-shaker,(shaker-level ?d ?l),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.precondition[5],pour-shot-to-used-shaker,(next ?l ?l1),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.effect[1],pour-shot-to-used-shaker,(not (contains ?s ?i)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.effect[2],pour-shot-to-used-shaker,(contains ?d ?i),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.effect[3],pour-shot-to-used-shaker,(empty ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.effect[4],pour-shot-to-used-shaker,(not (shaker-level ?d ?l)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.effect[5],pour-shot-to-used-shaker,(shaker-level ?d ?l1),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.precondition[1],empty-shaker,(holding ?h ?s),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.precondition[2],empty-shaker,(contains ?s ?b),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.precondition[3],empty-shaker,(shaked ?s),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.precondition[4],empty-shaker,(shaker-level ?s ?l),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.precondition[5],empty-shaker,(shaker-empty-level ?s ?l1),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.effect[1],empty-shaker,(not (shaked ?s)),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.effect[2],empty-shaker,(not (shaker-level ?s ?l)),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.effect[3],empty-shaker,(shaker-level ?s ?l1),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.effect[4],empty-shaker,(not (contains ?s ?b)),0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.effect[5],empty-shaker,(empty ?s),0.7071067811865475,0,0,0,15,110,62.5
+clean-shaker.precondition[1],clean-shaker,(holding ?h1 ?s),0.7071067811865475,0,0,0,15,110,62.5
+clean-shaker.precondition[2],clean-shaker,(handempty ?h2),0.7071067811865475,0,0,0,15,110,62.5
+clean-shaker.precondition[3],clean-shaker,(empty ?s),0.7071067811865475,0,0,0,15,110,62.5
+clean-shaker.effect[1],clean-shaker,(clean ?s),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[1],shake,(holding ?h1 ?s),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[2],shake,(handempty ?h2),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[3],shake,(contains ?s ?d1),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[4],shake,(contains ?s ?d2),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[5],shake,(cocktail-part1 ?b ?d1),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[6],shake,(cocktail-part2 ?b ?d2),0.7071067811865475,0,0,0,15,110,62.5
+shake.precondition[7],shake,(unshaked ?s),0.7071067811865475,0,0,0,15,110,62.5
+shake.effect[1],shake,(not (unshaked ?s)),0.7071067811865475,0,0,0,15,110,62.5
+shake.effect[2],shake,(not (contains ?s ?d1)),0.7071067811865475,0,0,0,15,110,62.5
+shake.effect[3],shake,(not (contains ?s ?d2)),0.7071067811865475,0,0,0,15,110,62.5
+shake.effect[4],shake,(shaked ?s),0.7071067811865475,0,0,0,15,110,62.5
+shake.effect[5],shake,(contains ?s ?b),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[1],pour-shaker-to-shot,(holding ?h ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[2],pour-shaker-to-shot,(shaked ?s),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[3],pour-shaker-to-shot,(empty ?d),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[4],pour-shaker-to-shot,(clean ?d),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[5],pour-shaker-to-shot,(contains ?s ?b),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[6],pour-shaker-to-shot,(shaker-level ?s ?l),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.precondition[7],pour-shaker-to-shot,(next ?l1 ?l),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.effect[1],pour-shaker-to-shot,(not (clean ?d)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.effect[2],pour-shaker-to-shot,(not (empty ?d)),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.effect[3],pour-shaker-to-shot,(contains ?d ?b),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.effect[4],pour-shaker-to-shot,(shaker-level ?s ?l1),0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.effect[5],pour-shaker-to-shot,(not (shaker-level ?s ?l)),0.7071067811865475,0,0,0,15,110,62.5
+grasp.add_effect_slot,grasp,⊥,0.7071067811865475,0,0,0,15,110,62.5
+leave.add_effect_slot,leave,⊥,0.7071067811865475,0,0,0,15,110,62.5
+fill-shot.add_effect_slot,fill-shot,⊥,0.7071067811865475,0,0,0,15,110,62.5
+clean-shot.add_effect_slot,clean-shot,⊥,0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-clean-shaker.add_effect_slot,pour-shot-to-clean-shaker,⊥,0.7071067811865475,0,0,0,15,110,62.5
+pour-shot-to-used-shaker.add_effect_slot,pour-shot-to-used-shaker,⊥,0.7071067811865475,0,0,0,15,110,62.5
+empty-shaker.add_effect_slot,empty-shaker,⊥,0.7071067811865475,0,0,0,15,110,62.5
+clean-shaker.add_effect_slot,clean-shaker,⊥,0.7071067811865475,0,0,0,15,110,62.5
+shake.add_effect_slot,shake,⊥,0.7071067811865475,0,0,0,15,110,62.5
+pour-shaker-to-shot.add_effect_slot,pour-shaker-to-shot,⊥,0.7071067811865475,0,0,0,15,110,62.5

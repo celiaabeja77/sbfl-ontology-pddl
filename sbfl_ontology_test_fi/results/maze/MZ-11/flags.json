@@ -1,0 +1,18 @@
+[
+ {
+  "assertion_id": "move-down.effect[1]",
+  "literal": "(not (at ?p ?from))",
+  "rules": {
+   "唯一狀態": "執行 move-down 之後，?p 離開 1 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "move-down.add_effect_slot",
+  "literal": "⊥",
+  "rules": {
+   "唯一狀態": "執行 move-down 之後，?p 離開 1 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ }
+]

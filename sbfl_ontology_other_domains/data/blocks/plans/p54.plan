@@ -1,0 +1,4 @@
+(pick-up b2)
+(stack b2 b4)
+(pick-up b6)
+(stack b6 b2)

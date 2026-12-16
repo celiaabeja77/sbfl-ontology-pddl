@@ -1,0 +1,485 @@
+{
+ "case": "H55",
+ "anonymized": true,
+ "anon_seed": 0,
+ "model": "qwen3.5:27b",
+ "A": [
+  {
+   "unit": "sort1_state4",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H55_A_sort1_state4_anon_d1f9a7cf3f21.json",
+   "from_cache": false,
+   "elapsed_seconds": 9.352,
+   "raw_output": "{\n  \"state_id\": \"sort1_state4\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The provided instances for state sort1_state4 explicitly list 'none' as known true facts. Additionally, the vote table confirms that no candidate fact was ever observed to be true or false in this context.\"\n}",
+   "parsed": {
+    "state_id": "sort1_state4",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The provided instances for state sort1_state4 explicitly list 'none' as known true facts. Additionally, the vote table confirms that no candidate fact was ever observed to be true or false in this context."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort3_state2",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     1
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H55_A_sort3_state2_anon_76b23a296537.json",
+   "from_cache": false,
+   "elapsed_seconds": 11.463,
+   "raw_output": "{\n  \"state_id\": \"sort3_state2\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) to distinguish this state from others, and all other named states rely on specific predicates like pr5 or pr6 which are absent here, no single predicate can be identified.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state2",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) to distinguish this state from others, and all other named states rely on specific predicates like pr5 or pr6 which are absent here, no single predicate can be identified."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort4_state3",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H55_A_sort4_state3_anon_8366c3f42182.json",
+   "from_cache": false,
+   "elapsed_seconds": 9.219,
+   "raw_output": "{\n  \"state_id\": \"sort4_state3\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Without any observed facts to support a specific predicate, it is impossible to determine which single fact holds.\"\n}",
+   "parsed": {
+    "state_id": "sort4_state3",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Without any observed facts to support a specific predicate, it is impossible to determine which single fact holds."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort5_state2",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H55_A_sort5_state2_anon_a528987afffb.json",
+   "from_cache": false,
+   "elapsed_seconds": 11.488,
+   "raw_output": "{\n  \"state_id\": \"sort5_state2\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) to distinguish this state from others, and all other named states rely on specific predicates like pr9 or pr5 which are absent here, no single predicate can be identified.\"\n}",
+   "parsed": {
+    "state_id": "sort5_state2",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) to distinguish this state from others, and all other named states rely on specific predicates like pr9 or pr5 which are absent here, no single predicate can be identified."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort6_state1",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H55_A_sort6_state1_anon_0b74d25d5250.json",
+   "from_cache": false,
+   "elapsed_seconds": 11.972,
+   "raw_output": "{\n  \"state_id\": \"sort6_state1\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding for objects of kind 6 immediately after act2, and the only other named state (sort6_state0) uses pr4 which does not apply here based on the lack of positive instances, no valid fact can be inferred.\"\n}",
+   "parsed": {
+    "state_id": "sort6_state1",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding for objects of kind 6 immediately after act2, and the only other named state (sort6_state0) uses pr4 which does not apply here based on the lack of positive instances, no valid fact can be inferred."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  }
+ ],
+ "B": [
+  {
+   "unit": "drive-truck",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 1
+   },
+   "cache_file": "H55_B_drive-truck_anon_84cd5e20fef9.json",
+   "from_cache": false,
+   "elapsed_seconds": 18.412,
+   "raw_output": "{\n  \"action\": \"act2\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr2 ?v2 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The action's learned effects and requirements do not involve the relationship between arguments v2 and v4, suggesting this condition is coincidental to the specific plan instance.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v3 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"There is no logical connection in the action's definition between arguments v3 and v4, indicating this static condition is not a general prerequisite.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr3 does not appear in any of the action's required preconditions or effects for argument v2, making this condition unnecessary.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act2",
+    "decisions": [
+     {
+      "literal": "(pr2 ?v2 ?v4)",
+      "verdict": "drop",
+      "rationale": "The action's learned effects and requirements do not involve the relationship between arguments v2 and v4, suggesting this condition is coincidental to the specific plan instance."
+     },
+     {
+      "literal": "(pr2 ?v3 ?v4)",
+      "verdict": "drop",
+      "rationale": "There is no logical connection in the action's definition between arguments v3 and v4, indicating this static condition is not a general prerequisite."
+     },
+     {
+      "literal": "(pr3 ?v2)",
+      "verdict": "drop",
+      "rationale": "The predicate pr3 does not appear in any of the action's required preconditions or effects for argument v2, making this condition unnecessary."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr3 does not appear in any of the action's required preconditions or effects for argument v2, making this condition unnecessary.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(in-city ?loc-from ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The action's learned effects and requirements do not involve the relationship between arguments v2 and v4, suggesting this condition is coincidental to the specific plan instance.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(in-city ?loc-to ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "There is no logical connection in the action's definition between arguments v3 and v4, indicating this static condition is not a general prerequisite.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "fly-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 11
+   },
+   "cache_file": "H55_B_fly-airplane_anon_5d93ad63e043.json",
+   "from_cache": false,
+   "elapsed_seconds": 19.163,
+   "raw_output": "{\n  \"action\": \"act4\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr3 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr3 likely represents a static property of the target object type required for act4 to operate on it, as evidenced by its consistent presence across all executions.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"Similar to pr3 ?v2, this condition likely ensures the destination object possesses a necessary static property for the action's effect (adding pr6) to be valid.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr7 appears to define the type or state of the source object required to initiate act4, as it is invariant across all observed executions involving different objects.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act4",
+    "decisions": [
+     {
+      "literal": "(pr3 ?v2)",
+      "verdict": "keep",
+      "rationale": "The predicate pr3 likely represents a static property of the target object type required for act4 to operate on it, as evidenced by its consistent presence across all executions."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "keep",
+      "rationale": "Similar to pr3 ?v2, this condition likely ensures the destination object possesses a necessary static property for the action's effect (adding pr6) to be valid."
+     },
+     {
+      "literal": "(pr7 ?v1)",
+      "verdict": "keep",
+      "rationale": "The predicate pr7 appears to define the type or state of the source object required to initiate act4, as it is invariant across all observed executions involving different objects."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr7 appears to define the type or state of the source object required to initiate act4, as it is invariant across all observed executions involving different objects.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr3 likely represents a static property of the target object type required for act4 to operate on it, as evidenced by its consistent presence across all executions.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-to)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "Similar to pr3 ?v2, this condition likely ensures the destination object possesses a necessary static property for the action's effect (adding pr6) to be valid.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "load-airplane",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 11
+   },
+   "cache_file": "H55_B_load-airplane_anon_1915d1e0d21d.json",
+   "from_cache": false,
+   "elapsed_seconds": 13.561,
+   "raw_output": "{\n  \"action\": \"act5\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr3 is static and holds for all objects in the domain, making it a redundant precondition that does not constrain the action's applicability.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition likely represents a specific property required of the second argument (the intermediate object) to enable the transition from pr1 to pr5, distinguishing valid targets from invalid ones.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act5",
+    "decisions": [
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "The predicate pr3 is static and holds for all objects in the domain, making it a redundant precondition that does not constrain the action's applicability."
+     },
+     {
+      "literal": "(pr7 ?v2)",
+      "verdict": "keep",
+      "rationale": "This condition likely represents a specific property required of the second argument (the intermediate object) to enable the transition from pr1 to pr5, distinguishing valid targets from invalid ones."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "This condition likely represents a specific property required of the second argument (the intermediate object) to enable the transition from pr1 to pr5, distinguishing valid targets from invalid ones.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr3 is static and holds for all objects in the domain, making it a redundant precondition that does not constrain the action's applicability.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-truck",
+   "input_summary": {
+    "n_static": 1,
+    "n_executions": 1
+   },
+   "cache_file": "H55_B_load-truck_anon_d50783830ff2.json",
+   "from_cache": false,
+   "elapsed_seconds": 8.742,
+   "raw_output": "{\n  \"action\": \"act6\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr3 is not involved in the action's learned add or delete effects, suggesting it is a coincidental property of the specific object o28 rather than a necessary precondition for act6.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act6",
+    "decisions": [
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "The predicate pr3 is not involved in the action's learned add or delete effects, suggesting it is a coincidental property of the specific object o28 rather than a necessary precondition for act6."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr3 is not involved in the action's learned add or delete effects, suggesting it is a coincidental property of the specific object o28 rather than a necessary precondition for act6.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "unload-airplane",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 11
+   },
+   "cache_file": "H55_B_unload-airplane_anon_4cece771d7f0.json",
+   "from_cache": false,
+   "elapsed_seconds": 24.031,
+   "raw_output": "{\n  \"action\": \"act3\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr5 ?v1 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned object state machine for act3.\"\n    },\n    {\n      \"literal\": \"(pr6 ?v2 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned object state machine for act3, likely representing an intermediate state established by preceding actions.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Although this predicate holds true in all observed initial states, it is not listed as a requirement or effect in the learned object state machine and likely represents static domain knowledge rather than an action precondition.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Although this predicate holds true in all observed initial states, it is not listed as a requirement or effect in the learned object state machine and likely represents static domain knowledge rather than an action precondition.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act3",
+    "decisions": [
+     {
+      "literal": "(pr5 ?v1 ?v2)",
+      "verdict": "keep",
+      "rationale": "This condition is explicitly listed as a requirement in the learned object state machine for act3."
+     },
+     {
+      "literal": "(pr6 ?v2 ?v3)",
+      "verdict": "keep",
+      "rationale": "This condition is explicitly listed as a requirement in the learned object state machine for act3, likely representing an intermediate state established by preceding actions."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "Although this predicate holds true in all observed initial states, it is not listed as a requirement or effect in the learned object state machine and likely represents static domain knowledge rather than an action precondition."
+     },
+     {
+      "literal": "(pr7 ?v2)",
+      "verdict": "drop",
+      "rationale": "Although this predicate holds true in all observed initial states, it is not listed as a requirement or effect in the learned object state machine and likely represents static domain knowledge rather than an action precondition."
+     }
+    ]
+   },
+   "validation": {
+    "ok": false,
+    "issues": [
+     "literal 不在清單內：(pr5 ?v1 ?v2)",
+     "literal 不在清單內：(pr6 ?v2 ?v3)"
+    ]
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Although this predicate holds true in all observed initial states, it is not listed as a requirement or effect in the learned object state machine and likely represents static domain knowledge rather than an action precondition.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Although this predicate holds true in all observed initial states, it is not listed as a requirement or effect in the learned object state machine and likely represents static domain knowledge rather than an action precondition.",
+     "adopted_drop": true
+    }
+   ]
+  }
+ ]
+}

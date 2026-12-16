@@ -1,0 +1,27 @@
+[
+ {
+  "assertion_id": "move-left.effect[1]",
+  "literal": "(not (at ?p ?from))",
+  "rules": {
+   "唯一狀態": "執行 move-left 之後，?p 離開 2 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "move-left.effect[3]",
+  "literal": "(not (at ?p ?to))",
+  "rules": {
+   "唯一狀態": "執行 move-left 之後，?p 離開 2 個狀態，只進入 0 個",
+   "狀態": "動作前（動作後離開），?p 的狀態是 (at ?p ?from)，這裡寫成 (at ?p ?to)：種類一樣，但放的東西不同"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "move-left.add_effect_slot",
+  "literal": "⊥",
+  "rules": {
+   "唯一狀態": "執行 move-left 之後，?p 離開 2 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ }
+]

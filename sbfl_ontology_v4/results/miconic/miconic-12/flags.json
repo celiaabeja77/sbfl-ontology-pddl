@@ -1,0 +1,30 @@
+[
+ {
+  "assertion_id": "down.precondition[2]",
+  "literal": "(above ?f1 ?f2)",
+  "rules": {
+   "狀態": "動作前，?f2 的狀態是 (above ?f2 ?f1)，這裡寫成 (above ?f1 ?f2)：種類一樣，但放的東西不同"
+  }
+ },
+ {
+  "assertion_id": "board.effect[1]",
+  "literal": "(boarded ?p)",
+  "rules": {
+   "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+  }
+ },
+ {
+  "assertion_id": "depart.precondition[2]",
+  "literal": "(passenger ?p)",
+  "rules": {
+   "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+  }
+ },
+ {
+  "assertion_id": "depart.precondition[5]",
+  "literal": "(boarded ?p)",
+  "rules": {
+   "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+  }
+ }
+]

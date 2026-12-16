@@ -1,0 +1,472 @@
+{
+ "case": "H49",
+ "anonymized": false,
+ "anon_seed": null,
+ "model": "qwen3.5:27b",
+ "A": [
+  {
+   "unit": "sort1_state4",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H49_A_sort1_state4_3b80f945bf22.json",
+   "from_cache": false,
+   "elapsed_seconds": 10.891,
+   "raw_output": "{\n  \"state_id\": \"sort1_state4\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for this state occurrence. Since the definition requires a predicate to hold and none are supported by the provided facts (which list 'none' as known), no valid predicate can be selected.\"\n}",
+   "parsed": {
+    "state_id": "sort1_state4",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for this state occurrence. Since the definition requires a predicate to hold and none are supported by the provided facts (which list 'none' as known), no valid predicate can be selected."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort3_state2",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     1
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H49_A_sort3_state2_17808e0852fc.json",
+   "from_cache": false,
+   "elapsed_seconds": 11.379,
+   "raw_output": "{\n  \"state_id\": \"sort3_state2\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) based on the provided instances, and other unary predicates like 'airport' are likely static properties rather than dynamic states entered via actions, no specific fact can be identified.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state2",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (or not holding) based on the provided instances, and other unary predicates like 'airport' are likely static properties rather than dynamic states entered via actions, no specific fact can be identified."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort4_state3",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H49_A_sort4_state3_d94cbe2c3b5b.json",
+   "from_cache": false,
+   "elapsed_seconds": 9.357,
+   "raw_output": "{\n  \"state_id\": \"sort4_state3\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Additionally, the provided examples show no unary predicates (like truck) being asserted as facts after the unload action.\"\n}",
+   "parsed": {
+    "state_id": "sort4_state3",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Additionally, the provided examples show no unary predicates (like truck) being asserted as facts after the unload action."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort5_state2",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H49_A_sort5_state2_101f86ecd3a6.json",
+   "from_cache": false,
+   "elapsed_seconds": 10.217,
+   "raw_output": "{\n  \"state_id\": \"sort5_state2\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (and specifically none matching the unary predicates like 'location' which are candidates), we cannot infer a valid defining fact.\"\n}",
+   "parsed": {
+    "state_id": "sort5_state2",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no candidate fact was ever known true or false for the tracked object in this state. Since there is no evidence of any predicate holding (and specifically none matching the unary predicates like 'location' which are candidates), we cannot infer a valid defining fact."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort6_state1",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 1,
+    "n_occurrences": 1
+   },
+   "cache_file": "H49_A_sort6_state1_a3d0030bc9df.json",
+   "from_cache": false,
+   "elapsed_seconds": 10.094,
+   "raw_output": "{\n  \"state_id\": \"sort6_state1\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The tracked object (c1) is a city argument in the drive-truck action. While 'city' predicates exist for kind 6 objects, no specific unary fact involving c1 was observed as true or false in the provided instances to distinguish this state from others.\"\n}",
+   "parsed": {
+    "state_id": "sort6_state1",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The tracked object (c1) is a city argument in the drive-truck action. While 'city' predicates exist for kind 6 objects, no specific unary fact involving c1 was observed as true or false in the provided instances to distinguish this state from others."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  }
+ ],
+ "B": [
+  {
+   "unit": "drive-truck",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 1
+   },
+   "cache_file": "H49_B_drive-truck_cc1aca9fe3ee.json",
+   "from_cache": false,
+   "elapsed_seconds": 16.553,
+   "raw_output": "{\n  \"action\": \"drive-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Trucks can drive from various locations like city centers or warehouses, not exclusively airports.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-from ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature includes a specific city parameter, implying the movement occurs within that city's boundaries starting from a location inside it.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-to ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"Since the truck drives to a destination specified by the same city parameter, the target location must logically be within that city.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "drive-truck",
+    "decisions": [
+     {
+      "literal": "(airport ?loc-from)",
+      "verdict": "drop",
+      "rationale": "Trucks can drive from various locations like city centers or warehouses, not exclusively airports."
+     },
+     {
+      "literal": "(in-city ?loc-from ?city)",
+      "verdict": "keep",
+      "rationale": "The action signature includes a specific city parameter, implying the movement occurs within that city's boundaries starting from a location inside it."
+     },
+     {
+      "literal": "(in-city ?loc-to ?city)",
+      "verdict": "keep",
+      "rationale": "Since the truck drives to a destination specified by the same city parameter, the target location must logically be within that city."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Trucks can drive from various locations like city centers or warehouses, not exclusively airports.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(in-city ?loc-from ?city)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature includes a specific city parameter, implying the movement occurs within that city's boundaries starting from a location inside it.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(in-city ?loc-to ?city)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "Since the truck drives to a destination specified by the same city parameter, the target location must logically be within that city.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "fly-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 11
+   },
+   "cache_file": "H49_B_fly-airplane_dacf05987eca.json",
+   "from_cache": false,
+   "elapsed_seconds": 18.822,
+   "raw_output": "{\n  \"action\": \"fly-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action is specifically defined for airplanes, so the object must be an airplane to perform a flight.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While flights in these examples occur between airports, the general concept of flying does not strictly require both endpoints to be airports (e.g., landing at a helipad or field), making this condition too specific for the action's definition.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-to)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to the departure location, requiring the destination to be an airport is a constraint of these specific scenarios rather than a fundamental requirement for any flying action.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "fly-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action is specifically defined for airplanes, so the object must be an airplane to perform a flight."
+     },
+     {
+      "literal": "(airport ?loc-from)",
+      "verdict": "drop",
+      "rationale": "While flights in these examples occur between airports, the general concept of flying does not strictly require both endpoints to be airports (e.g., landing at a helipad or field), making this condition too specific for the action's definition."
+     },
+     {
+      "literal": "(airport ?loc-to)",
+      "verdict": "drop",
+      "rationale": "Similar to the departure location, requiring the destination to be an airport is a constraint of these specific scenarios rather than a fundamental requirement for any flying action."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action is specifically defined for airplanes, so the object must be an airplane to perform a flight.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While flights in these examples occur between airports, the general concept of flying does not strictly require both endpoints to be airports (e.g., landing at a helipad or field), making this condition too specific for the action's definition.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to the departure location, requiring the destination to be an airport is a constraint of these specific scenarios rather than a fundamental requirement for any flying action.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-airplane",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 11
+   },
+   "cache_file": "H49_B_load-airplane_08c57d8d346d.json",
+   "from_cache": false,
+   "elapsed_seconds": 13.105,
+   "raw_output": "{\n  \"action\": \"load-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly defines the second argument as an airplane, so this type constraint is semantically required for loading onto that vehicle.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically operate at airports in these examples, the action's semantic requirement is simply a valid location where the airplane and object are present, not specifically an airport.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "load-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action signature explicitly defines the second argument as an airplane, so this type constraint is semantically required for loading onto that vehicle."
+     },
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "While airplanes typically operate at airports in these examples, the action's semantic requirement is simply a valid location where the airplane and object are present, not specifically an airport."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature explicitly defines the second argument as an airplane, so this type constraint is semantically required for loading onto that vehicle.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airplanes typically operate at airports in these examples, the action's semantic requirement is simply a valid location where the airplane and object are present, not specifically an airport.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-truck",
+   "input_summary": {
+    "n_static": 1,
+    "n_executions": 1
+   },
+   "cache_file": "H49_B_load-truck_9e719e7a08f9.json",
+   "from_cache": false,
+   "elapsed_seconds": 7.804,
+   "raw_output": "{\n  \"action\": \"load-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The action load-truck is a general operation that can occur at any location where the truck and object are present, not exclusively restricted to airports.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "load-truck",
+    "decisions": [
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "The action load-truck is a general operation that can occur at any location where the truck and object are present, not exclusively restricted to airports."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The action load-truck is a general operation that can occur at any location where the truck and object are present, not exclusively restricted to airports.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "unload-airplane",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 11
+   },
+   "cache_file": "H49_B_unload-airplane_1c3e68473d9b.json",
+   "from_cache": false,
+   "elapsed_seconds": 13.943,
+   "raw_output": "{\n  \"action\": \"unload-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires the second argument to be an airplane, as objects can only be unloaded from airplanes in this domain.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While all examples show unloading at airports, the semantic requirement for unloading is simply that the airplane and object are co-located; restricting it strictly to airports may be an artifact of these specific plans rather than a fundamental domain constraint.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "unload-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action requires the second argument to be an airplane, as objects can only be unloaded from airplanes in this domain."
+     },
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "While all examples show unloading at airports, the semantic requirement for unloading is simply that the airplane and object are co-located; restricting it strictly to airports may be an artifact of these specific plans rather than a fundamental domain constraint."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires the second argument to be an airplane, as objects can only be unloaded from airplanes in this domain.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While all examples show unloading at airports, the semantic requirement for unloading is simply that the airplane and object are co-located; restricting it strictly to airports may be an artifact of these specific plans rather than a fundamental domain constraint.",
+     "adopted_drop": true
+    }
+   ]
+  }
+ ]
+}

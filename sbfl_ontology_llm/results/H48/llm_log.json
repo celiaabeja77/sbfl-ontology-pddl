@@ -1,0 +1,418 @@
+{
+ "case": "H48",
+ "anonymized": false,
+ "anon_seed": null,
+ "model": "qwen3.5:27b",
+ "A": [
+  {
+   "unit": "sort3_state3",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 3,
+    "arity_needed": 4,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 5,
+    "n_occurrences": 42
+   },
+   "cache_file": "H48_A_sort3_state3_3ad1588bccab.json",
+   "from_cache": false,
+   "elapsed_seconds": 17.006,
+   "raw_output": "{\n  \"state_id\": \"sort3_state3\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The state sort3_state3 represents a location (Kind 3) that is the destination of an incoming truck drive or the origin of an outgoing one. The known facts for these instances include unary predicates like (location x0), but no binary predicate from the vocabulary (such as 'at' or 'in') holds between the tracked object and any other state variable in a consistent manner across all examples, nor does any 4-argument predicate exist to capture this specific relational context.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state3",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The state sort3_state3 represents a location (Kind 3) that is the destination of an incoming truck drive or the origin of an outgoing one. The known facts for these instances include unary predicates like (location x0), but no binary predicate from the vocabulary (such as 'at' or 'in') holds between the tracked object and any other state variable in a consistent manner across all examples, nor does any 4-argument predicate exist to capture this specific relational context."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort5_state0",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 2,
+    "arity_needed": 3,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 5,
+    "n_occurrences": 42
+   },
+   "cache_file": "H48_A_sort5_state0_ae1253182b85.json",
+   "from_cache": false,
+   "elapsed_seconds": 57.297,
+   "raw_output": "{\n  \"state_id\": \"sort5_state0\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The tracked object (x0) is a city of kind 5. The only unary predicate in the vocabulary that applies to cities is 'city', but it takes one argument while the state definition requires a fact involving x1 and/or x2 if we were looking for multi-argument predicates, or simply holds true regardless of other variables. However, the task asks for a single fact using *one* predicate from the vocabulary that describes the relationship between the tracked object and the specific context (x1, x2) implied by the state machine logic often found in these problems. Looking at the known facts: 'city' is unary (holds true), but does not involve x1 or x2. The binary predicates like 'in-city' relate a location to a city, e.g., '(in-city l0 c1)', which would be arg_order [1, 0] for predicate 'in-city'. Let's re-evaluate if the question implies finding a relation between x0 and x1/x2 or just any fact about x0. The prompt says 'Which single fact... holds for the tracked object while it is within state sort5_state0?'. In instance 1, known true includes '(city c1)' (x0) and '(in-city l10 c1)' (x1, x0). Since 'city' is a type predicate often assumed or trivially true in these domains for the object kind itself, but 'in-city' explicitly links the location (x1) to the city (x0), it is the most descriptive fact involving the state variables. However, looking at the vote table note: 'No predicate of the vocabulary has 3 argument(s).' and 'Predicates with matching number of arguments: none'. This suggests we are not restricted to arity 3. The question asks for a single fact using one predicate. In all instances where x0 is c1/c2/etc, '(city x0)' is true. Also '(in-city x1 x0)' is true in the 'right before' cases (e.g., instance 1: l10 in c1; instance 2: l21 in c2). Is there a fact that holds *only* or specifically for this state? The state definition says it's right after/before drive-truck. In all examples, the truck is at x1 (loc-from) and moving to/from within city x0. The predicate 'in-city' connects x1 and x0. Let's check if 'city' alone is sufficient or if 'in-city' is better. Usually, these models look for relations between variables. '(in-city ?obj ?city)' matches the pattern where x1 (location) is in x0 (city). This holds true in all provided instances: l10 in c1, l21 in c2, etc. The predicate 'city' just asserts type. 'in-city' captures the spatial relationship defined by the state variables.\"\n}",
+   "parsed": {
+    "state_id": "sort5_state0",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The tracked object (x0) is a city of kind 5. The only unary predicate in the vocabulary that applies to cities is 'city', but it takes one argument while the state definition requires a fact involving x1 and/or x2 if we were looking for multi-argument predicates, or simply holds true regardless of other variables. However, the task asks for a single fact using *one* predicate from the vocabulary that describes the relationship between the tracked object and the specific context (x1, x2) implied by the state machine logic often found in these problems. Looking at the known facts: 'city' is unary (holds true), but does not involve x1 or x2. The binary predicates like 'in-city' relate a location to a city, e.g., '(in-city l0 c1)', which would be arg_order [1, 0] for predicate 'in-city'. Let's re-evaluate if the question implies finding a relation between x0 and x1/x2 or just any fact about x0. The prompt says 'Which single fact... holds for the tracked object while it is within state sort5_state0?'. In instance 1, known true includes '(city c1)' (x0) and '(in-city l10 c1)' (x1, x0). Since 'city' is a type predicate often assumed or trivially true in these domains for the object kind itself, but 'in-city' explicitly links the location (x1) to the city (x0), it is the most descriptive fact involving the state variables. However, looking at the vote table note: 'No predicate of the vocabulary has 3 argument(s).' and 'Predicates with matching number of arguments: none'. This suggests we are not restricted to arity 3. The question asks for a single fact using one predicate. In all instances where x0 is c1/c2/etc, '(city x0)' is true. Also '(in-city x1 x0)' is true in the 'right before' cases (e.g., instance 1: l10 in c1; instance 2: l21 in c2). Is there a fact that holds *only* or specifically for this state? The state definition says it's right after/before drive-truck. In all examples, the truck is at x1 (loc-from) and moving to/from within city x0. The predicate 'in-city' connects x1 and x0. Let's check if 'city' alone is sufficient or if 'in-city' is better. Usually, these models look for relations between variables. '(in-city ?obj ?city)' matches the pattern where x1 (location) is in x0 (city). This holds true in all provided instances: l10 in c1, l21 in c2, etc. The predicate 'city' just asserts type. 'in-city' captures the spatial relationship defined by the state variables."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  }
+ ],
+ "B": [
+  {
+   "unit": "drive-truck",
+   "input_summary": {
+    "n_static": 4,
+    "n_executions": 21
+   },
+   "cache_file": "H48_B_drive-truck_8f11da11a417.json",
+   "from_cache": false,
+   "elapsed_seconds": 27.509,
+   "raw_output": "{\n  \"action\": \"drive-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(city ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly includes a city parameter, and trucks can only drive between locations within the same city. The static nature of this predicate confirms it is a necessary precondition for defining valid routes.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-from ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"For a truck to drive from a location, that location must be situated within the specified city; this is a structural constraint of the domain where roads connect locations inside cities.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-to ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"Similarly, the destination location must belong to the same city as the origin for the drive action to be valid within this domain's topology.\"\n    },\n    {\n      \"literal\": \"(truck ?truck)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This is a type constraint defined by the variable signature (?truck) rather than a dynamic state condition that needs to be checked as a precondition in PDDL; it ensures the object passed is of the correct class.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "drive-truck",
+    "decisions": [
+     {
+      "literal": "(city ?city)",
+      "verdict": "keep",
+      "rationale": "The action signature explicitly includes a city parameter, and trucks can only drive between locations within the same city. The static nature of this predicate confirms it is a necessary precondition for defining valid routes."
+     },
+     {
+      "literal": "(in-city ?loc-from ?city)",
+      "verdict": "keep",
+      "rationale": "For a truck to drive from a location, that location must be situated within the specified city; this is a structural constraint of the domain where roads connect locations inside cities."
+     },
+     {
+      "literal": "(in-city ?loc-to ?city)",
+      "verdict": "keep",
+      "rationale": "Similarly, the destination location must belong to the same city as the origin for the drive action to be valid within this domain's topology."
+     },
+     {
+      "literal": "(truck ?truck)",
+      "verdict": "drop",
+      "rationale": "This is a type constraint defined by the variable signature (?truck) rather than a dynamic state condition that needs to be checked as a precondition in PDDL; it ensures the object passed is of the correct class."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(city ?city)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature explicitly includes a city parameter, and trucks can only drive between locations within the same city. The static nature of this predicate confirms it is a necessary precondition for defining valid routes.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(in-city ?loc-from ?city)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "For a truck to drive from a location, that location must be situated within the specified city; this is a structural constraint of the domain where roads connect locations inside cities.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(in-city ?loc-to ?city)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "Similarly, the destination location must belong to the same city as the origin for the drive action to be valid within this domain's topology.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This is a type constraint defined by the variable signature (?truck) rather than a dynamic state condition that needs to be checked as a precondition in PDDL; it ensures the object passed is of the correct class.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "fly-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 8
+   },
+   "cache_file": "H48_B_fly-airplane_445a9a1a2067.json",
+   "from_cache": false,
+   "elapsed_seconds": 18.855,
+   "raw_output": "{\n  \"action\": \"fly-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action explicitly operates on an airplane object, so it must verify that the argument is indeed an airplane.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically fly between airports in this domain, the core requirement for flight is simply being at a valid location (captured by 'location' and 'in'), not specifically an airport.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-to)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to the departure point, the destination only needs to be a reachable location for the flight action itself; restricting it strictly to airports is likely a domain-specific constraint rather than an intrinsic requirement of flying.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "fly-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action explicitly operates on an airplane object, so it must verify that the argument is indeed an airplane."
+     },
+     {
+      "literal": "(airport ?loc-from)",
+      "verdict": "drop",
+      "rationale": "While airplanes typically fly between airports in this domain, the core requirement for flight is simply being at a valid location (captured by 'location' and 'in'), not specifically an airport."
+     },
+     {
+      "literal": "(airport ?loc-to)",
+      "verdict": "drop",
+      "rationale": "Similar to the departure point, the destination only needs to be a reachable location for the flight action itself; restricting it strictly to airports is likely a domain-specific constraint rather than an intrinsic requirement of flying."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action explicitly operates on an airplane object, so it must verify that the argument is indeed an airplane.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airplanes typically fly between airports in this domain, the core requirement for flight is simply being at a valid location (captured by 'location' and 'in'), not specifically an airport.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to the departure point, the destination only needs to be a reachable location for the flight action itself; restricting it strictly to airports is likely a domain-specific constraint rather than an intrinsic requirement of flying.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 8
+   },
+   "cache_file": "H48_B_load-airplane_10213fd1b7ce.json",
+   "from_cache": false,
+   "elapsed_seconds": 18.133,
+   "raw_output": "{\n  \"action\": \"load-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly requires the second argument to be an airplane, making this a necessary precondition.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically load at airports in these examples, the general concept of loading cargo onto an aircraft does not strictly require the location to be classified as an airport (it could be a runway or tarmac), so this is likely coincidental.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature explicitly requires the first argument to be an object, making this a necessary precondition for loading something onto the plane.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "load-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action signature explicitly requires the second argument to be an airplane, making this a necessary precondition."
+     },
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "While airplanes typically load at airports in these examples, the general concept of loading cargo onto an aircraft does not strictly require the location to be classified as an airport (it could be a runway or tarmac), so this is likely coincidental."
+     },
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "keep",
+      "rationale": "The action signature explicitly requires the first argument to be an object, making this a necessary precondition for loading something onto the plane."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature explicitly requires the second argument to be an airplane, making this a necessary precondition.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airplanes typically load at airports in these examples, the general concept of loading cargo onto an aircraft does not strictly require the location to be classified as an airport (it could be a runway or tarmac), so this is likely coincidental.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action signature explicitly requires the first argument to be an object, making this a necessary precondition for loading something onto the plane.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "load-truck",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 15
+   },
+   "cache_file": "H48_B_load-truck_242b8614e9fc.json",
+   "from_cache": false,
+   "elapsed_seconds": 11.01,
+   "raw_output": "{\n  \"action\": \"load-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires the first argument to be a valid object that can be transported.\"\n    },\n    {\n      \"literal\": \"(truck ?truck)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action specifically targets trucks, so it must verify that the second argument is indeed a truck.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "load-truck",
+    "decisions": [
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "keep",
+      "rationale": "The action requires the first argument to be a valid object that can be transported."
+     },
+     {
+      "literal": "(truck ?truck)",
+      "verdict": "keep",
+      "rationale": "The action specifically targets trucks, so it must verify that the second argument is indeed a truck."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires the first argument to be a valid object that can be transported.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action specifically targets trucks, so it must verify that the second argument is indeed a truck.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "unload-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 8
+   },
+   "cache_file": "H48_B_unload-airplane_de38309e759e.json",
+   "from_cache": false,
+   "elapsed_seconds": 17.348,
+   "raw_output": "{\n  \"action\": \"unload-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action explicitly operates on an airplane object, so it must verify that the second argument is indeed an airplane.\"\n    },\n    {\n      \"literal\": \"(airport ?loc)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically land at airports in this domain, the fundamental requirement for unloading is simply being at a valid location where the plane has arrived, not specifically an airport.\"\n    },\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action involves moving a specific object out of the airplane, so it must verify that the first argument is a valid movable object.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "unload-airplane",
+    "decisions": [
+     {
+      "literal": "(airplane ?airplane)",
+      "verdict": "keep",
+      "rationale": "The action explicitly operates on an airplane object, so it must verify that the second argument is indeed an airplane."
+     },
+     {
+      "literal": "(airport ?loc)",
+      "verdict": "drop",
+      "rationale": "While airplanes typically land at airports in this domain, the fundamental requirement for unloading is simply being at a valid location where the plane has arrived, not specifically an airport."
+     },
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "keep",
+      "rationale": "The action involves moving a specific object out of the airplane, so it must verify that the first argument is a valid movable object."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action explicitly operates on an airplane object, so it must verify that the second argument is indeed an airplane.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While airplanes typically land at airports in this domain, the fundamental requirement for unloading is simply being at a valid location where the plane has arrived, not specifically an airport.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action involves moving a specific object out of the airplane, so it must verify that the first argument is a valid movable object.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "unload-truck",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 15
+   },
+   "cache_file": "H48_B_unload-truck_7777c96621a9.json",
+   "from_cache": false,
+   "elapsed_seconds": 11.64,
+   "raw_output": "{\n  \"action\": \"unload-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(obj ?obj)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action requires the object to be a valid entity in the domain before it can be unloaded from a truck.\"\n    },\n    {\n      \"literal\": \"(truck ?truck)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action specifically targets trucks, so verifying that the vehicle is indeed a truck is necessary for semantic correctness.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "unload-truck",
+    "decisions": [
+     {
+      "literal": "(obj ?obj)",
+      "verdict": "keep",
+      "rationale": "The action requires the object to be a valid entity in the domain before it can be unloaded from a truck."
+     },
+     {
+      "literal": "(truck ?truck)",
+      "verdict": "keep",
+      "rationale": "The action specifically targets trucks, so verifying that the vehicle is indeed a truck is necessary for semantic correctness."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action requires the object to be a valid entity in the domain before it can be unloaded from a truck.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The action specifically targets trucks, so verifying that the vehicle is indeed a truck is necessary for semantic correctness.",
+     "adopted_drop": false
+    }
+   ]
+  }
+ ]
+}

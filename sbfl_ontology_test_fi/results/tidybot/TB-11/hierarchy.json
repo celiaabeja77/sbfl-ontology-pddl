@@ -1,0 +1,340 @@
+{
+ "describe": [
+  "- 第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第1類(?r)　共同的勾：base-pos 第1格、gripper-empty 第1格、gripper-rel 第1格、not-pushing 第1格、parked 第1格　；上一層：第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)",
+  "- 第2類(?cgxrel/?dgxrel/?gxrel/?x)　共同的勾：gripper-rel 第2格、leftof-rel 第1格、leftof-rel 第2格、sum-x 第2格、zerox-rel 第1格　；上一層：第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)",
+  "- 第3類(?cgyrel/?dgyrel/?gyrel/?y)　共同的勾：above-rel 第1格、above-rel 第2格、gripper-rel 第3格、sum-y 第2格、zeroy-rel 第1格　；上一層：第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)",
+  "- 第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)　共同的勾：base-obstacle 第1格、base-pos 第2格、cart-pos 第2格、gripper-obstacle 第1格、leftof 第1格、leftof 第2格、object-goal 第2格、object-pos 第2格、sum-x 第1格、sum-x 第3格、surface 第1格　；上一層：第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)",
+  "- 第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)　共同的勾：above 第1格、above 第2格、base-obstacle 第2格、base-pos 第3格、cart-pos 第3格、gripper-obstacle 第2格、object-goal 第3格、object-pos 第3格、sum-y 第1格、sum-y 第3格、surface 第2格　；上一層：第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)",
+  "- 第6類(?o)　共同的勾：object-done 第1格、object-goal 第1格、object-pos 第1格　；上一層：第1類(?r)、第2類(?cgxrel/?dgxrel/?gxrel/?x)、第3類(?cgyrel/?dgyrel/?gyrel/?y)、第4類(?basex/?cgxabs/?cx/?dgxabs/?dx/?gxabs/?ox/?x)、第5類(?basey/?cgyabs/?cy/?dgyabs/?dy/?gyabs/?oy/?y)、第6類(?o)",
+  "- 「是一種」：第2類(?cgxrel/?dgxrel/?gxrel/?x) 裡有 4/12 個是 zerox-rel → zerox-rel 是一種 第2類(?cgxrel/?dgxrel/?gxrel/?x)",
+  "- 「是一種」：第3類(?cgyrel/?dgyrel/?gyrel/?y) 裡有 4/10 個是 zeroy-rel → zeroy-rel 是一種 第3類(?cgyrel/?dgyrel/?gyrel/?y)"
+ ],
+ "allowed": {
+  "above/1": [
+   5
+  ],
+  "above/2": [
+   5
+  ],
+  "above-rel/1": [
+   3
+  ],
+  "above-rel/2": [
+   3
+  ],
+  "base-obstacle/1": [
+   4
+  ],
+  "base-obstacle/2": [
+   5
+  ],
+  "base-pos/1": [
+   1
+  ],
+  "base-pos/2": [
+   4
+  ],
+  "base-pos/3": [
+   5
+  ],
+  "cart-pos/2": [
+   4
+  ],
+  "cart-pos/3": [
+   5
+  ],
+  "gripper-empty/1": [
+   1
+  ],
+  "gripper-obstacle/1": [
+   4
+  ],
+  "gripper-obstacle/2": [
+   5
+  ],
+  "gripper-rel/1": [
+   1
+  ],
+  "gripper-rel/2": [
+   2
+  ],
+  "gripper-rel/3": [
+   3
+  ],
+  "leftof/1": [
+   4
+  ],
+  "leftof/2": [
+   4
+  ],
+  "leftof-rel/1": [
+   2
+  ],
+  "leftof-rel/2": [
+   2
+  ],
+  "not-pushing/1": [
+   1
+  ],
+  "object-done/1": [
+   6
+  ],
+  "object-goal/1": [
+   6
+  ],
+  "object-goal/2": [
+   4
+  ],
+  "object-goal/3": [
+   5
+  ],
+  "object-pos/1": [
+   6
+  ],
+  "object-pos/2": [
+   4
+  ],
+  "object-pos/3": [
+   5
+  ],
+  "parked/1": [
+   1
+  ],
+  "sum-x/1": [
+   4
+  ],
+  "sum-x/2": [
+   2
+  ],
+  "sum-x/3": [
+   4
+  ],
+  "sum-y/1": [
+   5
+  ],
+  "sum-y/2": [
+   3
+  ],
+  "sum-y/3": [
+   5
+  ],
+  "surface/1": [
+   4
+  ],
+  "surface/2": [
+   5
+  ],
+  "zerox-rel/1": [
+   2
+  ],
+  "zeroy-rel/1": [
+   3
+  ]
+ },
+ "maybe": {
+  "base-pos/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "base-pos/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "base-pos/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "cart-pos/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "cart-pos/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "cart-pos/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "gripper-empty/1": [
+   4,
+   5,
+   6
+  ],
+  "gripper-rel/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "gripper-rel/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "gripper-rel/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "not-pushed/1": [
+   4,
+   5,
+   6
+  ],
+  "not-pushing/1": [
+   4,
+   5,
+   6
+  ],
+  "object-done/1": [
+   4,
+   5,
+   6
+  ],
+  "object-goal/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "object-goal/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "object-goal/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "object-pos/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "object-pos/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "object-pos/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "parked/1": [
+   4,
+   5,
+   6
+  ],
+  "sum-x/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "sum-x/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "sum-x/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "sum-y/1": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "sum-y/2": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "sum-y/3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "zerox-rel/1": [
+   4,
+   5,
+   6
+  ],
+  "zeroy-rel/1": [
+   4,
+   5,
+   6
+  ]
+ }
+}

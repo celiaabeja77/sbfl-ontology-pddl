@@ -1,0 +1,19 @@
+{
+ "不知道": [
+  "clean",
+  "empty",
+  "holding",
+  "ontable",
+  "shaked",
+  "shaker-empty-level",
+  "shaker-level",
+  "unshaked",
+  "used"
+ ],
+ "還是固定的": [
+  "cocktail-part1",
+  "cocktail-part2",
+  "dispenses",
+  "next"
+ ]
+}

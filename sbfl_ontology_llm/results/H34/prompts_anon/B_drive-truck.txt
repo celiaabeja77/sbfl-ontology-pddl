@@ -1,0 +1,125 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (pr1 ?v1)
+  (pr2 ?v1 ?v2)
+  (pr3 ?v1)
+  (pr4 ?v1)
+  (pr5 ?v1 ?v2)
+  (pr6 ?v1 ?v2)
+  (pr7 ?v1)
+  (pr8 ?v1)
+  (pr9 ?v1)
+Actions:
+  (act1 ?v1 ?v2 ?v3)
+  (act2 ?v1 ?v2 ?v3 ?v4)
+  (act3 ?v1 ?v2 ?v3)
+  (act4 ?v1 ?v2 ?v3)
+  (act5 ?v1 ?v2 ?v3)
+  (act6 ?v1 ?v2 ?v3)
+
+## Example plans
+Plan 1:
+  1. (act5 o6 o14 o19)
+  2. (act4 o14 o19 o28)
+  3. (act3 o6 o14 o28)
+  4. (act6 o6 o26 o28)
+  5. (act2 o26 o28 o34 o20)
+  6. (act1 o6 o26 o34)
+Plan 2:
+  1. (act5 o12 o9 o31)
+  2. (act4 o9 o31 o28)
+  3. (act3 o12 o9 o28)
+  4. (act5 o6 o24 o19)
+  5. (act4 o24 o19 o31)
+  6. (act3 o6 o24 o31)
+Plan 3:
+  1. (act5 o12 o1 o28)
+  2. (act4 o1 o28 o19)
+  3. (act3 o12 o1 o19)
+  4. (act4 o24 o31 o28)
+  5. (act5 o6 o24 o28)
+  6. (act4 o24 o28 o31)
+  7. (act3 o6 o24 o31)
+Plan 4:
+  1. (act5 o18 o14 o31)
+  2. (act4 o14 o31 o28)
+  3. (act3 o18 o14 o28)
+  4. (act5 o30 o14 o28)
+  5. (act5 o12 o14 o28)
+  6. (act4 o14 o28 o27)
+  7. (act3 o30 o14 o27)
+  8. (act3 o12 o14 o27)
+  9. (act5 o13 o22 o5)
+  10. (act4 o22 o5 o27)
+  11. (act3 o13 o22 o27)
+  12. (act5 o6 o21 o5)
+  13. (act4 o21 o5 o17)
+  14. (act3 o6 o21 o17)
+
+## Action (act2 ?v1 ?v2 ?v3 ?v4)
+Executions of act2 across the 4 plans (1):
+  plan 1, step 5: (act2 o26 o28 o34 o20)
+Learned from the object state machines (non-LLM, not up for discussion):
+  adds (pr5 ?v1 ?v3)
+  adds (pr5 ?v3 ?v1)
+  deletes (pr4 ?v4)
+  deletes (pr5 ?v1 ?v2)
+  deletes (pr9 ?v3)
+  requires (pr4 ?v4)
+  requires (pr5 ?v1 ?v2)
+  requires (pr9 ?v3)
+
+## Static conditions learned by intersecting initial states
+The predicates below never change during the plans. Each condition held, for every execution of act2 listed above, as a fact of the initial state of that plan:
+  (pr2 ?v2 ?v4)   held for 1 of 1 execution(s), 1 plan(s)
+  (pr2 ?v3 ?v4)   held for 1 of 1 execution(s), 1 plan(s)
+  (pr3 ?v2)   held for 1 of 1 execution(s), 1 plan(s)
+
+## Task
+Some of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer "keep" if the action should require it, or "drop" if it is not necessary given the meaning of the action. You cannot add conditions.
+Copy each condition exactly as written above. Answer with JSON only:
+{"action": "act2", "decisions": [{"literal": "(...)", "verdict": "keep" or "drop", "rationale": "one sentence"}]}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "action": {
+   "type": "string"
+  },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "literal": {
+      "type": "string"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "keep",
+       "drop"
+      ]
+     },
+     "rationale": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "literal",
+     "verdict",
+     "rationale"
+    ]
+   }
+  }
+ },
+ "required": [
+  "action",
+  "decisions"
+ ]
+}

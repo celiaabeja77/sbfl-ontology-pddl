@@ -1,0 +1,126 @@
+{
+ "seed": 0,
+ "code_to_original": {
+  "predicates": {
+   "pr1": "obj",
+   "pr2": "in-city",
+   "pr3": "airport",
+   "pr4": "city",
+   "pr5": "in",
+   "pr6": "at",
+   "pr7": "airplane",
+   "pr8": "truck",
+   "pr9": "location"
+  },
+  "actions": {
+   "act1": "unload-truck",
+   "act2": "drive-truck",
+   "act3": "unload-airplane",
+   "act4": "fly-airplane",
+   "act5": "load-airplane",
+   "act6": "load-truck"
+  },
+  "types": {},
+  "objects": {
+   "o1": "a1",
+   "o2": "t5",
+   "o3": "c4",
+   "o4": "a0",
+   "o5": "l30",
+   "o6": "p0",
+   "o7": "c5",
+   "o8": "c3",
+   "o9": "a7",
+   "o10": "t0",
+   "o11": "l01",
+   "o12": "p1",
+   "o13": "p3",
+   "o14": "a5",
+   "o15": "t3",
+   "o16": "c2",
+   "o17": "l40",
+   "o18": "p4",
+   "o19": "l00",
+   "o20": "c1",
+   "o21": "a2",
+   "o22": "a3",
+   "o23": "c0",
+   "o24": "a4",
+   "o25": "t2",
+   "o26": "t1",
+   "o27": "l50",
+   "o28": "l10",
+   "o29": "t4",
+   "o30": "p2",
+   "o31": "l20",
+   "o32": "a6",
+   "o33": "a8",
+   "o34": "l11"
+  },
+  "action_parameters": {
+   "act6": {
+    "?v1": "?obj",
+    "?v2": "?truck",
+    "?v3": "?loc"
+   },
+   "act5": {
+    "?v1": "?obj",
+    "?v2": "?airplane",
+    "?v3": "?loc"
+   },
+   "act1": {
+    "?v1": "?obj",
+    "?v2": "?truck",
+    "?v3": "?loc"
+   },
+   "act3": {
+    "?v1": "?obj",
+    "?v2": "?airplane",
+    "?v3": "?loc"
+   },
+   "act2": {
+    "?v1": "?truck",
+    "?v2": "?loc-from",
+    "?v3": "?loc-to",
+    "?v4": "?city"
+   },
+   "act4": {
+    "?v1": "?airplane",
+    "?v2": "?loc-from",
+    "?v3": "?loc-to"
+   }
+  },
+  "predicate_parameters": {
+   "pr1": {
+    "?v1": "?obj"
+   },
+   "pr8": {
+    "?v1": "?truck"
+   },
+   "pr9": {
+    "?v1": "?loc"
+   },
+   "pr7": {
+    "?v1": "?airplane"
+   },
+   "pr4": {
+    "?v1": "?city"
+   },
+   "pr3": {
+    "?v1": "?airport"
+   },
+   "pr6": {
+    "?v1": "?obj",
+    "?v2": "?loc"
+   },
+   "pr5": {
+    "?v1": "?obj1",
+    "?v2": "?obj2"
+   },
+   "pr2": {
+    "?v1": "?obj",
+    "?v2": "?city"
+   }
+  }
+ }
+}

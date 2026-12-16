@@ -1,0 +1,15 @@
+{
+ "不知道": [
+  "is-goal",
+  "oriented-up"
+ ],
+ "還是固定的": [
+  "move-dir-down",
+  "move-dir-left",
+  "move-dir-right",
+  "move-dir-up",
+  "oriented-down",
+  "oriented-left",
+  "oriented-right"
+ ]
+}

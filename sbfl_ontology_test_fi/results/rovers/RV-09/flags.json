@@ -1,0 +1,42 @@
+[
+ {
+  "assertion_id": "communicate_soil_data.effect[4]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_soil_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_image_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_image_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_rock_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_rock_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ }
+]

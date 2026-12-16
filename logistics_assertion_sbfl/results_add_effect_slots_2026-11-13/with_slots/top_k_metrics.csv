@@ -1,0 +1,7 @@
+scope,k,num_evaluated_cases,num_rankable_cases,num_missing_assertion_cases,strict_hits,strict_accuracy,tie_aware_hits,tie_aware_accuracy
+all_cases_missing_assertions_count_as_misses,1,30,30,0,0,0.0,30,1.0
+all_cases_missing_assertions_count_as_misses,3,30,30,0,0,0.0,30,1.0
+all_cases_missing_assertions_count_as_misses,5,30,30,0,1,0.03333333333333333,30,1.0
+rankable_candidate_cases,1,30,30,0,0,0.0,30,1.0
+rankable_candidate_cases,3,30,30,0,0,0.0,30,1.0
+rankable_candidate_cases,5,30,30,0,1,0.03333333333333333,30,1.0

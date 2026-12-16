@@ -1,0 +1,4 @@
+(move room3 room2)
+(pick ball3 room2 left)
+(move room2 room3)
+(drop ball3 room3 left)

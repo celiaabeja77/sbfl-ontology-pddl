@@ -1,0 +1,33 @@
+assertion_id,literal,ochiai,型別錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank,理由
+put-down.precondition[1],(holding ?x),1.0,0,0,0,1,2,1.5,
+put-down.precondition[2],(clear ?x),1.0,0,0,0,1,2,1.5,
+unstack.precondition[1],(on ?x ?y),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.precondition[2],(clear ?x),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.precondition[3],(handempty),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.effect[1],(holding ?x),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.effect[2],(clear ?y),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.effect[3],(not (clear ?x)),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.effect[4],(not (handempty)),0.7071067811865475,0,0,0,3,11,7.0,【動到固定的事】handempty 是固定不變的，效果卻拿掉它
+unstack.effect[5],(not (on ?x ?y)),0.7071067811865475,0,0,0,3,11,7.0,
+unstack.add_effect_slot,⊥,0.7071067811865475,0,0,0,3,11,7.0,
+pick-up.precondition[1],(clear ?x),0.0,0,0,0,12,32,22.0,
+pick-up.precondition[2],(ontable ?x),0.0,0,0,0,12,32,22.0,
+pick-up.precondition[3],(handempty),0.0,0,0,0,12,32,22.0,
+pick-up.effect[1],(not (ontable ?x)),0.0,0,0,0,12,32,22.0,
+pick-up.effect[2],(not (clear ?x)),0.0,0,0,0,12,32,22.0,
+pick-up.effect[3],(not (handempty)),0.0,0,0,0,12,32,22.0,【動到固定的事】handempty 是固定不變的，效果卻拿掉它
+pick-up.effect[4],(holding ?x),0.0,0,0,0,12,32,22.0,
+put-down.effect[1],(not (holding ?x)),0.0,0,0,0,12,32,22.0,
+put-down.effect[2],(clear ?x),0.0,0,0,0,12,32,22.0,
+put-down.effect[3],(handempty),0.0,0,0,0,12,32,22.0,【動到固定的事】handempty 是固定不變的，效果卻加上它
+put-down.effect[4],(ontable ?x),0.0,0,0,0,12,32,22.0,
+stack.precondition[1],(holding ?x),0.0,0,0,0,12,32,22.0,
+stack.precondition[2],(clear ?y),0.0,0,0,0,12,32,22.0,
+stack.effect[1],(not (holding ?x)),0.0,0,0,0,12,32,22.0,
+stack.effect[2],(not (clear ?y)),0.0,0,0,0,12,32,22.0,
+stack.effect[3],(clear ?x),0.0,0,0,0,12,32,22.0,
+stack.effect[4],(handempty),0.0,0,0,0,12,32,22.0,【動到固定的事】handempty 是固定不變的，效果卻加上它
+stack.effect[5],(on ?x ?y),0.0,0,0,0,12,32,22.0,
+pick-up.add_effect_slot,⊥,0.0,0,0,0,12,32,22.0,
+put-down.add_effect_slot,⊥,0.0,0,0,0,12,32,22.0,
+stack.add_effect_slot,⊥,0.0,0,0,0,12,32,22.0,

@@ -1,0 +1,584 @@
+{
+ "case": "H21",
+ "anonymized": true,
+ "anon_seed": 0,
+ "model": "qwen3.5:27b",
+ "A": [
+  {
+   "unit": "sort3_state0",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": "投票平手",
+    "state_parameters": 0,
+    "arity_needed": 1,
+    "candidate_predicates": [
+     "airplane",
+     "airport",
+     "city",
+     "location",
+     "obj",
+     "truck"
+    ],
+    "tie": [
+     "airport",
+     "location"
+    ],
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 5,
+    "n_occurrences": 124
+   },
+   "cache_file": "H21_A_sort3_state0_anon_e953224e7052.json",
+   "from_cache": false,
+   "elapsed_seconds": 10.584,
+   "raw_output": "{\n  \"state_id\": \"sort3_state0\",\n  \"decision\": \"name\",\n  \"predicate\": \"pr3\",\n  \"arg_order\": [0],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table shows that pr3 is known true in all observed instances and never false, matching the state definition. While pr9 also has identical statistics, pr3 is selected as a valid representative for this unary property.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state0",
+    "decision": "name",
+    "predicate": "pr3",
+    "arg_order": [
+     0
+    ],
+    "confidence": "high",
+    "rationale": "The vote table shows that pr3 is known true in all observed instances and never false, matching the state definition. While pr9 also has identical statistics, pr3 is selected as a valid representative for this unary property."
+   },
+   "parsed_predicate_original": "airport",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "name",
+   "adopted": true
+  },
+  {
+   "unit": "sort3_state1",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 3,
+    "arity_needed": 4,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 5,
+    "n_occurrences": 16
+   },
+   "cache_file": "H21_A_sort3_state1_anon_5125fccc969f.json",
+   "from_cache": false,
+   "elapsed_seconds": 12.217,
+   "raw_output": "{\n  \"state_id\": \"sort3_state1\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table explicitly states that no predicate in the vocabulary has 4 arguments (required to match the state variables x0, x1, x2, x3), and checking predicates with fewer arguments against the provided instances reveals no consistent fact holding true for all occurrences of this state.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state1",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The vote table explicitly states that no predicate in the vocabulary has 4 arguments (required to match the state variables x0, x1, x2, x3), and checking predicates with fewer arguments against the provided instances reveals no consistent fact holding true for all occurrences of this state."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort5_state0",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 2,
+    "arity_needed": 3,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 3,
+    "n_occurrences": 16
+   },
+   "cache_file": "H21_A_sort5_state0_anon_db873f8470bf.json",
+   "from_cache": false,
+   "elapsed_seconds": 9.614,
+   "raw_output": "{\n  \"state_id\": \"sort5_state0\",\n  \"decision\": \"name\",\n  \"predicate\": \"pr2\",\n  \"arg_order\": [1, 0],\n  \"confidence\": \"high\",\n  \"rationale\": \"In all three provided instances where the tracked object (x0) is in state sort5_state0 right before act2, the fact (pr2 x1 x0) is explicitly known to be true. No other predicate consistently holds across these instances with a matching argument structure.\"\n}",
+   "parsed": {
+    "state_id": "sort5_state0",
+    "decision": "name",
+    "predicate": "pr2",
+    "arg_order": [
+     1,
+     0
+    ],
+    "confidence": "high",
+    "rationale": "In all three provided instances where the tracked object (x0) is in state sort5_state0 right before act2, the fact (pr2 x1 x0) is explicitly known to be true. No other predicate consistently holds across these instances with a matching argument structure."
+   },
+   "parsed_predicate_original": "in-city",
+   "validation": {
+    "ok": false,
+    "reasons": [
+     "predicate 元數 ≠ 1＋狀態參數數"
+    ],
+    "warnings": []
+   },
+   "decision": "rejected",
+   "adopted": false
+  }
+ ],
+ "B": [
+  {
+   "unit": "drive-truck",
+   "input_summary": {
+    "n_static": 6,
+    "n_executions": 8
+   },
+   "cache_file": "H21_B_drive-truck_anon_1dbac3557ae9.json",
+   "from_cache": false,
+   "elapsed_seconds": 41.728,
+   "raw_output": "{\n  \"action\": \"act2\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr6 ?v1 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned object state machine for act2.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v2 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The action's effect only involves pr6, and there is no evidence that pr2 relationships are necessary to perform the transition from v1-v2 to v1-v3.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v3 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to (pr2 ?v2 ?v4), this static relationship between the target object and a fourth parameter is not required for the action's defined state change.\"\n    },\n    {\n      \"literal\": \"(pr4 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The property of the fourth argument (likely a container or resource) does not appear to be consumed or modified by act2, making it an unnecessary precondition.\"\n    },\n    {\n      \"literal\": \"(pr8 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While v1 is the subject of the action, its static property pr8 is not part of the dynamic state change (deleting/adding pr6) and likely coincides with other actions.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The specific type or property pr9 of the source object v2 is not required to establish the new relationship (pr6) between v1 and v3.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The target object v3 does not need a specific static property pr9 for act2 to successfully add the (pr6 ?v1 ?v3) relationship.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act2",
+    "decisions": [
+     {
+      "literal": "(pr6 ?v1 ?v2)",
+      "verdict": "keep",
+      "rationale": "This condition is explicitly listed as a requirement in the learned object state machine for act2."
+     },
+     {
+      "literal": "(pr2 ?v2 ?v4)",
+      "verdict": "drop",
+      "rationale": "The action's effect only involves pr6, and there is no evidence that pr2 relationships are necessary to perform the transition from v1-v2 to v1-v3."
+     },
+     {
+      "literal": "(pr2 ?v3 ?v4)",
+      "verdict": "drop",
+      "rationale": "Similar to (pr2 ?v2 ?v4), this static relationship between the target object and a fourth parameter is not required for the action's defined state change."
+     },
+     {
+      "literal": "(pr4 ?v4)",
+      "verdict": "drop",
+      "rationale": "The property of the fourth argument (likely a container or resource) does not appear to be consumed or modified by act2, making it an unnecessary precondition."
+     },
+     {
+      "literal": "(pr8 ?v1)",
+      "verdict": "drop",
+      "rationale": "While v1 is the subject of the action, its static property pr8 is not part of the dynamic state change (deleting/adding pr6) and likely coincides with other actions."
+     },
+     {
+      "literal": "(pr9 ?v2)",
+      "verdict": "drop",
+      "rationale": "The specific type or property pr9 of the source object v2 is not required to establish the new relationship (pr6) between v1 and v3."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "drop",
+      "rationale": "The target object v3 does not need a specific static property pr9 for act2 to successfully add the (pr6 ?v1 ?v3) relationship."
+     }
+    ]
+   },
+   "validation": {
+    "ok": false,
+    "issues": [
+     "literal 不在清單內：(pr6 ?v1 ?v2)"
+    ]
+   },
+   "decisions": [
+    {
+     "literal": "(city ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The property of the fourth argument (likely a container or resource) does not appear to be consumed or modified by act2, making it an unnecessary precondition.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(in-city ?loc-from ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The action's effect only involves pr6, and there is no evidence that pr2 relationships are necessary to perform the transition from v1-v2 to v1-v3.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(in-city ?loc-to ?city)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to (pr2 ?v2 ?v4), this static relationship between the target object and a fourth parameter is not required for the action's defined state change.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The specific type or property pr9 of the source object v2 is not required to establish the new relationship (pr6) between v1 and v3.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The target object v3 does not need a specific static property pr9 for act2 to successfully add the (pr6 ?v1 ?v3) relationship.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "While v1 is the subject of the action, its static property pr8 is not part of the dynamic state change (deleting/adding pr6) and likely coincides with other actions.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "fly-airplane",
+   "input_summary": {
+    "n_static": 5,
+    "n_executions": 10
+   },
+   "cache_file": "H21_B_fly-airplane_anon_1260886620d4.json",
+   "from_cache": false,
+   "elapsed_seconds": 28.632,
+   "raw_output": "{\n  \"action\": \"act4\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr3 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr3 is static and likely describes a property of the object type rather than a specific precondition for this action's execution.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to pr3 on v2, this condition holds due to static properties of the objects involved and is not a dynamic requirement for act4.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This predicate likely identifies the specific type or state of object v1 required to initiate the transition defined by act4, distinguishing it from other objects that might satisfy pr6.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr9 appears static across all plans and likely represents a general property of the object class rather than a specific precondition for this action.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Like pr9 on v2, this condition is static and coincidental to the objects chosen in these examples, not essential to the logic of act4.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act4",
+    "decisions": [
+     {
+      "literal": "(pr3 ?v2)",
+      "verdict": "drop",
+      "rationale": "The predicate pr3 is static and likely describes a property of the object type rather than a specific precondition for this action's execution."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "Similar to pr3 on v2, this condition holds due to static properties of the objects involved and is not a dynamic requirement for act4."
+     },
+     {
+      "literal": "(pr7 ?v1)",
+      "verdict": "keep",
+      "rationale": "This predicate likely identifies the specific type or state of object v1 required to initiate the transition defined by act4, distinguishing it from other objects that might satisfy pr6."
+     },
+     {
+      "literal": "(pr9 ?v2)",
+      "verdict": "drop",
+      "rationale": "The predicate pr9 appears static across all plans and likely represents a general property of the object class rather than a specific precondition for this action."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "drop",
+      "rationale": "Like pr9 on v2, this condition is static and coincidental to the objects chosen in these examples, not essential to the logic of act4."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "This predicate likely identifies the specific type or state of object v1 required to initiate the transition defined by act4, distinguishing it from other objects that might satisfy pr6.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr3 is static and likely describes a property of the object type rather than a specific precondition for this action's execution.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to pr3 on v2, this condition holds due to static properties of the objects involved and is not a dynamic requirement for act4.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr9 appears static across all plans and likely represents a general property of the object class rather than a specific precondition for this action.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Like pr9 on v2, this condition is static and coincidental to the objects chosen in these examples, not essential to the logic of act4.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-airplane",
+   "input_summary": {
+    "n_static": 4,
+    "n_executions": 10
+   },
+   "cache_file": "H21_B_load-airplane_anon_40b634a6043a.json",
+   "from_cache": false,
+   "elapsed_seconds": 23.498,
+   "raw_output": "{\n  \"action\": \"act5\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition likely describes a static property of specific objects (like o25, o27, o37) rather than a general requirement for the action's execution.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr7 consistently holds for the second argument across all executions, indicating it is required to define the valid state of object v2.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to pr3, this appears to be a static property of specific target objects rather than a functional requirement for act5 itself.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act5",
+    "decisions": [
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "keep",
+      "rationale": "The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "This condition likely describes a static property of specific objects (like o25, o27, o37) rather than a general requirement for the action's execution."
+     },
+     {
+      "literal": "(pr7 ?v2)",
+      "verdict": "keep",
+      "rationale": "The predicate pr7 consistently holds for the second argument across all executions, indicating it is required to define the valid state of object v2."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "drop",
+      "rationale": "Similar to pr3, this appears to be a static property of specific target objects rather than a functional requirement for act5 itself."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr7 consistently holds for the second argument across all executions, indicating it is required to define the valid state of object v2.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This condition likely describes a static property of specific objects (like o25, o27, o37) rather than a general requirement for the action's execution.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to pr3, this appears to be a static property of specific target objects rather than a functional requirement for act5 itself.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "load-truck",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 7
+   },
+   "cache_file": "H21_B_load-truck_anon_334a60ee7d92.json",
+   "from_cache": false,
+   "elapsed_seconds": 18.884,
+   "raw_output": "{\n  \"action\": \"act6\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr1 is a static property of the object type for variable v1 and does not represent a dynamic precondition required to execute the action.\"\n    },\n    {\n      \"literal\": \"(pr8 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr8 is a static property of the object type for variable v2, likely indicating its class membership rather than a specific state needed to perform act6.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr9 is a static property of the object type for variable v3 and serves as an invariant rather than a necessary precondition for this action's execution.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act6",
+    "decisions": [
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "drop",
+      "rationale": "The predicate pr1 is a static property of the object type for variable v1 and does not represent a dynamic precondition required to execute the action."
+     },
+     {
+      "literal": "(pr8 ?v2)",
+      "verdict": "drop",
+      "rationale": "The predicate pr8 is a static property of the object type for variable v2, likely indicating its class membership rather than a specific state needed to perform act6."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "drop",
+      "rationale": "The predicate pr9 is a static property of the object type for variable v3 and serves as an invariant rather than a necessary precondition for this action's execution."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(location ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr9 is a static property of the object type for variable v3 and serves as an invariant rather than a necessary precondition for this action's execution.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr1 is a static property of the object type for variable v1 and does not represent a dynamic precondition required to execute the action.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr8 is a static property of the object type for variable v2, likely indicating its class membership rather than a specific state needed to perform act6.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "unload-airplane",
+   "input_summary": {
+    "n_static": 4,
+    "n_executions": 10
+   },
+   "cache_file": "H21_B_unload-airplane_anon_31408ca0c595.json",
+   "from_cache": false,
+   "elapsed_seconds": 25.545,
+   "raw_output": "{\n  \"action\": \"act3\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition likely describes a static property of the first argument (e.g., being an agent) rather than a dynamic precondition required for the action to execute, as it is not involved in the state changes or other preconditions.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition appears to be a static property of the third argument (e.g., being a destination) that is already implied by the requirement for pr6 or independent of the action's specific mechanics.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition likely represents a static type constraint on the second argument (e.g., being an intermediate node) rather than a necessary dynamic precondition for the action.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to pr3, this is likely a redundant static property of the third argument that does not function as an operational requirement for act3.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act3",
+    "decisions": [
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "drop",
+      "rationale": "This condition likely describes a static property of the first argument (e.g., being an agent) rather than a dynamic precondition required for the action to execute, as it is not involved in the state changes or other preconditions."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "This condition appears to be a static property of the third argument (e.g., being a destination) that is already implied by the requirement for pr6 or independent of the action's specific mechanics."
+     },
+     {
+      "literal": "(pr7 ?v2)",
+      "verdict": "drop",
+      "rationale": "This condition likely represents a static type constraint on the second argument (e.g., being an intermediate node) rather than a necessary dynamic precondition for the action."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "drop",
+      "rationale": "Similar to pr3, this is likely a redundant static property of the third argument that does not function as an operational requirement for act3."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This condition likely represents a static type constraint on the second argument (e.g., being an intermediate node) rather than a necessary dynamic precondition for the action.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This condition appears to be a static property of the third argument (e.g., being a destination) that is already implied by the requirement for pr6 or independent of the action's specific mechanics.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(location ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to pr3, this is likely a redundant static property of the third argument that does not function as an operational requirement for act3.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This condition likely describes a static property of the first argument (e.g., being an agent) rather than a dynamic precondition required for the action to execute, as it is not involved in the state changes or other preconditions.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "unload-truck",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 7
+   },
+   "cache_file": "H21_B_unload-truck_anon_dbdb961d3f19.json",
+   "from_cache": false,
+   "elapsed_seconds": 31.398,
+   "raw_output": "{\n  \"action\": \"act1\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr5 ?v1 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned action definition and is deleted by the action, indicating it represents a necessary precondition for state transition.\"\n    },\n    {\n      \"literal\": \"(pr6 ?v2 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned action definition and enables the addition of (pr6 ?v1 ?v3), suggesting it provides necessary context for the operation.\"\n    },\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement.\"\n    },\n    {\n      \"literal\": \"(pr8 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act1",
+    "decisions": [
+     {
+      "literal": "(pr5 ?v1 ?v2)",
+      "verdict": "keep",
+      "rationale": "This condition is explicitly listed as a requirement in the learned action definition and is deleted by the action, indicating it represents a necessary precondition for state transition."
+     },
+     {
+      "literal": "(pr6 ?v2 ?v3)",
+      "verdict": "keep",
+      "rationale": "This condition is explicitly listed as a requirement in the learned action definition and enables the addition of (pr6 ?v1 ?v3), suggesting it provides necessary context for the operation."
+     },
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "drop",
+      "rationale": "This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement."
+     },
+     {
+      "literal": "(pr8 ?v2)",
+      "verdict": "drop",
+      "rationale": "This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "drop",
+      "rationale": "This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement."
+     }
+    ]
+   },
+   "validation": {
+    "ok": false,
+    "issues": [
+     "literal 不在清單內：(pr5 ?v1 ?v2)",
+     "literal 不在清單內：(pr6 ?v2 ?v3)"
+    ]
+   },
+   "decisions": [
+    {
+     "literal": "(location ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "This predicate is static across all plans and does not appear in the dynamic preconditions or effects of act1, suggesting it describes a permanent property of object type rather than an action requirement.",
+     "adopted_drop": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.effect[1]",
+  "literal": "(not (at ?truck ?loc-from))",
+  "rules": {
+   "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "DRIVE-TRUCK.effect[2]",
+  "literal": "(in ?truck ?loc-to)",
+  "rules": {
+   "類別": "LOCM 沒看過 in(第4類(?truck), 第3類(?loc/?loc-from/?loc-to)) 這種狀態",
+   "階層": "in 的第 1 格只能放 第1類(?obj)，這裡放了 第4類(?truck)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "DRIVE-TRUCK.add_effect_slot",
+  "literal": "⊥",
+  "rules": {
+   "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ }
+]

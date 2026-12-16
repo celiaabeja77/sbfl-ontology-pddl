@@ -1,0 +1,26 @@
+assertion_id,literal,ochiai,違反LOCM規則,規則1～5分數,best_rank,worst_rank
+move.precondition[1],(room ?from),0.7071067811865475,0,0,1,16
+move.precondition[2],(room ?to),0.7071067811865475,0,0,1,16
+move.precondition[3],(at-robby ?from),0.7071067811865475,0,0,1,16
+move.effect[1],(at-robby ?to),0.7071067811865475,0,0,1,16
+move.effect[2],(not (room ?from)),0.7071067811865475,0,0,1,16
+pick.precondition[1],(ball ?obj),0.7071067811865475,0,0,1,16
+pick.precondition[2],(room ?room),0.7071067811865475,0,0,1,16
+pick.precondition[3],(gripper ?gripper),0.7071067811865475,0,0,1,16
+pick.precondition[4],(at ?obj ?room),0.7071067811865475,0,0,1,16
+pick.precondition[5],(at-robby ?room),0.7071067811865475,0,0,1,16
+pick.precondition[6],(free ?gripper),0.7071067811865475,0,0,1,16
+pick.effect[1],(carry ?obj ?gripper),0.7071067811865475,0,0,1,16
+pick.effect[2],(not (at ?obj ?room)),0.7071067811865475,0,0,1,16
+pick.effect[3],(not (free ?gripper)),0.7071067811865475,0,0,1,16
+move.add_effect_slot,⊥,0.7071067811865475,0,0,1,16
+pick.add_effect_slot,⊥,0.7071067811865475,0,0,1,16
+drop.precondition[1],(ball ?obj),0.0,0,0,17,25
+drop.precondition[2],(room ?room),0.0,0,0,17,25
+drop.precondition[3],(gripper ?gripper),0.0,0,0,17,25
+drop.precondition[4],(carry ?obj ?gripper),0.0,0,0,17,25
+drop.precondition[5],(at-robby ?room),0.0,0,0,17,25
+drop.effect[1],(at ?obj ?room),0.0,0,0,17,25
+drop.effect[2],(free ?gripper),0.0,0,0,17,25
+drop.effect[3],(not (carry ?obj ?gripper)),0.0,0,0,17,25
+drop.add_effect_slot,⊥,0.0,0,0,17,25

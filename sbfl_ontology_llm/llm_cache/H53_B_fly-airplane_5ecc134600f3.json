@@ -1,0 +1,94 @@
+{
+ "key": "5ecc134600f3097856a8bba6159a314a9262a0d16d991765f4aa542ebdfd8e7f",
+ "case": "H53",
+ "task": "B",
+ "unit": "fly-airplane",
+ "anonymized": false,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (airplane ?airplane)\n  (airport ?airport)\n  (at ?obj ?loc)\n  (city ?city)\n  (in ?obj1 ?obj2)\n  (in-city ?obj ?city)\n  (location ?loc)\n  (obj ?obj)\n  (truck ?truck)\nActions:\n  (drive-truck ?truck ?loc-from ?loc-to ?city)\n  (fly-airplane ?airplane ?loc-from ?loc-to)\n  (load-airplane ?obj ?airplane ?loc)\n  (load-truck ?obj ?truck ?loc)\n  (unload-airplane ?obj ?airplane ?loc)\n  (unload-truck ?obj ?truck ?loc)\n\n## Example plans\nPlan 1:\n  1. (load-airplane p0 a5 l00)\n  2. (fly-airplane a5 l00 l10)\n  3. (unload-airplane p0 a5 l10)\n  4. (load-truck p0 t1 l10)\n  5. (drive-truck t1 l10 l11 c1)\n  6. (unload-truck p0 t1 l11)\nPlan 2:\n  1. (load-truck p1 t1 l12)\n  2. (load-truck p0 t1 l12)\n  3. (drive-truck t1 l12 l10 c1)\n  4. (unload-truck p1 t1 l10)\n  5. (unload-truck p0 t1 l10)\n  6. (load-airplane p1 a0 l10)\n  7. (load-airplane p0 a0 l10)\n  8. (fly-airplane a0 l10 l20)\n  9. (unload-airplane p1 a0 l20)\n  10. (load-truck p1 t2 l20)\n  11. (unload-airplane p0 a0 l20)\n  12. (load-truck p0 t2 l20)\n  13. (drive-truck t2 l20 l21 c2)\n  14. (unload-truck p0 t2 l21)\n  15. (drive-truck t2 l21 l22 c2)\n  16. (unload-truck p1 t2 l22)\nPlan 3:\n  1. (drive-truck t1 l10 l11 c1)\n  2. (load-truck p2 t1 l11)\n  3. (drive-truck t1 l11 l10 c1)\n  4. (load-truck p4 t1 l10)\n  5. (unload-truck p2 t1 l10)\n  6. (drive-truck t0 l00 l01 c0)\n  7. (load-truck p5 t0 l01)\n  8. (drive-truck t0 l01 l00 c0)\n  9. (unload-truck p5 t0 l00)\n  10. (load-airplane p0 a5 l10)\n  11. (fly-airplane a5 l10 l00)\n  12. (unload-airplane p0 a5 l00)\n  13. (load-truck p0 t0 l00)\n  14. (drive-truck t0 l00 l02 c0)\n  15. (load-truck p1 t0 l02)\n  16. (unload-truck p0 t0 l02)\n  17. (drive-truck t0 l02 l00 c0)\n  18. (unload-truck p1 t0 l00)\n  19. (load-airplane p1 a5 l00)\n  20. (fly-airplane a5 l00 l10)\n  21. (unload-airplane p1 a5 l10)\n  22. (load-truck p1 t1 l10)\n  23. (drive-truck t1 l10 l12 c1)\n  24. (unload-truck p4 t1 l12)\n  25. (unload-truck p1 t1 l12)\nPlan 4:\n  1. (drive-truck t3 l32 l30 c3)\n  2. (drive-truck t2 l22 l21 c2)\n  3. (load-truck p1 t2 l21)\n  4. (drive-truck t2 l21 l20 c2)\n  5. (unload-truck p1 t2 l20)\n  6. (drive-truck t1 l12 l11 c1)\n  7. (load-truck p3 t1 l11)\n  8. (drive-truck t1 l11 l10 c1)\n  9. (unload-truck p3 t1 l10)\n  10. (drive-truck t0 l01 l00 c0)\n  11. (load-airplane p1 a8 l20)\n  12. (fly-airplane a8 l20 l30)\n  13. (unload-airplane p1 a8 l30)\n  14. (load-truck p1 t3 l30)\n  15. (load-airplane p3 a7 l10)\n  16. (fly-airplane a7 l10 l30)\n  17. (unload-airplane p3 a7 l30)\n  18. (load-truck p3 t3 l30)\n  19. (drive-truck t3 l30 l32 c3)\n  20. (unload-truck p3 t3 l32)\n  21. (unload-truck p1 t3 l32)\n  22. (load-airplane p2 a5 l00)\n  23. (fly-airplane a5 l00 l10)\n  24. (unload-airplane p2 a5 l10)\n  25. (load-airplane p0 a2 l20)\n  26. (fly-airplane a2 l20 l00)\n  27. (unload-airplane p0 a2 l00)\n  28. (load-truck p0 t0 l00)\n  29. (drive-truck t0 l00 l02 c0)\n  30. (unload-truck p0 t0 l02)\n\n## Action (fly-airplane ?airplane ?loc-from ?loc-to)\nExecutions of fly-airplane across the 4 plans (8):\n  plan 1, step 2: (fly-airplane a5 l00 l10)\n  plan 2, step 8: (fly-airplane a0 l10 l20)\n  plan 3, step 11: (fly-airplane a5 l10 l00)\n  plan 3, step 20: (fly-airplane a5 l00 l10)\n  plan 4, step 12: (fly-airplane a8 l20 l30)\n  plan 4, step 16: (fly-airplane a7 l10 l30)\n  plan 4, step 23: (fly-airplane a5 l00 l10)\n  plan 4, step 26: (fly-airplane a2 l20 l00)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (at ?airplane ?loc-to)\n  deletes (at ?airplane ?loc-from)\n  requires (at ?airplane ?loc-from)\n  requires (location ?loc-from)\n  requires (location ?loc-to)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of fly-airplane listed above, as a fact of the initial state of that plan:\n  (airplane ?airplane)   held for 8 of 8 execution(s), 4 plan(s)\n  (airport ?loc-from)   held for 8 of 8 execution(s), 4 plan(s)\n  (airport ?loc-to)   held for 8 of 8 execution(s), 4 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"fly-airplane\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"fly-airplane\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airplane ?airplane)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action explicitly operates on an airplane object, so it must verify that the argument is indeed an airplane.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"While airplanes typically fly between airports in this domain, the fundamental requirement for movement is simply a valid location; restricting it strictly to 'airports' may be an artifact of these specific examples rather than a universal constraint on flying.\"\n    },\n    {\n      \"literal\": \"(airport ?loc-to)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to the departure point, requiring the destination to specifically be an 'airport' is likely too restrictive given that general locations are sufficient for movement actions in planning domains.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "fly-airplane",
+  "decisions": [
+   {
+    "literal": "(airplane ?airplane)",
+    "verdict": "keep",
+    "rationale": "The action explicitly operates on an airplane object, so it must verify that the argument is indeed an airplane."
+   },
+   {
+    "literal": "(airport ?loc-from)",
+    "verdict": "drop",
+    "rationale": "While airplanes typically fly between airports in this domain, the fundamental requirement for movement is simply a valid location; restricting it strictly to 'airports' may be an artifact of these specific examples rather than a universal constraint on flying."
+   },
+   {
+    "literal": "(airport ?loc-to)",
+    "verdict": "drop",
+    "rationale": "Similar to the departure point, requiring the destination to specifically be an 'airport' is likely too restrictive given that general locations are sufficient for movement actions in planning domains."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 18.893,
+ "timestamp": "2026-12-03T19:53:32+00:00",
+ "ollama_stats": {
+  "total_duration": 18892048427,
+  "load_duration": 260345704,
+  "prompt_eval_count": 2213,
+  "eval_count": 223,
+  "eval_duration": 17663045000,
+  "done_reason": "stop"
+ }
+}

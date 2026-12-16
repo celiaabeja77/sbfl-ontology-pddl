@@ -1,0 +1,27 @@
+{
+ "不知道": [
+  "at",
+  "at_rock_sample",
+  "at_soil_sample",
+  "available",
+  "calibrated",
+  "equipped_for_imaging",
+  "equipped_for_rock_analysis",
+  "equipped_for_soil_analysis",
+  "full",
+  "have_image",
+  "have_rock_analysis",
+  "have_soil_analysis",
+  "on_board"
+ ],
+ "還是固定的": [
+  "at_lander",
+  "calibration_target",
+  "can_traverse",
+  "channel_free",
+  "empty",
+  "supports",
+  "visible",
+  "visible_from"
+ ]
+}

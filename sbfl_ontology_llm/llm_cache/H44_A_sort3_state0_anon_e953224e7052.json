@@ -1,0 +1,92 @@
+{
+ "key": "e953224e7052e8abbd607b5fb1ac7c3b006a9becd1fbd6d0d7815cea188e7e25",
+ "case": "H44",
+ "task": "A",
+ "unit": "sort3_state0",
+ "anonymized": true,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "state_id": {
+     "type": "string"
+    },
+    "decision": {
+     "type": "string",
+     "enum": [
+      "name",
+      "no_predicate"
+     ]
+    },
+    "predicate": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "arg_order": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "confidence": {
+     "type": "string",
+     "enum": [
+      "high",
+      "medium",
+      "low"
+     ]
+    },
+    "rationale": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "state_id",
+    "decision",
+    "predicate",
+    "arg_order",
+    "confidence",
+    "rationale"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (pr1 ?v1)\n  (pr2 ?v1 ?v2)\n  (pr3 ?v1)\n  (pr4 ?v1)\n  (pr5 ?v1 ?v2)\n  (pr6 ?v1 ?v2)\n  (pr7 ?v1)\n  (pr8 ?v1)\n  (pr9 ?v1)\nActions:\n  (act1 ?v1 ?v2 ?v3)\n  (act2 ?v1 ?v2 ?v3 ?v4)\n  (act3 ?v1 ?v2 ?v3)\n  (act4 ?v1 ?v2 ?v3)\n  (act5 ?v1 ?v2 ?v3)\n  (act6 ?v1 ?v2 ?v3)\n\n## Example plans\nPlan 1:\n  1. (act5 o10 o9 o37)\n  2. (act4 o9 o37 o25)\n  3. (act3 o10 o9 o25)\n  4. (act4 o13 o27 o37)\n  5. (act5 o20 o13 o37)\n  6. (act4 o13 o37 o27)\n  7. (act3 o20 o13 o27)\nPlan 2:\n  1. (act5 o18 o7 o27)\n  2. (act4 o7 o27 o37)\n  3. (act3 o18 o7 o37)\n  4. (act5 o28 o7 o37)\n  5. (act5 o10 o7 o37)\n  6. (act4 o7 o37 o17)\n  7. (act3 o28 o7 o17)\n  8. (act3 o10 o7 o17)\n  9. (act5 o1 o31 o4)\n  10. (act4 o31 o4 o17)\n  11. (act3 o1 o31 o17)\n  12. (act5 o20 o29 o4)\n  13. (act4 o29 o4 o30)\n  14. (act3 o20 o29 o30)\nPlan 3:\n  1. (act5 o20 o7 o25)\n  2. (act4 o7 o25 o37)\n  3. (act3 o20 o7 o37)\n  4. (act6 o20 o5 o37)\n  5. (act2 o5 o37 o32 o26)\n  6. (act1 o20 o5 o32)\nPlan 4:\n  1. (act2 o5 o37 o32 o26)\n  2. (act6 o28 o5 o32)\n  3. (act2 o5 o32 o37 o26)\n  4. (act6 o18 o5 o37)\n  5. (act1 o28 o5 o37)\n  6. (act2 o3 o25 o34 o33)\n  7. (act6 o23 o3 o34)\n  8. (act2 o3 o34 o25 o33)\n  9. (act1 o23 o3 o25)\n  10. (act5 o20 o7 o37)\n  11. (act4 o7 o37 o25)\n  12. (act3 o20 o7 o25)\n  13. (act6 o20 o3 o25)\n  14. (act2 o3 o25 o24 o33)\n  15. (act6 o10 o3 o24)\n  16. (act1 o20 o3 o24)\n  17. (act2 o3 o24 o25 o33)\n  18. (act1 o10 o3 o25)\n  19. (act5 o10 o7 o25)\n  20. (act4 o7 o25 o37)\n  21. (act3 o10 o7 o37)\n  22. (act6 o10 o5 o37)\n  23. (act2 o5 o37 o15 o26)\n  24. (act1 o18 o5 o15)\n  25. (act1 o10 o5 o15)\n\n## Object kinds learned from the plans\nObjects are grouped into kinds by the action parameter positions where they appear, and each kind has a learned state machine (LOCM). State names such as sort3_state0 are only identifiers.\n  Kind 1: 13 object(s) over the 4 plans, e.g. o10 (plan 1), o20 (plan 1), o18 (plan 2), o28 (plan 2), o10 (plan 2), o1 (plan 2)\n  Kind 2: 7 object(s) over the 4 plans, e.g. o9 (plan 1), o13 (plan 1), o7 (plan 2), o31 (plan 2), o29 (plan 2), o7 (plan 3)\n  Kind 3: 17 object(s) over the 4 plans, e.g. o37 (plan 1), o25 (plan 1), o27 (plan 1), o27 (plan 2), o37 (plan 2), o17 (plan 2)\n  Kind 4: 3 object(s) over the 4 plans, e.g. o5 (plan 3), o5 (plan 4), o3 (plan 4)\n  Kind 5: 3 object(s) over the 4 plans, e.g. o26 (plan 3), o26 (plan 4), o33 (plan 4)\n\n## State to name: sort3_state0\nObjects of kind 3 pass through this state. State variables: x0 = the tracked object (kind 3).\nThe tracked object is within this state:\n  - right after act1 (tracked object = ?v3)\n  - right before act1 (tracked object = ?v3)\n  - right before act2 (tracked object = ?v2)\n  - right after act2 (tracked object = ?v3)\n  - right after act3 (tracked object = ?v3)\n  - right before act3 (tracked object = ?v3)\n  - right after act4 (tracked object = ?v2)\n  - right before act4 (tracked object = ?v2)\n  - right after act4 (tracked object = ?v3)\n  - right before act4 (tracked object = ?v3)\n  - right after act5 (tracked object = ?v3)\n  - right before act5 (tracked object = ?v3)\n  - right after act6 (tracked object = ?v3)\n  - right before act6 (tracked object = ?v3)\n\n## Instances (facts known from initial states and goals; only known values are listed)\n  1. plan 1, right before step 1 (act5 o10 o9 o37): x0 = o37\n     known true: (pr3 o37), (pr9 o37)\n     known false: (pr1 o37), (pr4 o37), (pr7 o37), (pr8 o37)\n  2. plan 2, right before step 1 (act5 o18 o7 o27): x0 = o27\n     known true: (pr3 o27), (pr9 o27)\n     known false: (pr1 o27), (pr4 o27), (pr7 o27), (pr8 o27)\n  3. plan 3, right before step 1 (act5 o20 o7 o25): x0 = o25\n     known true: (pr3 o25), (pr9 o25)\n     known false: (pr1 o25), (pr4 o25), (pr7 o25), (pr8 o25)\n  4. plan 4, right before step 1 (act2 o5 o37 o32 o26): x0 = o37\n     known true: (pr3 o37), (pr9 o37)\n     known false: (pr1 o37), (pr4 o37), (pr7 o37), (pr8 o37)\n  5. plan 1, right before step 2 (act4 o9 o37 o25): x0 = o25\n     known true: (pr3 o25), (pr9 o25)\n     known false: (pr1 o25), (pr4 o25), (pr7 o25), (pr8 o25)\n\n## Vote table over all 124 occurrences (predicates with 1 argument(s) = 1 + number of state parameters)\n  (pr3 x0): known true 12 time(s), known false 0 time(s)\n  (pr9 x0): known true 12 time(s), known false 0 time(s)\n  (pr1 x0): known true 0 time(s), known false 12 time(s)\n  (pr4 x0): known true 0 time(s), known false 12 time(s)\n  (pr7 x0): known true 0 time(s), known false 12 time(s)\n  (pr8 x0): known true 0 time(s), known false 12 time(s)\nPredicates with matching number of arguments: pr1, pr3, pr4, pr7, pr8, pr9\nNon-LLM result: the vote is tied between pr3, pr9; your answer must be one of them.\n\n## Task\nWhich single fact, using one predicate of the vocabulary, holds for the tracked object while it is within state sort3_state0?\narg_order gives, for each argument of the predicate from first to last, the number of the state variable that fills it (0 = x0, the tracked object; 1 = x1; ...). Example: [1, 0] means (predicate x1 x0).\nA fact known false for some occurrence cannot be the answer.\nIf no predicate of the vocabulary describes this state, answer with decision \"no_predicate\", predicate null and an empty arg_order.\nAnswer with JSON only:\n{\"state_id\": \"sort3_state0\", \"decision\": \"name\" or \"no_predicate\", \"predicate\": \"...\" or null, \"arg_order\": [...], \"confidence\": \"high\" or \"medium\" or \"low\", \"rationale\": \"one or two sentences\"}",
+ "raw_response": "{\n  \"state_id\": \"sort3_state0\",\n  \"decision\": \"name\",\n  \"predicate\": \"pr3\",\n  \"arg_order\": [0],\n  \"confidence\": \"high\",\n  \"rationale\": \"The vote table shows that pr3 is known true in all observed instances and never false, matching the state definition. While pr9 also has identical statistics, pr3 is selected as it appears first among the tied candidates.\"\n}",
+ "thinking": "",
+ "parsed": {
+  "state_id": "sort3_state0",
+  "decision": "name",
+  "predicate": "pr3",
+  "arg_order": [
+   0
+  ],
+  "confidence": "high",
+  "rationale": "The vote table shows that pr3 is known true in all observed instances and never false, matching the state definition. While pr9 also has identical statistics, pr3 is selected as it appears first among the tied candidates."
+ },
+ "parse_error": null,
+ "elapsed_seconds": 11.814,
+ "timestamp": "2026-12-03T20:55:35+00:00",
+ "ollama_stats": {
+  "total_duration": 11813263879,
+  "load_duration": 253076481,
+  "prompt_eval_count": 2663,
+  "eval_count": 101,
+  "eval_duration": 7982428000,
+  "done_reason": "stop"
+ }
+}

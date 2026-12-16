@@ -1,0 +1,146 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (pr1 ?v1)
+  (pr2 ?v1 ?v2)
+  (pr3 ?v1)
+  (pr4 ?v1)
+  (pr5 ?v1 ?v2)
+  (pr6 ?v1 ?v2)
+  (pr7 ?v1)
+  (pr8 ?v1)
+  (pr9 ?v1)
+Actions:
+  (act1 ?v1 ?v2 ?v3)
+  (act2 ?v1 ?v2 ?v3 ?v4)
+  (act3 ?v1 ?v2 ?v3)
+  (act4 ?v1 ?v2 ?v3)
+  (act5 ?v1 ?v2 ?v3)
+  (act6 ?v1 ?v2 ?v3)
+
+## Example plans
+Plan 1:
+  1. (act5 o12 o1 o28)
+  2. (act4 o1 o28 o19)
+  3. (act3 o12 o1 o19)
+  4. (act4 o24 o31 o28)
+  5. (act5 o6 o24 o28)
+  6. (act4 o24 o28 o31)
+  7. (act3 o6 o24 o31)
+Plan 2:
+  1. (act5 o6 o14 o19)
+  2. (act4 o14 o19 o28)
+  3. (act3 o6 o14 o28)
+  4. (act6 o6 o26 o28)
+  5. (act2 o26 o28 o34 o20)
+  6. (act1 o6 o26 o34)
+Plan 3:
+  1. (act5 o18 o14 o31)
+  2. (act4 o14 o31 o28)
+  3. (act3 o18 o14 o28)
+  4. (act5 o30 o14 o28)
+  5. (act5 o12 o14 o28)
+  6. (act4 o14 o28 o27)
+  7. (act3 o30 o14 o27)
+  8. (act3 o12 o14 o27)
+  9. (act5 o13 o22 o5)
+  10. (act4 o22 o5 o27)
+  11. (act3 o13 o22 o27)
+  12. (act5 o6 o21 o5)
+  13. (act4 o21 o5 o17)
+  14. (act3 o6 o21 o17)
+Plan 4:
+  1. (act5 o30 o24 o28)
+  2. (act4 o24 o28 o5)
+  3. (act5 o13 o24 o5)
+  4. (act3 o30 o24 o5)
+  5. (act4 o24 o5 o31)
+  6. (act3 o13 o24 o31)
+  7. (act5 o12 o22 o5)
+  8. (act4 o22 o5 o17)
+  9. (act3 o12 o22 o17)
+
+## Object kinds learned from the plans
+Objects are grouped into kinds by the action parameter positions where they appear, and each kind has a learned state machine (LOCM). State names such as sort3_state0 are only identifiers.
+  Kind 1: 11 object(s) over the 4 plans, e.g. o12 (plan 1), o6 (plan 1), o6 (plan 2), o18 (plan 3), o30 (plan 3), o12 (plan 3)
+  Kind 2: 8 object(s) over the 4 plans, e.g. o1 (plan 1), o24 (plan 1), o14 (plan 2), o14 (plan 3), o22 (plan 3), o21 (plan 3)
+  Kind 3: 14 object(s) over the 4 plans, e.g. o28 (plan 1), o19 (plan 1), o31 (plan 1), o19 (plan 2), o28 (plan 2), o31 (plan 3)
+  Kind 4: 1 object(s) over the 4 plans, e.g. o26 (plan 2)
+  Kind 5: 1 object(s) over the 4 plans, e.g. o34 (plan 2)
+  Kind 6: 1 object(s) over the 4 plans, e.g. o20 (plan 2)
+
+## State to name: sort6_state1
+Objects of kind 6 pass through this state. State variables: x0 = the tracked object (kind 6).
+The tracked object is within this state:
+  - right after act2 (tracked object = ?v4)
+Other named states of kind 6 (from the non-LLM method):
+  - sort6_state0: (pr4 x0)
+For these states the tracked object x0 is argument number 1 of the fact.
+
+## Instances (facts known from initial states and goals; only known values are listed)
+  1. plan 2, right after step 5 (act2 o26 o28 o34 o20): x0 = o20
+     known true: none
+     known false: none
+
+## Vote table over all 1 occurrences (predicates with 1 argument(s) = 1 + number of state parameters)
+  No candidate fact was ever known true or false.
+Predicates with matching number of arguments: pr1, pr3, pr4, pr7, pr8, pr9
+
+## Task
+Which single fact, using one predicate of the vocabulary, holds for the tracked object while it is within state sort6_state1?
+arg_order gives, for each argument of the predicate from first to last, the number of the state variable that fills it (0 = x0, the tracked object; 1 = x1; ...). Example: [1, 0] means (predicate x1 x0).
+A fact known false for some occurrence cannot be the answer.
+If no predicate of the vocabulary describes this state, answer with decision "no_predicate", predicate null and an empty arg_order.
+Answer with JSON only:
+{"state_id": "sort6_state1", "decision": "name" or "no_predicate", "predicate": "..." or null, "arg_order": [...], "confidence": "high" or "medium" or "low", "rationale": "one or two sentences"}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "state_id": {
+   "type": "string"
+  },
+  "decision": {
+   "type": "string",
+   "enum": [
+    "name",
+    "no_predicate"
+   ]
+  },
+  "predicate": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "arg_order": {
+   "type": "array",
+   "items": {
+    "type": "integer"
+   }
+  },
+  "confidence": {
+   "type": "string",
+   "enum": [
+    "high",
+    "medium",
+    "low"
+   ]
+  },
+  "rationale": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "state_id",
+  "decision",
+  "predicate",
+  "arg_order",
+  "confidence",
+  "rationale"
+ ]
+}

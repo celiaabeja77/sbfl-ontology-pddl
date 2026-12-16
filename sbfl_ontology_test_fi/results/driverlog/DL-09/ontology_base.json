@@ -1,0 +1,5132 @@
+{
+ "case": "DL-09",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "driver",
+  "driving",
+  "empty",
+  "in",
+  "link",
+  "obj",
+  "path",
+  "truck"
+ ],
+ "learned_state_predicates": [
+  "at",
+  "location"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [
+    2
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0,
+      1
+     ],
+     20,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [
+    2,
+    3
+   ],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state0",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "location",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "location",
+     [
+      0
+     ],
+     47,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort3_state0",
+   "sort": 3,
+   "param_sorts": [
+    2
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0,
+      1
+     ],
+     20,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort4_state0",
+   "sort": 4,
+   "param_sorts": [
+    2
+   ],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0,
+      1
+     ],
+     30,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort4_state1",
+   "sort": 4,
+   "param_sorts": [
+    3
+   ],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [],
+   "elim_candidates": [
+    "in",
+    "driving"
+   ]
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   }
+  ],
+  "2": [
+   {
+    "predicate": "location",
+    "tracked_pos": 0,
+    "state": "sort2_state0"
+   }
+  ],
+  "3": [
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort3_state0"
+   }
+  ],
+  "4": [
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort4_state0"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "walk": {
+   "0": 1,
+   "1": 2,
+   "2": 2
+  },
+  "board-truck": {
+   "0": 1,
+   "2": 2,
+   "1": 3
+  },
+  "drive-truck": {
+   "3": 1,
+   "2": 2,
+   "1": 2,
+   "0": 3
+  },
+  "disembark-truck": {
+   "0": 1,
+   "2": 2,
+   "1": 3
+  },
+  "unload-truck": {
+   "2": 2,
+   "1": 3,
+   "0": 4
+  },
+  "load-truck": {
+   "2": 2,
+   "1": 3,
+   "0": 4
+  }
+ },
+ "actions": {
+  "board-truck": {
+   "parameters": [
+    "?driver",
+    "?truck",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "driver",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 27
+    },
+    {
+     "predicate": "empty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 27
+    },
+    {
+     "predicate": "truck",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 27
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "driver",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "disembark-truck": {
+   "parameters": [
+    "?driver",
+    "?truck",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "driver",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 27
+    },
+    {
+     "predicate": "empty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 27
+    },
+    {
+     "predicate": "truck",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 27
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "driver",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "drive-truck": {
+   "parameters": [
+    "?truck",
+    "?loc-from",
+    "?loc-to",
+    "?driver"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 3,
+     "alternatives_idx": [
+      [
+       3,
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc-from",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "driver",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       3
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 84
+    },
+    {
+     "predicate": "empty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 84
+    },
+    {
+     "predicate": "link",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from",
+       "?loc-to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 84
+    },
+    {
+     "predicate": "link",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to",
+       "?loc-from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 84
+    },
+    {
+     "predicate": "truck",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 84
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 3,
+     "alternatives_idx": [
+      [
+       3,
+       2,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc-to",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 3,
+     "alternatives_idx": [
+      [
+       3,
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc-from",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "driver",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      3
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      3
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      3
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      3,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      3,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      3,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      3,
+      3
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      3
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      3
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      3
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      3
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      3,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      3,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      3,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      3,
+      3
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      3
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      3
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      3
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      3,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      3,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      3,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      3,
+      3
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      3
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      3
+     ],
+     "args": [
+      "?truck",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      3
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      3
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      3,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?truck"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      3,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      3,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      3,
+      3
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      3
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "load-truck": {
+   "parameters": [
+    "?obj",
+    "?truck",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort4_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "empty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ],
+     "executions": 19
+    },
+    {
+     "predicate": "obj",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ],
+     "executions": 19
+    },
+    {
+     "predicate": "truck",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ],
+     "executions": 19
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort4_state1",
+     "state": "sort4_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort4_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "driver",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    }
+   ]
+  },
+  "unload-truck": {
+   "parameters": [
+    "?obj",
+    "?truck",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort3_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort4_state1",
+     "state": "sort4_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "empty",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ],
+     "executions": 19
+    },
+    {
+     "predicate": "obj",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ],
+     "executions": 19
+    },
+    {
+     "predicate": "truck",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?truck"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ],
+     "executions": 19
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort4_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?loc"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "未命名:sort4_state1",
+     "state": "sort4_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?obj",
+       "?truck"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 3,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "driver",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?obj",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?obj",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?obj",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?truck",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?truck",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?truck",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc",
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc",
+      "?truck"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc",
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?obj"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    }
+   ]
+  },
+  "walk": {
+   "parameters": [
+    "?driver",
+    "?loc-from",
+    "?loc-to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "location",
+     "state": "sort2_state0",
+     "tracked_idx": 2,
+     "alternatives_idx": [
+      [
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "driver",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 68
+    },
+    {
+     "predicate": "path",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-from",
+       "?loc-to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 68
+    },
+    {
+     "predicate": "path",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       2,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc-to",
+       "?loc-from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 68
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       2
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc-to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?driver",
+       "?loc-from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "driver",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driver",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "driving",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "empty",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "in",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      1,
+      2
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      1
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "link",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "obj",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?driver",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?driver",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      0,
+      2
+     ],
+     "args": [
+      "?driver",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?loc-from",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?loc-from",
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      0
+     ],
+     "args": [
+      "?loc-to",
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "path",
+     "args_idx": [
+      2,
+      2
+     ],
+     "args": [
+      "?loc-to",
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?driver"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc-from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "truck",
+     "args_idx": [
+      2
+     ],
+     "args": [
+      "?loc-to"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 0,
+ "goal_predicates_treated_dynamic": [
+  "at"
+ ],
+ "plan_ids": {
+  "S1": "all_DL-09__S1",
+  "S2": "all_DL-09__S2",
+  "F1": "all_DL-09__F1",
+  "F2": "all_DL-09__F2"
+ }
+}

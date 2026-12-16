@@ -1,0 +1,837 @@
+{
+ "case": "ferry-12",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "at-ferry",
+  "empty-ferry",
+  "location"
+ ],
+ "learned_state_predicates": [
+  "car",
+  "not-eq",
+  "on"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [
+    1
+   ],
+   "name": "not-eq",
+   "status": "不確定",
+   "method": "投票",
+   "perms": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "not-eq",
+     [
+      0,
+      1
+     ],
+     6,
+     0
+    ],
+    [
+     "not-eq",
+     [
+      1,
+      0
+     ],
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": "投票平手",
+   "perms": [],
+   "top_votes": [
+    [
+     "location",
+     [
+      0
+     ],
+     4,
+     0
+    ],
+    [
+     "at-ferry",
+     [
+      0
+     ],
+     4,
+     0
+    ]
+   ],
+   "tie": [
+    "at-ferry",
+    "location"
+   ]
+  },
+  {
+   "id": "sort2_state0",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "car",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "car",
+     [
+      0
+     ],
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort2_state1",
+   "sort": 2,
+   "param_sorts": [],
+   "name": "on",
+   "status": "已命名",
+   "method": "刪去法",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": []
+  },
+  {
+   "id": "sort2_state2",
+   "sort": 2,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "not-eq",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   },
+   {
+    "predicate": "not-eq",
+    "tracked_pos": 1,
+    "state": "sort1_state0"
+   }
+  ],
+  "2": [
+   {
+    "predicate": "car",
+    "tracked_pos": 0,
+    "state": "sort2_state0"
+   },
+   {
+    "predicate": "on",
+    "tracked_pos": 0,
+    "state": "sort2_state1"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "sail": {
+   "0": 1,
+   "1": 1
+  },
+  "debark": {
+   "1": 1,
+   "0": 2
+  },
+  "board": {
+   "1": 1,
+   "0": 2
+  }
+ },
+ "actions": {
+  "board": {
+   "parameters": [
+    "?car",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "car",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?car"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "empty-ferry",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 6
+    },
+    {
+     "predicate": "location",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 6
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "on",
+     "state": "sort2_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?car"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "car",
+     "state": "sort2_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?car"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "at-ferry",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?car"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "at-ferry",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "location",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?car"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "debark": {
+   "parameters": [
+    "?car",
+    "?loc"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "on",
+     "state": "sort2_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?car"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "empty-ferry",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 6
+    },
+    {
+     "predicate": "location",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?loc"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 6
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort2_state2",
+     "state": "sort2_state2",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?car"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "on",
+     "state": "sort2_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?car"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "at-ferry",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?car"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "at-ferry",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?loc"
+     ],
+     "violated_in_plans": 3
+    },
+    {
+     "predicate": "location",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?car"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  },
+  "sail": {
+   "parameters": [
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "not-eq",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ],
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "不確定",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "empty-ferry",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      []
+     ],
+     "alternatives": [
+      []
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 13
+    },
+    {
+     "predicate": "location",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 13
+    },
+    {
+     "predicate": "location",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ],
+     "executions": 13
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "not-eq",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ],
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "不確定",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "not-eq",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ],
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "不確定",
+     "source": "LOCM",
+     "support": 4,
+     "support_plans": [
+      "F1",
+      "F2",
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "at-ferry",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 4
+    },
+    {
+     "predicate": "at-ferry",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 4
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 0,
+ "goal_predicates_treated_dynamic": [
+  "at"
+ ],
+ "plan_ids": {
+  "S1": "all_p01",
+  "S2": "all_p04",
+  "F1": "all_p02",
+  "F2": "all_p05"
+ }
+}

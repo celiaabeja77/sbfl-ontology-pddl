@@ -1,0 +1,37 @@
+assertion_id,action,literal,ochiai,位置錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank
+drive.precondition[1],drive,(at ?t ?from),0.7071067811865475,0,0,0,1,36,18.5
+drive.precondition[2],drive,(connected ?from ?to),0.7071067811865475,0,0,0,1,36,18.5
+drive.effect[1],drive,(not (at ?t ?from)),0.7071067811865475,0,0,0,1,36,18.5
+drive.effect[2],drive,(at ?t ?to),0.7071067811865475,0,0,0,1,36,18.5
+load.precondition[1],load,(at ?t ?m),0.7071067811865475,0,0,0,1,36,18.5
+load.precondition[2],load,(loaded ?g ?t ?l3),0.7071067811865475,0,0,0,1,36,18.5
+load.precondition[3],load,(ready-to-load ?g ?m ?l2),0.7071067811865475,0,0,0,1,36,18.5
+load.precondition[4],load,(next ?l2 ?l1),0.7071067811865475,0,0,0,1,36,18.5
+load.precondition[5],load,(next ?l4 ?l3),0.7071067811865475,0,0,0,1,36,18.5
+load.effect[1],load,(loaded ?g ?t ?l4),0.7071067811865475,0,0,0,1,36,18.5
+load.effect[2],load,(not (loaded ?g ?t ?l3)),0.7071067811865475,0,0,0,1,36,18.5
+load.effect[3],load,(ready-to-load ?g ?m ?l1),0.7071067811865475,0,0,0,1,36,18.5
+load.effect[4],load,(not (ready-to-load ?g ?m ?l2)),0.7071067811865475,0,0,0,1,36,18.5
+load.effect[5],load,(not (on-sale ?g ?m ?l2)),0.7071067811865475,0,0,0,1,36,18.5
+unload.precondition[1],unload,(at ?t ?d),0.7071067811865475,0,0,0,1,36,18.5
+unload.precondition[2],unload,(loaded ?g ?t ?l2),0.7071067811865475,0,0,0,1,36,18.5
+unload.precondition[3],unload,(stored ?g ?l3),0.7071067811865475,0,0,0,1,36,18.5
+unload.precondition[4],unload,(next ?l2 ?l1),0.7071067811865475,0,0,0,1,36,18.5
+unload.precondition[5],unload,(next ?l4 ?l3),0.7071067811865475,0,0,0,1,36,18.5
+unload.effect[1],unload,(loaded ?g ?t ?l1),0.7071067811865475,0,0,0,1,36,18.5
+unload.effect[2],unload,(not (loaded ?g ?t ?l2)),0.7071067811865475,0,0,0,1,36,18.5
+unload.effect[3],unload,(stored ?g ?l4),0.7071067811865475,0,0,0,1,36,18.5
+unload.effect[4],unload,(not (stored ?g ?l3)),0.7071067811865475,0,0,0,1,36,18.5
+buy.precondition[1],buy,(at ?t ?m),0.7071067811865475,0,0,0,1,36,18.5
+buy.precondition[2],buy,(on-sale ?g ?m ?l2),0.7071067811865475,0,0,0,1,36,18.5
+buy.precondition[3],buy,(ready-to-load ?g ?m ?l3),0.7071067811865475,0,0,0,1,36,18.5
+buy.precondition[4],buy,(next ?l2 ?l1),0.7071067811865475,0,0,0,1,36,18.5
+buy.precondition[5],buy,(next ?l4 ?l3),0.7071067811865475,0,0,0,1,36,18.5
+buy.effect[1],buy,(on-sale ?g ?m ?l1),0.7071067811865475,0,0,0,1,36,18.5
+buy.effect[2],buy,(not (on-sale ?g ?m ?l2)),0.7071067811865475,0,0,0,1,36,18.5
+buy.effect[3],buy,(ready-to-load ?g ?m ?l4),0.7071067811865475,0,0,0,1,36,18.5
+buy.effect[4],buy,(not (ready-to-load ?g ?m ?l3)),0.7071067811865475,0,0,0,1,36,18.5
+drive.add_effect_slot,drive,⊥,0.7071067811865475,0,0,0,1,36,18.5
+load.add_effect_slot,load,⊥,0.7071067811865475,0,0,0,1,36,18.5
+unload.add_effect_slot,unload,⊥,0.7071067811865475,0,0,0,1,36,18.5
+buy.add_effect_slot,buy,⊥,0.7071067811865475,0,0,0,1,36,18.5

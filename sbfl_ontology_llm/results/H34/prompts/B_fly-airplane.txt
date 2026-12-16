@@ -1,0 +1,129 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (airplane ?airplane)
+  (airport ?airport)
+  (at ?obj ?loc)
+  (city ?city)
+  (in ?obj1 ?obj2)
+  (in-city ?obj ?city)
+  (location ?loc)
+  (obj ?obj)
+  (truck ?truck)
+Actions:
+  (drive-truck ?truck ?loc-from ?loc-to ?city)
+  (fly-airplane ?airplane ?loc-from ?loc-to)
+  (load-airplane ?obj ?airplane ?loc)
+  (load-truck ?obj ?truck ?loc)
+  (unload-airplane ?obj ?airplane ?loc)
+  (unload-truck ?obj ?truck ?loc)
+
+## Example plans
+Plan 1:
+  1. (load-airplane p0 a5 l00)
+  2. (fly-airplane a5 l00 l10)
+  3. (unload-airplane p0 a5 l10)
+  4. (load-truck p0 t1 l10)
+  5. (drive-truck t1 l10 l11 c1)
+  6. (unload-truck p0 t1 l11)
+Plan 2:
+  1. (load-airplane p1 a7 l20)
+  2. (fly-airplane a7 l20 l10)
+  3. (unload-airplane p1 a7 l10)
+  4. (load-airplane p0 a4 l00)
+  5. (fly-airplane a4 l00 l20)
+  6. (unload-airplane p0 a4 l20)
+Plan 3:
+  1. (load-airplane p1 a1 l10)
+  2. (fly-airplane a1 l10 l00)
+  3. (unload-airplane p1 a1 l00)
+  4. (fly-airplane a4 l20 l10)
+  5. (load-airplane p0 a4 l10)
+  6. (fly-airplane a4 l10 l20)
+  7. (unload-airplane p0 a4 l20)
+Plan 4:
+  1. (load-airplane p4 a5 l20)
+  2. (fly-airplane a5 l20 l10)
+  3. (unload-airplane p4 a5 l10)
+  4. (load-airplane p2 a5 l10)
+  5. (load-airplane p1 a5 l10)
+  6. (fly-airplane a5 l10 l50)
+  7. (unload-airplane p2 a5 l50)
+  8. (unload-airplane p1 a5 l50)
+  9. (load-airplane p3 a3 l30)
+  10. (fly-airplane a3 l30 l50)
+  11. (unload-airplane p3 a3 l50)
+  12. (load-airplane p0 a2 l30)
+  13. (fly-airplane a2 l30 l40)
+  14. (unload-airplane p0 a2 l40)
+
+## Action (fly-airplane ?airplane ?loc-from ?loc-to)
+Executions of fly-airplane across the 4 plans (10):
+  plan 1, step 2: (fly-airplane a5 l00 l10)
+  plan 2, step 2: (fly-airplane a7 l20 l10)
+  plan 2, step 5: (fly-airplane a4 l00 l20)
+  plan 3, step 2: (fly-airplane a1 l10 l00)
+  plan 3, step 4: (fly-airplane a4 l20 l10)
+  plan 3, step 6: (fly-airplane a4 l10 l20)
+  plan 4, step 2: (fly-airplane a5 l20 l10)
+  plan 4, step 6: (fly-airplane a5 l10 l50)
+  plan 4, step 10: (fly-airplane a3 l30 l50)
+  plan 4, step 13: (fly-airplane a2 l30 l40)
+Learned from the object state machines (non-LLM, not up for discussion):
+  adds (at ?airplane ?loc-to)
+  deletes (at ?airplane ?loc-from)
+  requires (at ?airplane ?loc-from)
+
+## Static conditions learned by intersecting initial states
+The predicates below never change during the plans. Each condition held, for every execution of fly-airplane listed above, as a fact of the initial state of that plan:
+  (airplane ?airplane)   held for 10 of 10 execution(s), 4 plan(s)
+  (airport ?loc-from)   held for 10 of 10 execution(s), 4 plan(s)
+  (airport ?loc-to)   held for 10 of 10 execution(s), 4 plan(s)
+
+## Task
+Some of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer "keep" if the action should require it, or "drop" if it is not necessary given the meaning of the action. You cannot add conditions.
+Copy each condition exactly as written above. Answer with JSON only:
+{"action": "fly-airplane", "decisions": [{"literal": "(...)", "verdict": "keep" or "drop", "rationale": "one sentence"}]}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "action": {
+   "type": "string"
+  },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "literal": {
+      "type": "string"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "keep",
+       "drop"
+      ]
+     },
+     "rationale": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "literal",
+     "verdict",
+     "rationale"
+    ]
+   }
+  }
+ },
+ "required": [
+  "action",
+  "decisions"
+ ]
+}

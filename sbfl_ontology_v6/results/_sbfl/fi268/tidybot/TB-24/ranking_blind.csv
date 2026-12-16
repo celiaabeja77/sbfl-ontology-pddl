@@ -1,0 +1,352 @@
+case_id,assertion_id,action,section,component_type,literal,ef,ep,total_failure_traces,ochiai,best_rank,worst_rank,average_rank,tie_group_size
+TB-24,put-left.precondition[1],put-left,precondition,precondition_positive,(parked ?r),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[2],put-left,precondition,precondition_positive,(base-pos ?r ?basex ?basey),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[3],put-left,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[4],put-left,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[5],put-left,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[6],put-left,precondition,precondition_positive,(holding ?r ?o),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[7],put-left,precondition,precondition_positive,(leftof ?ox ?gxabs),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[8],put-left,precondition,precondition_positive,(gripper-obstacle ?ox ?gyabs),2,0,2,1.0,1,9,5.0,9
+TB-24,put-left.precondition[9],put-left,precondition,precondition_positive,(surface ?ox ?gyabs),2,0,2,1.0,1,9,5.0,9
+TB-24,unpark.precondition[1],unpark,precondition,precondition_positive,(parked ?r),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,unpark.precondition[2],unpark,precondition,precondition_positive,(gripper-rel ?r ?x ?y),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,unpark.precondition[3],unpark,precondition,precondition_positive,(zerox-rel ?x),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,unpark.precondition[4],unpark,precondition,precondition_positive,(zeroy-rel ?y),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,unpark.effect[1],unpark,effect,delete_effect,(not (parked ?r)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,park.precondition[1],park,precondition,precondition_negative,(not (parked ?r)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,park.precondition[2],park,precondition,precondition_positive,(not-pushing ?r),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,park.effect[1],park,effect,add_effect,(parked ?r),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.precondition[1],base-right,precondition,precondition_negative,(not (parked ?r)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.precondition[2],base-right,precondition,precondition_positive,(not-pushing ?r),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.precondition[3],base-right,precondition,precondition_positive,(leftof ?cx ?dx),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.precondition[4],base-right,precondition,precondition_positive,(base-pos ?r ?cx ?y),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.precondition[5],base-right,precondition,precondition_negative,(not (base-obstacle ?dx ?y)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.effect[1],base-right,effect,delete_effect,(not (base-pos ?r ?cx ?y)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.effect[2],base-right,effect,add_effect,(base-pos ?r ?dx ?y),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.effect[3],base-right,effect,delete_effect,(not (base-obstacle ?cx ?y)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.effect[4],base-right,effect,add_effect,(base-obstacle ?dx ?y),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.precondition[1],base-down,precondition,precondition_negative,(not (parked ?r)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.precondition[2],base-down,precondition,precondition_positive,(not-pushing ?r),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.precondition[3],base-down,precondition,precondition_positive,(above ?cy ?dy),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.precondition[4],base-down,precondition,precondition_positive,(base-pos ?r ?x ?cy),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.precondition[5],base-down,precondition,precondition_negative,(not (base-obstacle ?x ?dy)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.effect[1],base-down,effect,delete_effect,(not (base-pos ?r ?x ?cy)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.effect[2],base-down,effect,add_effect,(base-pos ?r ?x ?dy),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.effect[3],base-down,effect,delete_effect,(not (base-obstacle ?x ?cy)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.effect[4],base-down,effect,add_effect,(base-obstacle ?x ?dy),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[1],gripper-left,precondition,precondition_positive,(parked ?r),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[2],gripper-left,precondition,precondition_positive,(base-pos ?r ?basex ?basey),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[3],gripper-left,precondition,precondition_positive,(gripper-rel ?r ?cgxrel ?gyrel),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[4],gripper-left,precondition,precondition_positive,(leftof-rel ?dgxrel ?cgxrel),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[5],gripper-left,precondition,precondition_positive,(sum-x ?basex ?cgxrel ?cgxabs),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[6],gripper-left,precondition,precondition_positive,(sum-x ?basex ?dgxrel ?dgxabs),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[7],gripper-left,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.precondition[8],gripper-left,precondition,precondition_negative,(not (gripper-obstacle ?dgxabs ?gyabs)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.effect[1],gripper-left,effect,delete_effect,(not (gripper-rel ?r ?cgxrel ?gyrel)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.effect[2],gripper-left,effect,add_effect,(gripper-rel ?r ?dgxrel ?gyrel),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.effect[3],gripper-left,effect,delete_effect,(not (gripper-obstacle ?cgxabs ?gyabs)),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.effect[4],gripper-left,effect,add_effect,(gripper-obstacle ?dgxabs ?gyabs),2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[1],get-left,precondition,precondition_positive,(parked ?r),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[2],get-left,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[3],get-left,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[4],get-left,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[5],get-left,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[6],get-left,precondition,precondition_positive,(gripper-empty ?r),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[7],get-left,precondition,precondition_positive,(leftof ?ox ?gxabs),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[8],get-left,precondition,precondition_negative,(not (object-done ?o)),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.precondition[9],get-left,precondition,precondition_positive,(object-pos ?o ?ox ?gyabs),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.effect[1],get-left,effect,delete_effect,(not (object-pos ?o ?ox ?gyabs)),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.effect[2],get-left,effect,delete_effect,(not (gripper-obstacle ?ox ?gyabs)),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.effect[3],get-left,effect,delete_effect,(not (gripper-empty ?r)),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.effect[4],get-left,effect,add_effect,(holding ?r ?o),1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,unpark.add_effect_slot,unpark,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,park.add_effect_slot,park,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-right.add_effect_slot,base-right,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,base-down.add_effect_slot,base-down,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,gripper-left.add_effect_slot,gripper-left,effect,add_effect_slot,⊥,2,2,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-left.add_effect_slot,get-left,effect,add_effect_slot,⊥,1,0,2,0.7071067811865475,10,66,38.0,57
+TB-24,get-up.precondition[1],get-up,precondition,precondition_positive,(parked ?r),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[2],get-up,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[3],get-up,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[4],get-up,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[5],get-up,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[6],get-up,precondition,precondition_positive,(gripper-empty ?r),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[7],get-up,precondition,precondition_positive,(above ?oy ?gyabs),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[8],get-up,precondition,precondition_negative,(not (object-done ?o)),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.precondition[9],get-up,precondition,precondition_positive,(object-pos ?o ?gxabs ?oy),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.effect[1],get-up,effect,delete_effect,(not (object-pos ?o ?gxabs ?oy)),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.effect[2],get-up,effect,delete_effect,(not (gripper-obstacle ?gxabs ?oy)),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.effect[3],get-up,effect,delete_effect,(not (gripper-empty ?r)),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.effect[4],get-up,effect,add_effect,(holding ?r ?o),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[1],put-down,precondition,precondition_positive,(parked ?r),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[2],put-down,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[3],put-down,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[4],put-down,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[5],put-down,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[6],put-down,precondition,precondition_positive,(holding ?r ?o),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[7],put-down,precondition,precondition_positive,(above ?gyabs ?oy),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[8],put-down,precondition,precondition_negative,(not (gripper-obstacle ?gxabs ?oy)),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.precondition[9],put-down,precondition,precondition_positive,(surface ?gxabs ?oy),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.effect[1],put-down,effect,delete_effect,(not (holding ?r ?o)),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.effect[2],put-down,effect,add_effect,(object-pos ?o ?gxabs ?oy),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.effect[3],put-down,effect,add_effect,(gripper-obstacle ?gxabs ?oy),1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.effect[4],put-down,effect,add_effect,(gripper-empty ?r),1,1,2,0.5,67,94,80.5,28
+TB-24,get-up.add_effect_slot,get-up,effect,add_effect_slot,⊥,1,1,2,0.5,67,94,80.5,28
+TB-24,put-down.add_effect_slot,put-down,effect,add_effect_slot,⊥,1,1,2,0.5,67,94,80.5,28
+TB-24,base-left.precondition[1],base-left,precondition,precondition_negative,(not (parked ?r)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.precondition[2],base-left,precondition,precondition_positive,(not-pushing ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.precondition[3],base-left,precondition,precondition_positive,(leftof ?dx ?cx),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.precondition[4],base-left,precondition,precondition_positive,(base-pos ?r ?cx ?y),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.precondition[5],base-left,precondition,precondition_negative,(not (base-obstacle ?dx ?y)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.effect[1],base-left,effect,delete_effect,(not (base-pos ?r ?cx ?y)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.effect[2],base-left,effect,add_effect,(base-pos ?r ?dx ?y),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.effect[3],base-left,effect,delete_effect,(not (base-obstacle ?cx ?y)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.effect[4],base-left,effect,add_effect,(base-obstacle ?dx ?y),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.precondition[1],base-up,precondition,precondition_negative,(not (parked ?r)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.precondition[2],base-up,precondition,precondition_positive,(not-pushing ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.precondition[3],base-up,precondition,precondition_positive,(above ?dy ?cy),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.precondition[4],base-up,precondition,precondition_positive,(base-pos ?r ?x ?cy),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.precondition[5],base-up,precondition,precondition_negative,(not (base-obstacle ?x ?dy)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.effect[1],base-up,effect,delete_effect,(not (base-pos ?r ?x ?cy)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.effect[2],base-up,effect,add_effect,(base-pos ?r ?x ?dy),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.effect[3],base-up,effect,delete_effect,(not (base-obstacle ?x ?cy)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.effect[4],base-up,effect,add_effect,(base-obstacle ?x ?dy),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[1],gripper-right,precondition,precondition_positive,(parked ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[2],gripper-right,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[3],gripper-right,precondition,precondition_positive,(gripper-rel ?r ?cgxrel ?gyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[4],gripper-right,precondition,precondition_positive,(leftof-rel ?cgxrel ?dgxrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[5],gripper-right,precondition,precondition_positive,(sum-x ?basex ?cgxrel ?cgxabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[6],gripper-right,precondition,precondition_positive,(sum-x ?basex ?dgxrel ?dgxabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[7],gripper-right,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.precondition[8],gripper-right,precondition,precondition_negative,(not (gripper-obstacle ?dgxabs ?gyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.effect[1],gripper-right,effect,delete_effect,(not (gripper-rel ?r ?cgxrel ?gyrel)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.effect[2],gripper-right,effect,add_effect,(gripper-rel ?r ?dgxrel ?gyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.effect[3],gripper-right,effect,delete_effect,(not (gripper-obstacle ?cgxabs ?gyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.effect[4],gripper-right,effect,add_effect,(gripper-obstacle ?dgxabs ?gyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[1],gripper-up,precondition,precondition_positive,(parked ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[2],gripper-up,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[3],gripper-up,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?cgyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[4],gripper-up,precondition,precondition_positive,(above-rel ?dgyrel ?cgyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[5],gripper-up,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[6],gripper-up,precondition,precondition_positive,(sum-y ?basey ?cgyrel ?cgyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[7],gripper-up,precondition,precondition_positive,(sum-y ?basey ?dgyrel ?dgyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.precondition[8],gripper-up,precondition,precondition_negative,(not (gripper-obstacle ?gxabs ?dgyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.effect[1],gripper-up,effect,delete_effect,(not (gripper-rel ?r ?gxrel ?cgyrel)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.effect[2],gripper-up,effect,add_effect,(gripper-rel ?r ?gxrel ?dgyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.effect[3],gripper-up,effect,delete_effect,(not (gripper-obstacle ?gxabs ?cgyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.effect[4],gripper-up,effect,add_effect,(gripper-obstacle ?gxabs ?dgyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[1],gripper-down,precondition,precondition_positive,(parked ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[2],gripper-down,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[3],gripper-down,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?cgyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[4],gripper-down,precondition,precondition_positive,(above-rel ?cgyrel ?dgyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[5],gripper-down,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[6],gripper-down,precondition,precondition_positive,(sum-y ?basey ?cgyrel ?cgyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[7],gripper-down,precondition,precondition_positive,(sum-y ?basey ?dgyrel ?dgyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.precondition[8],gripper-down,precondition,precondition_negative,(not (gripper-obstacle ?gxabs ?dgyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.effect[1],gripper-down,effect,delete_effect,(not (gripper-rel ?r ?gxrel ?cgyrel)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.effect[2],gripper-down,effect,add_effect,(gripper-rel ?r ?gxrel ?dgyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.effect[3],gripper-down,effect,delete_effect,(not (gripper-obstacle ?gxabs ?cgyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.effect[4],gripper-down,effect,add_effect,(gripper-obstacle ?gxabs ?dgyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[1],get-right,precondition,precondition_positive,(parked ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[2],get-right,precondition,precondition_positive,(base-pos ?r ?basex ?basey),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[3],get-right,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[4],get-right,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[5],get-right,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[6],get-right,precondition,precondition_positive,(gripper-empty ?r),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[7],get-right,precondition,precondition_positive,(leftof ?gxabs ?ox),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[8],get-right,precondition,precondition_negative,(not (object-done ?o)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.precondition[9],get-right,precondition,precondition_positive,(object-pos ?o ?ox ?gyabs),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.effect[1],get-right,effect,delete_effect,(not (object-pos ?o ?ox ?gyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.effect[2],get-right,effect,delete_effect,(not (gripper-obstacle ?ox ?gyabs)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.effect[3],get-right,effect,delete_effect,(not (gripper-empty ?r)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.effect[4],get-right,effect,add_effect,(holding ?r ?o),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,finish-object.precondition[1],finish-object,precondition,precondition_negative,(not (object-done ?o)),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,finish-object.precondition[2],finish-object,precondition,precondition_positive,(object-pos ?o ?x ?y),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,finish-object.precondition[3],finish-object,precondition,precondition_positive,(object-goal ?o ?x ?y),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,finish-object.effect[1],finish-object,effect,add_effect,(object-done ?o),1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-left.add_effect_slot,base-left,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-up.add_effect_slot,base-up,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-right.add_effect_slot,gripper-right,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-up.add_effect_slot,gripper-up,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,gripper-down.add_effect_slot,gripper-down,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,get-right.add_effect_slot,get-right,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,finish-object.add_effect_slot,finish-object,effect,add_effect_slot,⊥,1,2,2,0.4082482904638631,95,172,133.5,78
+TB-24,base-cart-left.precondition[1],base-cart-left,precondition,precondition_positive,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.precondition[2],base-cart-left,precondition,precondition_positive,(leftof ?x2 ?x1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.precondition[3],base-cart-left,precondition,precondition_positive,(leftof ?cx2 ?cx1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.precondition[4],base-cart-left,precondition,precondition_positive,(base-pos ?r ?x1 ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.precondition[5],base-cart-left,precondition,precondition_positive,(cart-pos ?c ?cx1 ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.precondition[6],base-cart-left,precondition,precondition_negative,(not (base-obstacle ?x2 ?y)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.precondition[7],base-cart-left,precondition,precondition_negative,(not (base-obstacle ?cx2 ?cy)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[1],base-cart-left,effect,delete_effect,(not (base-pos ?r ?x1 ?y)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[2],base-cart-left,effect,add_effect,(base-pos ?r ?x2 ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[3],base-cart-left,effect,delete_effect,(not (cart-pos ?c ?cx1 ?cy)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[4],base-cart-left,effect,add_effect,(cart-pos ?c ?cx2 ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[5],base-cart-left,effect,delete_effect,(not (base-obstacle ?x1 ?y)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[6],base-cart-left,effect,add_effect,(base-obstacle ?x2 ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[7],base-cart-left,effect,delete_effect,(not (base-obstacle ?cx1 ?cy)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.effect[8],base-cart-left,effect,add_effect,(base-obstacle ?cx2 ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[1],base-cart-right,precondition,precondition_positive,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[2],base-cart-right,precondition,precondition_positive,(leftof ?x1 ?x2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[3],base-cart-right,precondition,precondition_positive,(leftof ?cx1 ?cx2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[4],base-cart-right,precondition,precondition_positive,(base-pos ?r ?x1 ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[5],base-cart-right,precondition,precondition_positive,(cart-pos ?c ?cx1 ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[6],base-cart-right,precondition,precondition_negative,(not (base-obstacle ?x2 ?y)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.precondition[7],base-cart-right,precondition,precondition_negative,(not (base-obstacle ?cx2 ?cy)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[1],base-cart-right,effect,delete_effect,(not (base-pos ?r ?x1 ?y)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[2],base-cart-right,effect,add_effect,(base-pos ?r ?x2 ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[3],base-cart-right,effect,delete_effect,(not (cart-pos ?c ?cx1 ?cy)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[4],base-cart-right,effect,add_effect,(cart-pos ?c ?cx2 ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[5],base-cart-right,effect,delete_effect,(not (base-obstacle ?x1 ?y)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[6],base-cart-right,effect,add_effect,(base-obstacle ?x2 ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[7],base-cart-right,effect,delete_effect,(not (base-obstacle ?cx1 ?cy)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.effect[8],base-cart-right,effect,add_effect,(base-obstacle ?cx2 ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[1],base-cart-up,precondition,precondition_positive,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[2],base-cart-up,precondition,precondition_positive,(above ?y2 ?y1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[3],base-cart-up,precondition,precondition_positive,(above ?cy2 ?cy1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[4],base-cart-up,precondition,precondition_positive,(base-pos ?r ?x ?y1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[5],base-cart-up,precondition,precondition_positive,(cart-pos ?c ?cx ?cy1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[6],base-cart-up,precondition,precondition_negative,(not (base-obstacle ?x ?y2)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.precondition[7],base-cart-up,precondition,precondition_negative,(not (base-obstacle ?cx ?cy2)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[1],base-cart-up,effect,delete_effect,(not (base-pos ?r ?x ?y1)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[2],base-cart-up,effect,add_effect,(base-pos ?r ?x ?y2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[3],base-cart-up,effect,delete_effect,(not (cart-pos ?c ?cx ?cy1)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[4],base-cart-up,effect,add_effect,(cart-pos ?c ?cx ?cy2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[5],base-cart-up,effect,delete_effect,(not (base-obstacle ?x ?y1)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[6],base-cart-up,effect,add_effect,(base-obstacle ?x ?y2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[7],base-cart-up,effect,delete_effect,(not (base-obstacle ?cx ?cy2)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.effect[8],base-cart-up,effect,add_effect,(base-obstacle ?cx ?cy2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[1],base-cart-down,precondition,precondition_positive,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[2],base-cart-down,precondition,precondition_positive,(above ?y1 ?y2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[3],base-cart-down,precondition,precondition_positive,(above ?cy1 ?cy2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[4],base-cart-down,precondition,precondition_positive,(base-pos ?r ?x ?y1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[5],base-cart-down,precondition,precondition_positive,(cart-pos ?c ?cx ?cy1),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[6],base-cart-down,precondition,precondition_negative,(not (base-obstacle ?x ?y2)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.precondition[7],base-cart-down,precondition,precondition_negative,(not (base-obstacle ?cx ?cy2)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[1],base-cart-down,effect,delete_effect,(not (base-pos ?r ?x ?y1)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[2],base-cart-down,effect,add_effect,(base-pos ?r ?x ?y2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[3],base-cart-down,effect,delete_effect,(not (cart-pos ?c ?cx ?cy1)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[4],base-cart-down,effect,add_effect,(cart-pos ?c ?cx ?cy2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[5],base-cart-down,effect,delete_effect,(not (base-obstacle ?x ?y1)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[6],base-cart-down,effect,add_effect,(base-obstacle ?x ?y2),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[7],base-cart-down,effect,delete_effect,(not (base-obstacle ?cx ?cy2)),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.effect[8],base-cart-down,effect,add_effect,(base-obstacle ?cx ?cy2),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.precondition[1],grasp-cart-left,precondition,precondition_negative,(not (parked ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.precondition[2],grasp-cart-left,precondition,precondition_positive,(not-pushed ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.precondition[3],grasp-cart-left,precondition,precondition_positive,(base-pos ?r ?x ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.precondition[4],grasp-cart-left,precondition,precondition_positive,(cart-pos ?c ?cx ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.precondition[5],grasp-cart-left,precondition,precondition_positive,(leftof ?cx ?x),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.precondition[6],grasp-cart-left,precondition,precondition_positive,(not-pushing ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.effect[1],grasp-cart-left,effect,add_effect,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.effect[2],grasp-cart-left,effect,delete_effect,(not (not-pushing ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.effect[3],grasp-cart-left,effect,delete_effect,(not (not-pushed ?c)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.precondition[1],grasp-cart-right,precondition,precondition_negative,(not (parked ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.precondition[2],grasp-cart-right,precondition,precondition_positive,(not-pushed ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.precondition[3],grasp-cart-right,precondition,precondition_positive,(base-pos ?r ?x ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.precondition[4],grasp-cart-right,precondition,precondition_positive,(cart-pos ?c ?cx ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.precondition[5],grasp-cart-right,precondition,precondition_positive,(leftof ?x ?cx),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.precondition[6],grasp-cart-right,precondition,precondition_positive,(not-pushing ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.effect[1],grasp-cart-right,effect,add_effect,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.effect[2],grasp-cart-right,effect,delete_effect,(not (not-pushing ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.effect[3],grasp-cart-right,effect,delete_effect,(not (not-pushed ?c)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.precondition[1],grasp-cart-above,precondition,precondition_negative,(not (parked ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.precondition[2],grasp-cart-above,precondition,precondition_positive,(not-pushed ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.precondition[3],grasp-cart-above,precondition,precondition_positive,(base-pos ?r ?x ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.precondition[4],grasp-cart-above,precondition,precondition_positive,(cart-pos ?c ?x ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.precondition[5],grasp-cart-above,precondition,precondition_positive,(above ?cy ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.precondition[6],grasp-cart-above,precondition,precondition_positive,(not-pushing ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.effect[1],grasp-cart-above,effect,add_effect,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.effect[2],grasp-cart-above,effect,delete_effect,(not (not-pushing ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.effect[3],grasp-cart-above,effect,delete_effect,(not (not-pushed ?c)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.precondition[1],grasp-cart-below,precondition,precondition_negative,(not (parked ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.precondition[2],grasp-cart-below,precondition,precondition_positive,(not-pushed ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.precondition[3],grasp-cart-below,precondition,precondition_positive,(base-pos ?r ?x ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.precondition[4],grasp-cart-below,precondition,precondition_positive,(cart-pos ?c ?x ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.precondition[5],grasp-cart-below,precondition,precondition_positive,(above ?y ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.precondition[6],grasp-cart-below,precondition,precondition_positive,(not-pushing ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.effect[1],grasp-cart-below,effect,add_effect,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.effect[2],grasp-cart-below,effect,delete_effect,(not (not-pushing ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.effect[3],grasp-cart-below,effect,delete_effect,(not (not-pushed ?c)),0,0,2,0.0,173,351,262.0,179
+TB-24,ungrasp-cart.precondition[1],ungrasp-cart,precondition,precondition_positive,(pushing ?r ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,ungrasp-cart.effect[1],ungrasp-cart,effect,delete_effect,(not (pushing ?r ?c)),0,0,2,0.0,173,351,262.0,179
+TB-24,ungrasp-cart.effect[2],ungrasp-cart,effect,add_effect,(not-pushing ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,ungrasp-cart.effect[3],ungrasp-cart,effect,add_effect,(not-pushed ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[1],get-down,precondition,precondition_positive,(parked ?r),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[2],get-down,precondition,precondition_positive,(base-pos ?r ?basex ?basey),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[3],get-down,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[4],get-down,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[5],get-down,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[6],get-down,precondition,precondition_positive,(gripper-empty ?r),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[7],get-down,precondition,precondition_positive,(above ?gyabs ?oy),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[8],get-down,precondition,precondition_negative,(not (object-done ?o)),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.precondition[9],get-down,precondition,precondition_positive,(object-pos ?o ?gxabs ?oy),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.effect[1],get-down,effect,delete_effect,(not (object-pos ?o ?gxabs ?oy)),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.effect[2],get-down,effect,delete_effect,(not (gripper-obstacle ?gxabs ?oy)),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.effect[3],get-down,effect,delete_effect,(not (gripper-empty ?r)),0,2,2,0.0,173,351,262.0,179
+TB-24,get-down.effect[4],get-down,effect,add_effect,(holding ?r ?o),0,2,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[1],get-from-cart,precondition,precondition_positive,(parked ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[2],get-from-cart,precondition,precondition_positive,(base-pos ?r ?x ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[3],get-from-cart,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[4],get-from-cart,precondition,precondition_positive,(sum-x ?x ?gxrel ?cx),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[5],get-from-cart,precondition,precondition_positive,(sum-y ?y ?gyrel ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[6],get-from-cart,precondition,precondition_positive,(gripper-empty ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[7],get-from-cart,precondition,precondition_positive,(cart-pos ?c ?cx ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.precondition[8],get-from-cart,precondition,precondition_positive,(on-cart ?o ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.effect[1],get-from-cart,effect,add_effect,(holding ?r ?o),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.effect[2],get-from-cart,effect,delete_effect,(not (gripper-empty ?r)),0,0,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.effect[3],get-from-cart,effect,delete_effect,(not (on-cart ?o ?c)),0,0,2,0.0,173,351,262.0,179
+TB-24,put-left.effect[1],put-left,effect,delete_effect,(not (holding ?r ?o)),0,0,2,0.0,173,351,262.0,179
+TB-24,put-left.effect[2],put-left,effect,add_effect,(object-pos ?o ?ox ?gyabs),0,0,2,0.0,173,351,262.0,179
+TB-24,put-left.effect[3],put-left,effect,add_effect,(gripper-obstacle ?ox ?gyabs),0,0,2,0.0,173,351,262.0,179
+TB-24,put-left.effect[4],put-left,effect,add_effect,(gripper-empty ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[1],put-right,precondition,precondition_positive,(parked ?r),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[2],put-right,precondition,precondition_positive,(base-pos ?r ?basex ?basey),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[3],put-right,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[4],put-right,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[5],put-right,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[6],put-right,precondition,precondition_positive,(holding ?r ?o),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[7],put-right,precondition,precondition_positive,(leftof ?gxabs ?ox),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[8],put-right,precondition,precondition_negative,(not (gripper-obstacle ?ox ?gyabs)),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.precondition[9],put-right,precondition,precondition_positive,(surface ?ox ?gyabs),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.effect[1],put-right,effect,delete_effect,(not (holding ?r ?o)),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.effect[2],put-right,effect,add_effect,(object-pos ?o ?ox ?gyabs),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.effect[3],put-right,effect,add_effect,(gripper-obstacle ?ox ?gyabs),0,2,2,0.0,173,351,262.0,179
+TB-24,put-right.effect[4],put-right,effect,add_effect,(gripper-empty ?r),0,2,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[1],put-up,precondition,precondition_positive,(parked ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[2],put-up,precondition,precondition_positive,(base-pos ?r ?basex ?basey),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[3],put-up,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[4],put-up,precondition,precondition_positive,(sum-x ?basex ?gxrel ?gxabs),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[5],put-up,precondition,precondition_positive,(sum-y ?basey ?gyrel ?gyabs),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[6],put-up,precondition,precondition_positive,(holding ?r ?o),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[7],put-up,precondition,precondition_positive,(above ?oy ?gyabs),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[8],put-up,precondition,precondition_negative,(not (gripper-obstacle ?gxabs ?oy)),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.precondition[9],put-up,precondition,precondition_positive,(surface ?gxabs ?oy),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.effect[1],put-up,effect,delete_effect,(not (holding ?r ?o)),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.effect[2],put-up,effect,add_effect,(object-pos ?o ?gxabs ?oy),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.effect[3],put-up,effect,add_effect,(gripper-obstacle ?gxabs ?oy),0,0,2,0.0,173,351,262.0,179
+TB-24,put-up.effect[4],put-up,effect,add_effect,(gripper-empty ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[1],put-on-cart,precondition,precondition_positive,(parked ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[2],put-on-cart,precondition,precondition_positive,(base-pos ?r ?x ?y),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[3],put-on-cart,precondition,precondition_positive,(gripper-rel ?r ?gxrel ?gyrel),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[4],put-on-cart,precondition,precondition_positive,(sum-x ?x ?gxrel ?cx),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[5],put-on-cart,precondition,precondition_positive,(sum-y ?y ?gyrel ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[6],put-on-cart,precondition,precondition_positive,(cart-pos ?c ?cx ?cy),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.precondition[7],put-on-cart,precondition,precondition_positive,(holding ?r ?o),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.effect[1],put-on-cart,effect,delete_effect,(not (holding ?r ?o)),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.effect[2],put-on-cart,effect,add_effect,(on-cart ?o ?c),0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.effect[3],put-on-cart,effect,add_effect,(gripper-empty ?r),0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-left.add_effect_slot,base-cart-left,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-right.add_effect_slot,base-cart-right,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-up.add_effect_slot,base-cart-up,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,base-cart-down.add_effect_slot,base-cart-down,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-left.add_effect_slot,grasp-cart-left,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-right.add_effect_slot,grasp-cart-right,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-above.add_effect_slot,grasp-cart-above,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,grasp-cart-below.add_effect_slot,grasp-cart-below,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,ungrasp-cart.add_effect_slot,ungrasp-cart,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,get-down.add_effect_slot,get-down,effect,add_effect_slot,⊥,0,2,2,0.0,173,351,262.0,179
+TB-24,get-from-cart.add_effect_slot,get-from-cart,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,put-left.add_effect_slot,put-left,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,put-right.add_effect_slot,put-right,effect,add_effect_slot,⊥,0,2,2,0.0,173,351,262.0,179
+TB-24,put-up.add_effect_slot,put-up,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179
+TB-24,put-on-cart.add_effect_slot,put-on-cart,effect,add_effect_slot,⊥,0,0,2,0.0,173,351,262.0,179

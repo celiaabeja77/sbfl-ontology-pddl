@@ -1,0 +1,34 @@
+[
+ {
+  "assertion_id": "pick-up.effect[3]",
+  "literal": "(not (handempty))",
+  "rules": {
+   "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "put-down.effect[3]",
+  "literal": "(handempty)",
+  "rules": {
+   "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "stack.effect[4]",
+  "literal": "(handempty)",
+  "rules": {
+   "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "unstack.effect[4]",
+  "literal": "(not (handempty))",
+  "rules": {
+   "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+  },
+  "改過的動到固定的事": false
+ }
+]

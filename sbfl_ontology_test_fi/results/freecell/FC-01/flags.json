@@ -1,0 +1,10 @@
+[
+ {
+  "assertion_id": "colfromfreecell.precondition[6]",
+  "literal": "(successor ?ncells ?newcard)",
+  "rules": {
+   "階層": "successor 的第 2 格只能放 第3類(?cells/?cols/?ncells/?ncols/?vcard/?vhomecard)，這裡放了 第1類(?card/?homecard/?newcard/?oldcard)"
+  },
+  "改過的動到固定的事": false
+ }
+]

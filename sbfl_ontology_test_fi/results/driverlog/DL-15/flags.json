@@ -1,0 +1,10 @@
+[
+ {
+  "assertion_id": "DISEMBARK-TRUCK.effect[3]",
+  "literal": "(empty ?driver)",
+  "rules": {
+   "階層": "empty 的第 1 格只能放 第3類(?truck)，這裡放了 第1類(?driver)"
+  },
+  "改過的動到固定的事": false
+ }
+]

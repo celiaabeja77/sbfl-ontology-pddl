@@ -1,0 +1,186 @@
+=== system ===
+You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.
+
+=== user ===
+## Vocabulary
+Predicates:
+  (airplane ?airplane)
+  (airport ?airport)
+  (at ?obj ?loc)
+  (city ?city)
+  (in ?obj1 ?obj2)
+  (in-city ?obj ?city)
+  (location ?loc)
+  (obj ?obj)
+  (truck ?truck)
+Actions:
+  (drive-truck ?truck ?loc-from ?loc-to ?city)
+  (fly-airplane ?airplane ?loc-from ?loc-to)
+  (load-airplane ?obj ?airplane ?loc)
+  (load-truck ?obj ?truck ?loc)
+  (unload-airplane ?obj ?airplane ?loc)
+  (unload-truck ?obj ?truck ?loc)
+
+## Example plans
+Plan 1:
+  1. (load-airplane p0 a5 l00)
+  2. (fly-airplane a5 l00 l10)
+  3. (unload-airplane p0 a5 l10)
+  4. (load-truck p0 t1 l10)
+  5. (drive-truck t1 l10 l11 c1)
+  6. (unload-truck p0 t1 l11)
+Plan 2:
+  1. (drive-truck t2 l21 l20 c2)
+  2. (load-truck p3 t2 l20)
+  3. (drive-truck t0 l01 l00 c0)
+  4. (load-truck p4 t0 l00)
+  5. (drive-truck t0 l00 l01 c0)
+  6. (unload-truck p4 t0 l01)
+  7. (drive-truck t2 l20 l21 c2)
+  8. (unload-truck p3 t2 l21)
+  9. (load-truck p2 t2 l21)
+  10. (drive-truck t2 l21 l20 c2)
+  11. (unload-truck p2 t2 l20)
+  12. (load-airplane p0 a3 l20)
+  13. (fly-airplane a3 l20 l30)
+  14. (unload-airplane p0 a3 l30)
+Plan 3:
+  1. (drive-truck t1 l10 l11 c1)
+  2. (load-truck p2 t1 l11)
+  3. (drive-truck t1 l11 l10 c1)
+  4. (load-truck p4 t1 l10)
+  5. (unload-truck p2 t1 l10)
+  6. (drive-truck t0 l00 l01 c0)
+  7. (load-truck p5 t0 l01)
+  8. (drive-truck t0 l01 l00 c0)
+  9. (unload-truck p5 t0 l00)
+  10. (load-airplane p0 a5 l10)
+  11. (fly-airplane a5 l10 l00)
+  12. (unload-airplane p0 a5 l00)
+  13. (load-truck p0 t0 l00)
+  14. (drive-truck t0 l00 l02 c0)
+  15. (load-truck p1 t0 l02)
+  16. (unload-truck p0 t0 l02)
+  17. (drive-truck t0 l02 l00 c0)
+  18. (unload-truck p1 t0 l00)
+  19. (load-airplane p1 a5 l00)
+  20. (fly-airplane a5 l00 l10)
+  21. (unload-airplane p1 a5 l10)
+  22. (load-truck p1 t1 l10)
+  23. (drive-truck t1 l10 l12 c1)
+  24. (unload-truck p4 t1 l12)
+  25. (unload-truck p1 t1 l12)
+Plan 4:
+  1. (drive-truck t3 l32 l30 c3)
+  2. (drive-truck t2 l22 l21 c2)
+  3. (load-truck p1 t2 l21)
+  4. (drive-truck t2 l21 l20 c2)
+  5. (unload-truck p1 t2 l20)
+  6. (drive-truck t1 l12 l11 c1)
+  7. (load-truck p3 t1 l11)
+  8. (drive-truck t1 l11 l10 c1)
+  9. (unload-truck p3 t1 l10)
+  10. (drive-truck t0 l01 l00 c0)
+  11. (load-airplane p1 a8 l20)
+  12. (fly-airplane a8 l20 l30)
+  13. (unload-airplane p1 a8 l30)
+  14. (load-truck p1 t3 l30)
+  15. (load-airplane p3 a7 l10)
+  16. (fly-airplane a7 l10 l30)
+  17. (unload-airplane p3 a7 l30)
+  18. (load-truck p3 t3 l30)
+  19. (drive-truck t3 l30 l32 c3)
+  20. (unload-truck p3 t3 l32)
+  21. (unload-truck p1 t3 l32)
+  22. (load-airplane p2 a5 l00)
+  23. (fly-airplane a5 l00 l10)
+  24. (unload-airplane p2 a5 l10)
+  25. (load-airplane p0 a2 l20)
+  26. (fly-airplane a2 l20 l00)
+  27. (unload-airplane p0 a2 l00)
+  28. (load-truck p0 t0 l00)
+  29. (drive-truck t0 l00 l02 c0)
+  30. (unload-truck p0 t0 l02)
+
+## Action (drive-truck ?truck ?loc-from ?loc-to ?city)
+Executions of drive-truck across the 4 plans (21):
+  plan 1, step 5: (drive-truck t1 l10 l11 c1)
+  plan 2, step 1: (drive-truck t2 l21 l20 c2)
+  plan 2, step 3: (drive-truck t0 l01 l00 c0)
+  plan 2, step 5: (drive-truck t0 l00 l01 c0)
+  plan 2, step 7: (drive-truck t2 l20 l21 c2)
+  plan 2, step 10: (drive-truck t2 l21 l20 c2)
+  plan 3, step 1: (drive-truck t1 l10 l11 c1)
+  plan 3, step 3: (drive-truck t1 l11 l10 c1)
+  plan 3, step 6: (drive-truck t0 l00 l01 c0)
+  plan 3, step 8: (drive-truck t0 l01 l00 c0)
+  plan 3, step 14: (drive-truck t0 l00 l02 c0)
+  plan 3, step 17: (drive-truck t0 l02 l00 c0)
+  plan 3, step 23: (drive-truck t1 l10 l12 c1)
+  plan 4, step 1: (drive-truck t3 l32 l30 c3)
+  plan 4, step 2: (drive-truck t2 l22 l21 c2)
+  plan 4, step 4: (drive-truck t2 l21 l20 c2)
+  plan 4, step 6: (drive-truck t1 l12 l11 c1)
+  plan 4, step 8: (drive-truck t1 l11 l10 c1)
+  plan 4, step 10: (drive-truck t0 l01 l00 c0)
+  plan 4, step 19: (drive-truck t3 l30 l32 c3)
+  plan 4, step 29: (drive-truck t0 l00 l02 c0)
+Learned from the object state machines (non-LLM, not up for discussion):
+  adds (at ?truck ?loc-to)
+  adds (location ?loc-to)
+  deletes (at ?truck ?loc-from)
+  deletes (location ?loc-from)
+  requires (at ?truck ?loc-from)
+  requires (location ?loc-from)
+
+## Static conditions learned by intersecting initial states
+The predicates below never change during the plans. Each condition held, for every execution of drive-truck listed above, as a fact of the initial state of that plan:
+  (city ?city)   held for 21 of 21 execution(s), 4 plan(s)
+  (in-city ?loc-from ?city)   held for 21 of 21 execution(s), 4 plan(s)
+  (in-city ?loc-to ?city)   held for 21 of 21 execution(s), 4 plan(s)
+  (truck ?truck)   held for 21 of 21 execution(s), 4 plan(s)
+
+## Task
+Some of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer "keep" if the action should require it, or "drop" if it is not necessary given the meaning of the action. You cannot add conditions.
+Copy each condition exactly as written above. Answer with JSON only:
+{"action": "drive-truck", "decisions": [{"literal": "(...)", "verdict": "keep" or "drop", "rationale": "one sentence"}]}
+
+=== format (JSON schema) ===
+{
+ "type": "object",
+ "properties": {
+  "action": {
+   "type": "string"
+  },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "literal": {
+      "type": "string"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "keep",
+       "drop"
+      ]
+     },
+     "rationale": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "literal",
+     "verdict",
+     "rationale"
+    ]
+   }
+  }
+ },
+ "required": [
+  "action",
+  "decisions"
+ ]
+}

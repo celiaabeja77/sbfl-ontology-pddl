@@ -1,0 +1,94 @@
+{
+ "key": "cc1aca9fe3eead511aa6cbd4dbc8fce3e999a120a4f80426f521dae343f9e5e7",
+ "case": "H52",
+ "task": "B",
+ "unit": "drive-truck",
+ "anonymized": false,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (airplane ?airplane)\n  (airport ?airport)\n  (at ?obj ?loc)\n  (city ?city)\n  (in ?obj1 ?obj2)\n  (in-city ?obj ?city)\n  (location ?loc)\n  (obj ?obj)\n  (truck ?truck)\nActions:\n  (drive-truck ?truck ?loc-from ?loc-to ?city)\n  (fly-airplane ?airplane ?loc-from ?loc-to)\n  (load-airplane ?obj ?airplane ?loc)\n  (load-truck ?obj ?truck ?loc)\n  (unload-airplane ?obj ?airplane ?loc)\n  (unload-truck ?obj ?truck ?loc)\n\n## Example plans\nPlan 1:\n  1. (load-airplane p1 a1 l10)\n  2. (fly-airplane a1 l10 l00)\n  3. (unload-airplane p1 a1 l00)\n  4. (fly-airplane a4 l20 l10)\n  5. (load-airplane p0 a4 l10)\n  6. (fly-airplane a4 l10 l20)\n  7. (unload-airplane p0 a4 l20)\nPlan 2:\n  1. (load-airplane p0 a5 l00)\n  2. (fly-airplane a5 l00 l10)\n  3. (unload-airplane p0 a5 l10)\n  4. (load-truck p0 t1 l10)\n  5. (drive-truck t1 l10 l11 c1)\n  6. (unload-truck p0 t1 l11)\nPlan 3:\n  1. (load-airplane p4 a5 l20)\n  2. (fly-airplane a5 l20 l10)\n  3. (unload-airplane p4 a5 l10)\n  4. (load-airplane p2 a5 l10)\n  5. (load-airplane p1 a5 l10)\n  6. (fly-airplane a5 l10 l50)\n  7. (unload-airplane p2 a5 l50)\n  8. (unload-airplane p1 a5 l50)\n  9. (load-airplane p3 a3 l30)\n  10. (fly-airplane a3 l30 l50)\n  11. (unload-airplane p3 a3 l50)\n  12. (load-airplane p0 a2 l30)\n  13. (fly-airplane a2 l30 l40)\n  14. (unload-airplane p0 a2 l40)\nPlan 4:\n  1. (load-airplane p2 a4 l10)\n  2. (fly-airplane a4 l10 l30)\n  3. (load-airplane p3 a4 l30)\n  4. (unload-airplane p2 a4 l30)\n  5. (fly-airplane a4 l30 l20)\n  6. (unload-airplane p3 a4 l20)\n  7. (load-airplane p1 a3 l30)\n  8. (fly-airplane a3 l30 l40)\n  9. (unload-airplane p1 a3 l40)\n\n## Action (drive-truck ?truck ?loc-from ?loc-to ?city)\nExecutions of drive-truck across the 4 plans (1):\n  plan 2, step 5: (drive-truck t1 l10 l11 c1)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (in ?loc-to ?truck)\n  adds (in ?truck ?loc-to)\n  deletes (city ?city)\n  deletes (in ?truck ?loc-from)\n  deletes (location ?loc-to)\n  requires (city ?city)\n  requires (in ?truck ?loc-from)\n  requires (location ?loc-to)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of drive-truck listed above, as a fact of the initial state of that plan:\n  (airport ?loc-from)   held for 1 of 1 execution(s), 1 plan(s)\n  (in-city ?loc-from ?city)   held for 1 of 1 execution(s), 1 plan(s)\n  (in-city ?loc-to ?city)   held for 1 of 1 execution(s), 1 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"drive-truck\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"drive-truck\",\n  \"decisions\": [\n    {\n      \"literal\": \"(airport ?loc-from)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Trucks can drive from various locations like city centers or warehouses, not exclusively airports.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-from ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The action signature includes a specific city parameter, implying the movement occurs within that city's boundaries starting from a location inside it.\"\n    },\n    {\n      \"literal\": \"(in-city ?loc-to ?city)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"Since the truck drives to a destination specified by the same city parameter, the target location must logically be within that city.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "drive-truck",
+  "decisions": [
+   {
+    "literal": "(airport ?loc-from)",
+    "verdict": "drop",
+    "rationale": "Trucks can drive from various locations like city centers or warehouses, not exclusively airports."
+   },
+   {
+    "literal": "(in-city ?loc-from ?city)",
+    "verdict": "keep",
+    "rationale": "The action signature includes a specific city parameter, implying the movement occurs within that city's boundaries starting from a location inside it."
+   },
+   {
+    "literal": "(in-city ?loc-to ?city)",
+    "verdict": "keep",
+    "rationale": "Since the truck drives to a destination specified by the same city parameter, the target location must logically be within that city."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 16.534,
+ "timestamp": "2026-12-03T19:51:23+00:00",
+ "ollama_stats": {
+  "total_duration": 16533437213,
+  "load_duration": 249116176,
+  "prompt_eval_count": 1291,
+  "eval_count": 195,
+  "eval_duration": 15381381000,
+  "done_reason": "stop"
+ }
+}

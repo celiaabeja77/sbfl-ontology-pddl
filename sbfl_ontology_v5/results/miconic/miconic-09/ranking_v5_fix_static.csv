@@ -1,0 +1,30 @@
+assertion_id,literal,ochiai,位置錯誤,其他可疑,規則1～5分數,best_rank,worst_rank,expected_rank,理由
+down.precondition[5],(destin ?f2 ?f1),1.0,1,0,0,1,1,1.0,【階層】destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)
+down.precondition[1],(floor ?f1),1.0,0,0,0,2,5,3.5,
+down.precondition[2],(floor ?f2),1.0,0,0,0,2,5,3.5,
+down.precondition[3],(lift-at ?f1),1.0,0,0,0,2,5,3.5,
+down.precondition[4],(above ?f2 ?f1),1.0,0,0,0,2,5,3.5,
+board.precondition[1],(floor ?f),0.7071067811865475,0,0,0,6,11,8.5,
+board.precondition[2],(passenger ?p),0.7071067811865475,0,0,0,6,11,8.5,
+board.precondition[3],(lift-at ?f),0.7071067811865475,0,0,0,6,11,8.5,
+board.precondition[4],(origin ?p ?f),0.7071067811865475,0,0,0,6,11,8.5,
+board.effect[1],(boarded ?p),0.7071067811865475,0,1,0,6,11,8.5,【唯一狀態】執行 board 之後，?p 進入 1 個狀態，只離開 0 個
+board.add_effect_slot,⊥,0.7071067811865475,0,0,0,6,11,8.5,
+depart.precondition[1],(floor ?f),0.4082482904638631,0,0,0,12,26,19.0,
+depart.precondition[2],(passenger ?p),0.4082482904638631,0,1,0,12,26,19.0,【唯一狀態】depart 要求 ?p 同時在 2 個狀態
+depart.precondition[3],(lift-at ?f),0.4082482904638631,0,0,0,12,26,19.0,
+depart.precondition[4],(destin ?p ?f),0.4082482904638631,0,0,0,12,26,19.0,
+depart.precondition[5],(boarded ?p),0.4082482904638631,0,1,0,12,26,19.0,【唯一狀態】depart 要求 ?p 同時在 2 個狀態
+depart.effect[1],(not (boarded ?p)),0.4082482904638631,0,0,0,12,26,19.0,
+depart.effect[2],(served ?p),0.4082482904638631,0,0,0,12,26,19.0,
+up.precondition[1],(floor ?f1),0.4082482904638631,0,0,0,12,26,19.0,
+up.precondition[2],(floor ?f2),0.4082482904638631,0,0,0,12,26,19.0,
+up.precondition[3],(lift-at ?f1),0.4082482904638631,0,0,0,12,26,19.0,
+up.precondition[4],(above ?f1 ?f2),0.4082482904638631,0,0,0,12,26,19.0,
+up.effect[1],(lift-at ?f2),0.4082482904638631,0,0,0,12,26,19.0,
+up.effect[2],(not (lift-at ?f1)),0.4082482904638631,0,0,0,12,26,19.0,
+depart.add_effect_slot,⊥,0.4082482904638631,0,0,0,12,26,19.0,
+up.add_effect_slot,⊥,0.4082482904638631,0,0,3,12,26,19.0,
+down.effect[1],(lift-at ?f2),0.0,0,0,0,27,29,28.0,
+down.effect[2],(not (lift-at ?f1)),0.0,0,0,0,27,29,28.0,
+down.add_effect_slot,⊥,0.0,0,0,0,27,29,28.0,

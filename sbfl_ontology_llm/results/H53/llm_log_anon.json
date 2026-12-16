@@ -1,0 +1,420 @@
+{
+ "case": "H53",
+ "anonymized": true,
+ "anon_seed": 0,
+ "model": "qwen3.5:27b",
+ "A": [
+  {
+   "unit": "sort3_state1",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 3,
+    "arity_needed": 4,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [
+     0
+    ],
+    "n_instances": 5,
+    "n_occurrences": 38
+   },
+   "cache_file": "H53_A_sort3_state1_anon_d781c49cf1f9.json",
+   "from_cache": false,
+   "elapsed_seconds": 14.766,
+   "raw_output": "{\n  \"state_id\": \"sort3_state1\",\n  \"decision\": \"no_predicate\",\n  \"predicate\": null,\n  \"arg_order\": [],\n  \"confidence\": \"high\",\n  \"rationale\": \"The state definition requires a predicate with the tracked object (x0) as argument 1 and another kind-5 object (x1) or similar configuration. However, all candidate predicates in the vocabulary that could potentially match these arguments are explicitly listed as 'known false' for every occurrence of this state in the provided instances.\"\n}",
+   "parsed": {
+    "state_id": "sort3_state1",
+    "decision": "no_predicate",
+    "predicate": null,
+    "arg_order": [],
+    "confidence": "high",
+    "rationale": "The state definition requires a predicate with the tracked object (x0) as argument 1 and another kind-5 object (x1) or similar configuration. However, all candidate predicates in the vocabulary that could potentially match these arguments are explicitly listed as 'known false' for every occurrence of this state in the provided instances."
+   },
+   "parsed_predicate_original": null,
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": []
+   },
+   "decision": "no_predicate",
+   "adopted": false
+  },
+  {
+   "unit": "sort5_state0",
+   "input_summary": {
+    "status_before": "未命名",
+    "method_before": null,
+    "state_parameters": 2,
+    "arity_needed": 3,
+    "candidate_predicates": [],
+    "tie": null,
+    "elim_candidates": null,
+    "tracked_positions": [],
+    "n_instances": 5,
+    "n_occurrences": 38
+   },
+   "cache_file": "H53_A_sort5_state0_anon_99369a2c5578.json",
+   "from_cache": false,
+   "elapsed_seconds": 14.02,
+   "raw_output": "{\n  \"state_id\": \"sort5_state0\",\n  \"decision\": \"name\",\n  \"predicate\": \"pr4\",\n  \"arg_order\": [0],\n  \"confidence\": \"high\",\n  \"rationale\": \"In all five provided instances where the tracked object (x0) is in state sort5_state0, the fact (pr4 x0) is explicitly listed as known true. No other predicate involving only the tracked object or a combination of state variables holds consistently across all examples without being contradicted.\"\n}",
+   "parsed": {
+    "state_id": "sort5_state0",
+    "decision": "name",
+    "predicate": "pr4",
+    "arg_order": [
+     0
+    ],
+    "confidence": "high",
+    "rationale": "In all five provided instances where the tracked object (x0) is in state sort5_state0, the fact (pr4 x0) is explicitly listed as known true. No other predicate involving only the tracked object or a combination of state variables holds consistently across all examples without being contradicted."
+   },
+   "parsed_predicate_original": "city",
+   "validation": {
+    "ok": false,
+    "reasons": [
+     "predicate 元數 ≠ 1＋狀態參數數"
+    ],
+    "warnings": []
+   },
+   "decision": "rejected",
+   "adopted": false
+  }
+ ],
+ "B": [
+  {
+   "unit": "drive-truck",
+   "input_summary": {
+    "n_static": 4,
+    "n_executions": 19
+   },
+   "cache_file": "H53_B_drive-truck_anon_62c0d36126f0.json",
+   "from_cache": false,
+   "elapsed_seconds": 331.716,
+   "raw_output": "{\n  \"action\": \"act2\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr6 ?v1 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This predicate is added by the action, indicating it establishes a new relationship between the first and third arguments.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This predicate is added to the state for the third argument as part of the action's effect.\"\n    },\n    {\n      \"literal\": \"(pr6 ?v1 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The provided static conditions do not include this literal, and it is deleted by the action rather than being a persistent requirement across all plans.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This predicate is deleted by the action and does not appear in the list of static conditions held for every execution, suggesting it is a transient state rather than a fundamental requirement.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v3 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list.\"\n    },\n    {\n      \"literal\": \"(pr2 ?v1 ?v4)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This condition was not listed in the provided set of static conditions held for every execution, so it is likely coincidental to these specific plans.\"\n    },\n    {\n      \"literal\": \"(pr2 o5 o30)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Specific ground instances are not general preconditions; the action requires variable-based conditions only if they hold universally, which this does not appear to be based on the provided list",
+   "parsed": null,
+   "validation": {
+    "ok": false,
+    "issues": [
+     "無法解析 JSON",
+     "無法解析 JSON"
+    ]
+   },
+   "decisions": [
+    {
+     "literal": "(city ?city)",
+     "verdict": "keep",
+     "mentioned": false,
+     "rationale": "未提及，一律 keep",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(in-city ?loc-from ?city)",
+     "verdict": "keep",
+     "mentioned": false,
+     "rationale": "未提及，一律 keep",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(in-city ?loc-to ?city)",
+     "verdict": "keep",
+     "mentioned": false,
+     "rationale": "未提及，一律 keep",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "keep",
+     "mentioned": false,
+     "rationale": "未提及，一律 keep",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "fly-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 8
+   },
+   "cache_file": "H53_B_fly-airplane_anon_edb79f3c435b.json",
+   "from_cache": false,
+   "elapsed_seconds": 19.097,
+   "raw_output": "{\n  \"action\": \"act4\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr3 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr3 is static and likely describes a property of the object type rather than a specific precondition required for act4 to execute.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Similar to pr3 on v2, this static condition likely defines an invariant of the domain objects rather than a necessary precondition for the action itself.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr7 is required on v1 because it appears consistently across all executions and likely represents a specific state or capability of the first argument necessary for act4 to function, distinct from general static properties.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act4",
+    "decisions": [
+     {
+      "literal": "(pr3 ?v2)",
+      "verdict": "drop",
+      "rationale": "The predicate pr3 is static and likely describes a property of the object type rather than a specific precondition required for act4 to execute."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "Similar to pr3 on v2, this static condition likely defines an invariant of the domain objects rather than a necessary precondition for the action itself."
+     },
+     {
+      "literal": "(pr7 ?v1)",
+      "verdict": "keep",
+      "rationale": "The predicate pr7 is required on v1 because it appears consistently across all executions and likely represents a specific state or capability of the first argument necessary for act4 to function, distinct from general static properties."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr7 is required on v1 because it appears consistently across all executions and likely represents a specific state or capability of the first argument necessary for act4 to function, distinct from general static properties.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc-from)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr3 is static and likely describes a property of the object type rather than a specific precondition required for act4 to execute.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc-to)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Similar to pr3 on v2, this static condition likely defines an invariant of the domain objects rather than a necessary precondition for the action itself.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "load-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 9
+   },
+   "cache_file": "H53_B_load-airplane_anon_5b093ff204b0.json",
+   "from_cache": false,
+   "elapsed_seconds": 18.782,
+   "raw_output": "{\n  \"action\": \"act5\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1 required by act5.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr3 holds for the third argument in every execution, indicating it is a consistent requirement for the target or destination object v3 involved in act5.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr7 holds for the second argument in every execution, implying it is a specific property required of the intermediate object v2 to enable act5.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act5",
+    "decisions": [
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "keep",
+      "rationale": "The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1 required by act5."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "keep",
+      "rationale": "The predicate pr3 holds for the third argument in every execution, indicating it is a consistent requirement for the target or destination object v3 involved in act5."
+     },
+     {
+      "literal": "(pr7 ?v2)",
+      "verdict": "keep",
+      "rationale": "The predicate pr7 holds for the second argument in every execution, implying it is a specific property required of the intermediate object v2 to enable act5."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr7 holds for the second argument in every execution, implying it is a specific property required of the intermediate object v2 to enable act5.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr3 holds for the third argument in every execution, indicating it is a consistent requirement for the target or destination object v3 involved in act5.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1 required by act5.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "load-truck",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 16
+   },
+   "cache_file": "H53_B_load-truck_anon_d1f6f5201b2e.json",
+   "from_cache": false,
+   "elapsed_seconds": 13.831,
+   "raw_output": "{\n  \"action\": \"act6\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1 required by act6.\"\n    },\n    {\n      \"literal\": \"(pr8 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"The predicate pr8 holds for the second argument in every execution, indicating it is a consistent requirement defining the type or state of object v2 needed by act6.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act6",
+    "decisions": [
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "keep",
+      "rationale": "The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1 required by act6."
+     },
+     {
+      "literal": "(pr8 ?v2)",
+      "verdict": "keep",
+      "rationale": "The predicate pr8 holds for the second argument in every execution, indicating it is a consistent requirement defining the type or state of object v2 needed by act6."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr1 holds for the first argument in every execution, suggesting it is a necessary precondition defining the type or state of object v1 required by act6.",
+     "adopted_drop": false
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "keep",
+     "mentioned": true,
+     "rationale": "The predicate pr8 holds for the second argument in every execution, indicating it is a consistent requirement defining the type or state of object v2 needed by act6.",
+     "adopted_drop": false
+    }
+   ]
+  },
+  {
+   "unit": "unload-airplane",
+   "input_summary": {
+    "n_static": 3,
+    "n_executions": 9
+   },
+   "cache_file": "H53_B_unload-airplane_anon_3b1b3a0b8ce8.json",
+   "from_cache": false,
+   "elapsed_seconds": 19.956,
+   "raw_output": "{\n  \"action\": \"act3\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr1 is a static property of the object type for v1 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr3 is a static property of the object type for v3 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"The predicate pr7 is a static property of the object type for v2 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act3",
+    "decisions": [
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "drop",
+      "rationale": "The predicate pr1 is a static property of the object type for v1 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3."
+     },
+     {
+      "literal": "(pr3 ?v3)",
+      "verdict": "drop",
+      "rationale": "The predicate pr3 is a static property of the object type for v3 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3."
+     },
+     {
+      "literal": "(pr7 ?v2)",
+      "verdict": "drop",
+      "rationale": "The predicate pr7 is a static property of the object type for v2 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3."
+     }
+    ]
+   },
+   "validation": {
+    "ok": true,
+    "issues": []
+   },
+   "decisions": [
+    {
+     "literal": "(airplane ?airplane)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr7 is a static property of the object type for v2 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(airport ?loc)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr3 is a static property of the object type for v3 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "The predicate pr1 is a static property of the object type for v1 and does not change, so it is likely an invariant rather than a specific precondition required to execute act3.",
+     "adopted_drop": true
+    }
+   ]
+  },
+  {
+   "unit": "unload-truck",
+   "input_summary": {
+    "n_static": 2,
+    "n_executions": 16
+   },
+   "cache_file": "H53_B_unload-truck_anon_d3879985415d.json",
+   "from_cache": false,
+   "elapsed_seconds": 29.028,
+   "raw_output": "{\n  \"action\": \"act1\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr5 ?v1 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This predicate is explicitly listed as a requirement in the learned action effects and must be present for the action to execute.\"\n    },\n    {\n      \"literal\": \"(pr6 ?v2 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This predicate is explicitly listed as a requirement in the learned action effects, linking the second argument of act1 to its third argument via pr6.\"\n    },\n    {\n      \"literal\": \"(pr9 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This predicate is explicitly listed as a requirement in the learned action effects for the third argument of act1.\"\n    },\n    {\n      \"literal\": \"(pr1 ?v1)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Although this condition held true in all observed initial states, it is not listed as a requirement by the learned action effects and likely represents a static property of specific objects rather than a functional precondition.\"\n    },\n    {\n      \"literal\": \"(pr8 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Although this condition held true in all observed initial states, it is not listed as a requirement by the learned action effects and likely represents a static property of specific objects rather than a functional precondition.\"\n    }\n  ]\n}",
+   "parsed": {
+    "action": "act1",
+    "decisions": [
+     {
+      "literal": "(pr5 ?v1 ?v2)",
+      "verdict": "keep",
+      "rationale": "This predicate is explicitly listed as a requirement in the learned action effects and must be present for the action to execute."
+     },
+     {
+      "literal": "(pr6 ?v2 ?v3)",
+      "verdict": "keep",
+      "rationale": "This predicate is explicitly listed as a requirement in the learned action effects, linking the second argument of act1 to its third argument via pr6."
+     },
+     {
+      "literal": "(pr9 ?v3)",
+      "verdict": "keep",
+      "rationale": "This predicate is explicitly listed as a requirement in the learned action effects for the third argument of act1."
+     },
+     {
+      "literal": "(pr1 ?v1)",
+      "verdict": "drop",
+      "rationale": "Although this condition held true in all observed initial states, it is not listed as a requirement by the learned action effects and likely represents a static property of specific objects rather than a functional precondition."
+     },
+     {
+      "literal": "(pr8 ?v2)",
+      "verdict": "drop",
+      "rationale": "Although this condition held true in all observed initial states, it is not listed as a requirement by the learned action effects and likely represents a static property of specific objects rather than a functional precondition."
+     }
+    ]
+   },
+   "validation": {
+    "ok": false,
+    "issues": [
+     "literal 不在清單內：(pr5 ?v1 ?v2)",
+     "literal 不在清單內：(pr6 ?v2 ?v3)",
+     "literal 不在清單內：(pr9 ?v3)"
+    ]
+   },
+   "decisions": [
+    {
+     "literal": "(obj ?obj)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Although this condition held true in all observed initial states, it is not listed as a requirement by the learned action effects and likely represents a static property of specific objects rather than a functional precondition.",
+     "adopted_drop": true
+    },
+    {
+     "literal": "(truck ?truck)",
+     "verdict": "drop",
+     "mentioned": true,
+     "rationale": "Although this condition held true in all observed initial states, it is not listed as a requirement by the learned action effects and likely represents a static property of specific objects rather than a functional precondition.",
+     "adopted_drop": true
+    }
+   ]
+  }
+ ]
+}

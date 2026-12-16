@@ -1,0 +1,109 @@
+{
+ "describe": [
+  "- 第1類(?driver)、第2類(?truck)、第3類(?loc/?loc-from/?loc-to)、第4類(?obj)　共同的勾：（沒有共同的勾）　（最上層）",
+  "- 第1類(?driver)、第2類(?truck)、第4類(?obj)　共同的勾：at 第1格　；上一層：第1類(?driver)、第2類(?truck)、第3類(?loc/?loc-from/?loc-to)、第4類(?obj)",
+  "- 第1類(?driver)　共同的勾：at 第1格、driver 第1格　；上一層：第1類(?driver)、第2類(?truck)、第4類(?obj)",
+  "- 第2類(?truck)　共同的勾：at 第1格、empty 第1格、truck 第1格　；上一層：第1類(?driver)、第2類(?truck)、第4類(?obj)",
+  "- 第3類(?loc/?loc-from/?loc-to)　共同的勾：at 第2格、link 第1格、link 第2格、location 第1格、path 第1格、path 第2格　；上一層：第1類(?driver)、第2類(?truck)、第3類(?loc/?loc-from/?loc-to)、第4類(?obj)",
+  "- 第4類(?obj)　共同的勾：at 第1格、obj 第1格　；上一層：第1類(?driver)、第2類(?truck)、第4類(?obj)"
+ ],
+ "allowed": {
+  "at/1": [
+   1,
+   2,
+   4
+  ],
+  "at/2": [
+   3
+  ],
+  "driver/1": [
+   1
+  ],
+  "empty/1": [
+   2
+  ],
+  "link/1": [
+   3
+  ],
+  "link/2": [
+   3
+  ],
+  "location/1": [
+   3
+  ],
+  "obj/1": [
+   4
+  ],
+  "path/1": [
+   3
+  ],
+  "path/2": [
+   3
+  ],
+  "truck/1": [
+   2
+  ]
+ },
+ "maybe": {
+  "at/1": [
+   2,
+   4
+  ],
+  "at/2": [
+   2,
+   4
+  ],
+  "driver/1": [
+   2,
+   4
+  ],
+  "driving/1": [
+   2,
+   4
+  ],
+  "driving/2": [
+   2,
+   4
+  ],
+  "empty/1": [
+   2,
+   4
+  ],
+  "in/1": [
+   2,
+   4
+  ],
+  "in/2": [
+   2,
+   4
+  ],
+  "link/1": [
+   2,
+   4
+  ],
+  "link/2": [
+   2,
+   4
+  ],
+  "location/1": [
+   2,
+   4
+  ],
+  "obj/1": [
+   2,
+   4
+  ],
+  "path/1": [
+   2,
+   4
+  ],
+  "path/2": [
+   2,
+   4
+  ],
+  "truck/1": [
+   2,
+   4
+  ]
+ }
+}

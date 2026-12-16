@@ -1,0 +1,99 @@
+{
+ "key": "4737103b42b68dd0427cadddfa703e3709677ab95260f521b75fa50bd5d0117d",
+ "case": "H34",
+ "task": "B",
+ "unit": "unload-airplane",
+ "anonymized": true,
+ "model": "qwen3.5:27b",
+ "model_name": "qwen3_5_27b",
+ "base_url": "http://localhost:11434",
+ "params": {
+  "options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 16384,
+   "num_predict": 4096
+  },
+  "format": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string"
+    },
+    "decisions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "literal": {
+        "type": "string"
+       },
+       "verdict": {
+        "type": "string",
+        "enum": [
+         "keep",
+         "drop"
+        ]
+       },
+       "rationale": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "literal",
+       "verdict",
+       "rationale"
+      ]
+     }
+    }
+   },
+   "required": [
+    "action",
+    "decisions"
+   ]
+  },
+  "keep_alive": "15m",
+  "stream": false,
+  "think": false
+ },
+ "system_prompt": "You help build a symbolic model of a planning domain from example plans. You only see the vocabulary of the domain (predicate and action signatures), example plans, and facts known from the initial states and goals of their problems. Reply with one JSON object that follows the requested schema.",
+ "user_prompt": "## Vocabulary\nPredicates:\n  (pr1 ?v1)\n  (pr2 ?v1 ?v2)\n  (pr3 ?v1)\n  (pr4 ?v1)\n  (pr5 ?v1 ?v2)\n  (pr6 ?v1 ?v2)\n  (pr7 ?v1)\n  (pr8 ?v1)\n  (pr9 ?v1)\nActions:\n  (act1 ?v1 ?v2 ?v3)\n  (act2 ?v1 ?v2 ?v3 ?v4)\n  (act3 ?v1 ?v2 ?v3)\n  (act4 ?v1 ?v2 ?v3)\n  (act5 ?v1 ?v2 ?v3)\n  (act6 ?v1 ?v2 ?v3)\n\n## Example plans\nPlan 1:\n  1. (act5 o6 o14 o19)\n  2. (act4 o14 o19 o28)\n  3. (act3 o6 o14 o28)\n  4. (act6 o6 o26 o28)\n  5. (act2 o26 o28 o34 o20)\n  6. (act1 o6 o26 o34)\nPlan 2:\n  1. (act5 o12 o9 o31)\n  2. (act4 o9 o31 o28)\n  3. (act3 o12 o9 o28)\n  4. (act5 o6 o24 o19)\n  5. (act4 o24 o19 o31)\n  6. (act3 o6 o24 o31)\nPlan 3:\n  1. (act5 o12 o1 o28)\n  2. (act4 o1 o28 o19)\n  3. (act3 o12 o1 o19)\n  4. (act4 o24 o31 o28)\n  5. (act5 o6 o24 o28)\n  6. (act4 o24 o28 o31)\n  7. (act3 o6 o24 o31)\nPlan 4:\n  1. (act5 o18 o14 o31)\n  2. (act4 o14 o31 o28)\n  3. (act3 o18 o14 o28)\n  4. (act5 o30 o14 o28)\n  5. (act5 o12 o14 o28)\n  6. (act4 o14 o28 o27)\n  7. (act3 o30 o14 o27)\n  8. (act3 o12 o14 o27)\n  9. (act5 o13 o22 o5)\n  10. (act4 o22 o5 o27)\n  11. (act3 o13 o22 o27)\n  12. (act5 o6 o21 o5)\n  13. (act4 o21 o5 o17)\n  14. (act3 o6 o21 o17)\n\n## Action (act3 ?v1 ?v2 ?v3)\nExecutions of act3 across the 4 plans (10):\n  plan 1, step 3: (act3 o6 o14 o28)\n  plan 2, step 3: (act3 o12 o9 o28)\n  plan 2, step 6: (act3 o6 o24 o31)\n  plan 3, step 3: (act3 o12 o1 o19)\n  plan 3, step 7: (act3 o6 o24 o31)\n  plan 4, step 3: (act3 o18 o14 o28)\n  plan 4, step 7: (act3 o30 o14 o27)\n  plan 4, step 8: (act3 o12 o14 o27)\n  plan 4, step 11: (act3 o13 o22 o27)\n  plan 4, step 14: (act3 o6 o21 o17)\nLearned from the object state machines (non-LLM, not up for discussion):\n  adds (pr6 ?v1 ?v3)\n  deletes (pr5 ?v1 ?v2)\n  requires (pr5 ?v1 ?v2)\n  requires (pr6 ?v2 ?v3)\n\n## Static conditions learned by intersecting initial states\nThe predicates below never change during the plans. Each condition held, for every execution of act3 listed above, as a fact of the initial state of that plan:\n  (pr3 ?v3)   held for 10 of 10 execution(s), 4 plan(s)\n  (pr7 ?v2)   held for 10 of 10 execution(s), 4 plan(s)\n\n## Task\nSome of these conditions may hold only by coincidence of these 4 plans, and are not needed by the action itself. For each condition answer \"keep\" if the action should require it, or \"drop\" if it is not necessary given the meaning of the action. You cannot add conditions.\nCopy each condition exactly as written above. Answer with JSON only:\n{\"action\": \"act3\", \"decisions\": [{\"literal\": \"(...)\", \"verdict\": \"keep\" or \"drop\", \"rationale\": \"one sentence\"}]}",
+ "raw_response": "{\n  \"action\": \"act3\",\n  \"decisions\": [\n    {\n      \"literal\": \"(pr5 ?v1 ?v2)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned action effects and represents a necessary precondition for the transition.\"\n    },\n    {\n      \"literal\": \"(pr6 ?v2 ?v3)\",\n      \"verdict\": \"keep\",\n      \"rationale\": \"This condition is explicitly listed as a requirement in the learned action effects, indicating it must hold before act3 can execute to produce its add effect.\"\n    },\n    {\n      \"literal\": \"(pr3 ?v3)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"Although this predicate holds for all observed executions of v3 in the initial states, it is not listed as a requirement or effect by the object state machine analysis and likely represents a static property of specific objects rather than a functional precondition.\"\n    },\n    {\n      \"literal\": \"(pr7 ?v2)\",\n      \"verdict\": \"drop\",\n      \"rationale\": \"This predicate holds for all observed executions but is not identified as a requirement by the state machine analysis, suggesting it coincides with the initial states of these specific plans rather than being essential to the action's logic.\"\n    }\n  ]\n}",
+ "thinking": "",
+ "parsed": {
+  "action": "act3",
+  "decisions": [
+   {
+    "literal": "(pr5 ?v1 ?v2)",
+    "verdict": "keep",
+    "rationale": "This condition is explicitly listed as a requirement in the learned action effects and represents a necessary precondition for the transition."
+   },
+   {
+    "literal": "(pr6 ?v2 ?v3)",
+    "verdict": "keep",
+    "rationale": "This condition is explicitly listed as a requirement in the learned action effects, indicating it must hold before act3 can execute to produce its add effect."
+   },
+   {
+    "literal": "(pr3 ?v3)",
+    "verdict": "drop",
+    "rationale": "Although this predicate holds for all observed executions of v3 in the initial states, it is not listed as a requirement or effect by the object state machine analysis and likely represents a static property of specific objects rather than a functional precondition."
+   },
+   {
+    "literal": "(pr7 ?v2)",
+    "verdict": "drop",
+    "rationale": "This predicate holds for all observed executions but is not identified as a requirement by the state machine analysis, suggesting it coincides with the initial states of these specific plans rather than being essential to the action's logic."
+   }
+  ]
+ },
+ "parse_error": null,
+ "elapsed_seconds": 25.278,
+ "timestamp": "2026-12-03T20:33:59+00:00",
+ "ollama_stats": {
+  "total_duration": 25277501023,
+  "load_duration": 204539672,
+  "prompt_eval_count": 1411,
+  "eval_count": 304,
+  "eval_duration": 24039661000,
+  "done_reason": "stop"
+ }
+}

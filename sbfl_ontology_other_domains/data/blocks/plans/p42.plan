@@ -1,0 +1,6 @@
+(unstack b2 b3)
+(put-down b2)
+(unstack b3 b0)
+(put-down b3)
+(unstack b0 b1)
+(stack b0 b3)

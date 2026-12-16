@@ -1,0 +1,4 @@
+(define (problem depot-12) (:domain depot)
+ (:objects depot0 - depot distributor0 - distributor truck0 truck1 - truck crate0 crate1 - crate pallet0 pallet1 - pallet hoist0 hoist1 - hoist)
+ (:init (at truck0 depot0) (at truck1 depot0) (at pallet0 depot0) (at hoist0 depot0) (available hoist0) (at pallet1 distributor0) (at hoist1 distributor0) (available hoist1) (at crate0 distributor0) (on crate0 pallet1) (at crate1 depot0) (on crate1 pallet0) (clear crate1) (clear crate0))
+ (:goal (and (on crate1 pallet1))))

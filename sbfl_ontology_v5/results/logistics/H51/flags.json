@@ -1,0 +1,18 @@
+[
+ {
+  "assertion_id": "UNLOAD-TRUCK.effect[3]",
+  "literal": "(not (at ?truck ?loc))",
+  "rules": {
+   "唯一狀態": "執行 unload-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+  "literal": "⊥",
+  "rules": {
+   "唯一狀態": "執行 unload-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+  },
+  "改過的動到固定的事": false
+ }
+]
