@@ -24,7 +24,6 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
 | `sbfl_ontology_v3/` | 修好規則 2，新增「拿掉又加回」「動到固定的事」 |
 | `sbfl_ontology_v4/` | 種類一樣的格子，改看動作前後的狀態 |
 | `sbfl_ontology_v5/` | **目前正式的方法**：「動到固定的事」跳過不帶參數的詞，並關掉「唯一狀態」 |
-| `sbfl_ontology_v6/` | 試驗：取不到名字的詞當成「不知道」。沒有採用（見下面） |
 | `sbfl_ontology_test_fi/` | 規則全部鎖住後，在 fault_injection 的 268 案上測試 |
 | `sbfl_ontology_locm2_trial/` | LOCM2 小試（Cresswell & Gregory 2011）。**還沒做完**：程式和論文例子的測試完成，blocks 的草稿建好了，rovers 還沒跑、也還沒對答案 |
 
@@ -42,7 +41,6 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
 | 另外 90 案（miconic、freecell、tidybot） | 15.67 | **14.22；10/17/38** |
 
 - 178 案裡，54 案變好、34 案變差、90 案一樣。maze、hiking、driverlog 進步明顯；rovers、barman、tpp 幾乎沒有進步或變差多於變好。
-- **v6** 在 178 案從 10.72 進步到 10.46，但 Logistics 從 1.20 變成 2.20、86 案從 7.83 變成 8.38，所以沒有採用。
 
 ### 各條檢查準不準（178 案：標對的行數／標出來的行數）
 
@@ -73,10 +71,8 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
    python sbfl_ontology_v4/run.py
    python sbfl_ontology_v5/run.py
    python sbfl_ontology_test_fi/run.py
-   python sbfl_ontology_v6/rank_v6.py
    python sbfl_ontology_locm2_trial/test_locm2.py
    ```
-   v6 要放在 268 案之後，因為它要用 268 案產生的 tidybot 草稿。
 
 在 Windows、Python 3.10.11 上從乾淨的複本照上面的步驟跑過一次（2026-12-16）：排名、成績和報告都和這裡存的一模一樣；重新產生的 30 份 tidybot 草稿也和原本的一樣。`sbfl_ontology_test_fi/run.py` 會重新抄一次考題到 `data/`，git 可能會說這些檔案改了，其實只是換行字元不同，內容一樣。
 
