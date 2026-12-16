@@ -58,11 +58,34 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
 
 「拿掉又加回」的 0／177 不能直接解讀成這條規則沒用：出題程式會擋掉「同時新增又刪除同一條」的錯誤，所以 178 案裡本來就沒有這種錯；177 行是 rovers 正確 Domain 本來就有的 6 行，在 30 案裡重複出現。
 
+## 怎麼重跑
+
+程式裡的路徑都是從 repo 的最上層資料夾往下找，下載到哪裡都可以跑。
+
+1. 需要 Python 3.10 和 macq 0.4.1（`pip install macq==0.4.1`）。
+2. 268 案的評分要用錯誤注入的答案，請先把另一個 repo 下載到 `fault_injection/`：
+   ```
+   git clone https://github.com/celiaabeja77/pddl-domain-fault-injection fault_injection
+   ```
+3. 在 repo 最上層，照這個順序跑：
+   ```
+   python sbfl_ontology_v3/run.py
+   python sbfl_ontology_v4/run.py
+   python sbfl_ontology_v5/run.py
+   python sbfl_ontology_test_fi/run.py
+   python sbfl_ontology_v6/rank_v6.py
+   python sbfl_ontology_locm2_trial/test_locm2.py
+   ```
+   v6 要放在 268 案之後，因為它要用 268 案產生的 tidybot 草稿。
+
+在 Windows、Python 3.10.11 上從乾淨的複本照上面的步驟跑過一次（2026-12-16）：排名、成績和報告都和這裡存的一模一樣；重新產生的 30 份 tidybot 草稿也和原本的一樣。`sbfl_ontology_test_fi/run.py` 會重新抄一次考題到 `data/`，git 可能會說這些檔案改了，其實只是換行字元不同，內容一樣。
+
+`sbfl_ontology_llm/` 裡呼叫 LLM 的部分是在學校主機（Python 3.12）跑的，這份說明不包含它。
+
 ## 要注意的地方
 
 - **Logistics 30 案和其他 86 案是看過結果後才改規則的**，成績會偏好。178 案在測試時是第一次看，比較公平；但現在也看過了，之後要用沒看過的題目再測。
 - 錯誤都是程式自動改一行產生的，不是真人寫錯的。目前的成績只有「正例」（正確的計畫在錯誤 Domain 上會失敗），「反例」還沒用這套方法測。
-- **路徑是寫死的**。程式原本放在 `C:\Users\USER\Documents\ChatGPT\PDDL ontology\`（`experiments/`、`logistics_assertion_sbfl/`、`sbfl_ontology_llm/`、`sbfl_ontology_locm/`、`sbfl_ontology_hier/`、`sbfl_ontology_other_domains/`）和 `D:\`（其他資料夾），各資料夾的 `*_paths.py` 會互相引用。要重跑時，請先改這些路徑。
 - LOCM 的結果和 Python 的雜湊種子有關，所有程式都固定 `PYTHONHASHSEED=0`。
 - LOCM 用 macq 0.4.1，並修了 3 個錯誤，說明在 `sbfl_ontology_llm/locm_patched.py` 開頭。
 - 沒有放上來的檔案：`sbfl_ontology_test_fi/results/tidybot/*/ontology_base.json`（每份約 11 MB），可以用 `sbfl_ontology_test_fi/rank_fi.py` 重新產生。
