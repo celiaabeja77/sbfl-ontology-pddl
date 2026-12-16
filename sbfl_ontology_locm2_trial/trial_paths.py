@@ -11,7 +11,7 @@ if os.environ.get("PYTHONHASHSEED") != "0":
     sys.exit(subprocess.run([sys.executable, "-B", *sys.argv], env=dict(os.environ, PYTHONHASHSEED="0")).returncode)
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path(r"C:\Users\USER\Documents\ChatGPT\PDDL ontology")
+ROOT = HERE.parent  # repo 的最上層資料夾（不管下載到哪裡都能找到）
 sys.path.insert(1, str(ROOT / "sbfl_ontology_llm"))   # 借用：LOCM、取名字、讀 PDDL
 
 OUT = HERE / "results"
@@ -19,10 +19,10 @@ TRACE_IDS = ["S1", "S2", "F1", "F2"]
 # 小試只用這兩個 domain。兩個之前都看過結果，所以這不是公平考試，只是看 LOCM2 有沒有用。
 DATA = {
     "blocks": ROOT / "sbfl_ontology_other_domains" / "data" / "blocks",
-    "rovers": Path(r"D:\sbfl_ontology_test_fi\data\rovers"),
+    "rovers": ROOT / "sbfl_ontology_test_fi" / "data" / "rovers",
 }
 # 之前存好的草稿，用來確認這裡的 LOCM 和之前一模一樣
 OLD_DRAFT = {
     "blocks": ROOT / "sbfl_ontology_other_domains" / "results" / "blocks",
-    "rovers": Path(r"D:\sbfl_ontology_test_fi\results\rovers"),
+    "rovers": ROOT / "sbfl_ontology_test_fi" / "results" / "rovers",
 }

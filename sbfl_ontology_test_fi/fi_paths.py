@@ -4,10 +4,11 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True  # 不要在別的資料夾留下 __pycache__
 HERE = Path(__file__).resolve().parent
-ROOT = Path(r"C:\Users\USER\Documents\ChatGPT\PDDL ontology")
+ROOT = HERE.parent  # repo 的最上層資料夾（不管下載到哪裡都能找到）
 FI = ROOT / "fault_injection" / "output"  # 考試題目：fault_injection 主要組的正例
+# （這個資料夾不在本 repo，要先下載 https://github.com/celiaabeja77/pddl-domain-fault-injection 到 fault_injection/）
 # 借用的程式（只讀）：各版本的檢查、草稿和規則 1～5、SBFL、換 domain 測試的 SBFL 算法
-for folder in (r"D:\sbfl_ontology_v5", r"D:\sbfl_ontology_v4", r"D:\sbfl_ontology_v3",
+for folder in (str(ROOT / "sbfl_ontology_v5"), str(ROOT / "sbfl_ontology_v4"), str(ROOT / "sbfl_ontology_v3"),
                str(ROOT / "sbfl_ontology_hier"), str(ROOT / "sbfl_ontology_locm"),
                str(ROOT / "sbfl_ontology_llm"), str(ROOT / "logistics_assertion_sbfl"),
                str(ROOT / "sbfl_ontology_other_domains")):

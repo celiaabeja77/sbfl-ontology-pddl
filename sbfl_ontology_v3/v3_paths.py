@@ -1,5 +1,5 @@
 # 【這支程式在做什麼】共用的路徑，給這個資料夾的其他程式用。
-# 原本的資料夾都在 C 槽，這裡只讀不寫；所有輸出都寫在這個資料夾的 results/ 裡。
+# 借用的資料夾都只讀不寫；所有輸出都寫在這個資料夾的 results/ 裡。
 import sys
 from pathlib import Path
 
@@ -7,8 +7,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 
 HERE = Path(__file__).resolve().parent
-# 專案資料夾（C 槽）
-ROOT = Path(r"C:\Users\USER\Documents\ChatGPT\PDDL ontology")
+ROOT = HERE.parent  # repo 的最上層資料夾（不管下載到哪裡都能找到）
 # 借用的程式：草稿和規則 1～5、LOCM 規則、上一版的兩個改動、SBFL
 for folder in ("sbfl_ontology_hier", "sbfl_ontology_locm", "sbfl_ontology_llm", "logistics_assertion_sbfl"):
     sys.path.insert(1, str(ROOT / folder))

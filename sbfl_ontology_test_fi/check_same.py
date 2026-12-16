@@ -11,10 +11,10 @@ from tools_json import read_json
 
 OTHER = P.ROOT / "sbfl_ontology_other_domains"
 # 方法 → (存好的資料夾, 檔名)
-OLD = {"sbfl": ("D:/sbfl_ontology_v3", "sbfl"), "base": ("D:/sbfl_ontology_v3", "base"),
-       "locm": ("D:/sbfl_ontology_v3", "now"), "hier": ("D:/sbfl_ontology_v3", "prev"),
-       "v3": ("D:/sbfl_ontology_v3", "all"), "v4": ("D:/sbfl_ontology_v5", "v4"),
-       "v5_keep": ("D:/sbfl_ontology_v5", "v5_fix_static"), "v5_drop": ("D:/sbfl_ontology_v5", "v5")}
+OLD = {"sbfl": (str(P.ROOT / "sbfl_ontology_v3"), "sbfl"), "base": (str(P.ROOT / "sbfl_ontology_v3"), "base"),
+       "locm": (str(P.ROOT / "sbfl_ontology_v3"), "now"), "hier": (str(P.ROOT / "sbfl_ontology_v3"), "prev"),
+       "v3": (str(P.ROOT / "sbfl_ontology_v3"), "all"), "v4": (str(P.ROOT / "sbfl_ontology_v5"), "v4"),
+       "v5_keep": (str(P.ROOT / "sbfl_ontology_v5"), "v5_fix_static"), "v5_drop": (str(P.ROOT / "sbfl_ontology_v5"), "v5")}
 
 
 def main():

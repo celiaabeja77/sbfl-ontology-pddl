@@ -1,5 +1,5 @@
 # 【這支程式在做什麼】總開關：抄考題 → 排名 → 排完才對答案。哪一步失敗就停下來。
-# 執行：python D:\sbfl_ontology_test_fi\run.py；結果在 results\report.md
+# 執行：python sbfl_ontology_test_fi/run.py；結果在 results\report.md
 import os
 import subprocess
 import sys

@@ -1,5 +1,5 @@
 # 【這支程式在做什麼】總開關：先排名，排完才對答案。哪一步失敗就停下來。
-# 執行方式：python D:\sbfl_ontology_v3\run.py；結果在 results\report.md
+# 執行方式：python sbfl_ontology_v3/run.py；結果在 results\report.md
 import os
 import subprocess
 import sys

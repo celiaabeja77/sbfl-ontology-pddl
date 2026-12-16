@@ -5,8 +5,8 @@ from pathlib import Path
 sys.dont_write_bytecode = True  # 不要在別的資料夾留下 __pycache__
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "results"
-FI_HOME = Path(r"D:\sbfl_ontology_test_fi")   # 新的 268 案（草稿、SBFL 都用那邊存好的）
-V5_HOME = Path(r"D:\sbfl_ontology_v5")        # Logistics 和其他 86 案的 v5
+FI_HOME = HERE.parent / "sbfl_ontology_test_fi"   # 新的 268 案（草稿、SBFL 都用那邊存好的）
+V5_HOME = HERE.parent / "sbfl_ontology_v5"      # Logistics 和其他 86 案的 v5
 sys.path.insert(1, str(FI_HOME))
 import fi_paths as FI  # noqa: E402
 sys.path.insert(1, str(V5_HOME))

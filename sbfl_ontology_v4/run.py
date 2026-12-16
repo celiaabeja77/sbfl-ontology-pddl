@@ -1,4 +1,4 @@
-# 【這支程式在做什麼】總開關：先排名，排完才對答案。執行：python D:\sbfl_ontology_v4\run.py
+# 【這支程式在做什麼】總開關：先排名，排完才對答案。執行：python sbfl_ontology_v4/run.py
 import os
 import subprocess
 import sys
