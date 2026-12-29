@@ -1,0 +1,7 @@
+(sendtohome-b s2 s n2 s0 n0 n3 n4)
+(sendtohome-b h2 h n2 h0 n0 n4 n5)
+(sendtofree c2 sa n4 n3)
+(sendtofree sa d2 n3 n2)
+(sendtohome-b d2 d n2 d0 n0 n5 n6)
+(newcolfromfreecell c2 n6 n5 n2 n3)
+(sendtohome-b c2 c n2 c0 n0 n5 n6)

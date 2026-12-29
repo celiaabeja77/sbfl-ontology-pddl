@@ -25,7 +25,9 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
 | `sbfl_ontology_v4/` | 種類一樣的格子，改看動作前後的狀態 |
 | `sbfl_ontology_v5/` | **目前正式的方法**：「動到固定的事」跳過不帶參數的詞，並關掉「唯一狀態」 |
 | `sbfl_ontology_test_fi/` | 規則全部鎖住後，在 fault_injection 的 268 案上測試 |
-| `sbfl_ontology_locm2_trial/` | LOCM2 小試（Cresswell & Gregory 2011）。**還沒做完**：程式和論文例子的測試完成，blocks 的草稿建好了，rovers 還沒跑、也還沒對答案 |
+| `sbfl_ontology_test_neg/` | 用反例（不該成功卻成功的計畫）測 v5，130 案 |
+| `sbfl_ontology_locm2_trial/` | 把學草稿的 LOCM 換成 LOCM2（Cresswell & Gregory 2011），再用 v5 排名 |
+| `sbfl_ontology_sumo/` | v5 再加上 SUMO（公開的常識知識庫）的檢查。資料夾自己帶齊輸入，可以單獨拿走 |
 
 各資料夾裡的 `README.md` 有更詳細的說明。程式裡標【參考文獻】的是照論文做的，標【自己的設計】的是我們自己定的。
 
@@ -56,32 +58,69 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
 
 「拿掉又加回」的 0／177 不能直接解讀成這條規則沒用：出題程式會擋掉「同時新增又刪除同一條」的錯誤，所以 178 案裡本來就沒有這種錯；177 行是 rovers 正確 Domain 本來就有的 6 行，在 30 案裡重複出現。
 
-## 怎麼重跑
+### 其他試驗（都沒有放進 v5）
 
-程式裡的路徑都是從 repo 的最上層資料夾往下找，下載到哪裡都可以跑。
+| 試驗 | 結果（期望名次） |
+|---|---|
+| 反例（正式考試 80 案） | SBFL 28.73，v5 28.73，整體沒有幫助 |
+| 加上 SUMO（178 案） | v5 10.72 → 10.68，幫助很小 |
+| LOCM 換成 LOCM2 | blocks 20 案 5.53 → 6.05，rovers 30 案 21.72 不變 |
 
-1. 需要 Python 3.10 和 macq 0.4.1（`pip install macq==0.4.1`）。
-2. 268 案的評分要用錯誤注入的答案，請先把另一個 repo 下載到 `fault_injection/`：
-   ```
-   git clone https://github.com/celiaabeja77/pddl-domain-fault-injection fault_injection
-   ```
-3. 在 repo 最上層，照這個順序跑：
-   ```
-   python sbfl_ontology_v3/run.py
-   python sbfl_ontology_v4/run.py
-   python sbfl_ontology_v5/run.py
-   python sbfl_ontology_test_fi/run.py
-   python sbfl_ontology_locm2_trial/test_locm2.py
-   ```
+## 怎麼跑
 
-在 Windows、Python 3.10.11 上從乾淨的複本照上面的步驟跑過一次（2026-12-16）：排名、成績和報告都和這裡存的一模一樣；重新產生的 30 份 tidybot 草稿也和原本的一樣。`sbfl_ontology_test_fi/run.py` 會重新抄一次考題到 `data/`，git 可能會說這些檔案改了，其實只是換行字元不同，內容一樣。
+**需要：** Python 3.10、git，不需要 GPU。請用 3.10，其他版本（例如 3.12）學出來的草稿可能不同，成績會對不上。只在 Windows 測過。程式裡的路徑都從 repo 最上層往下找，下載到哪裡都可以跑。
 
-`sbfl_ontology_llm/` 裡呼叫 LLM 的部分是在學校主機（Python 3.12）跑的，這份說明不包含它。
+### 1. 下載和安裝
+
+一行一行執行。第 3 行會把考題下載到 `fault_injection/`，資料夾名稱不能改。
+
+```
+git clone https://github.com/celiaabeja77/sbfl-ontology-pddl
+cd sbfl-ontology-pddl
+git clone https://github.com/celiaabeja77/pddl-domain-fault-injection fault_injection
+python -m pip install -r requirements.txt
+```
+
+### 2. 先跑 v5（不到 1 分鐘）
+
+Logistics 30 案和其他 5 個 domain 86 案。後一版會讀前一版的結果，所以要照順序跑。
+
+```
+python sbfl_ontology_v3/run.py
+python sbfl_ontology_v4/run.py
+python sbfl_ontology_v5/run.py
+```
+
+看 `sbfl_ontology_v5/results/report.md`：v5 那一欄，Logistics 應該是 **1.20**，其他 5 個合計是 **7.83**。
+
+### 3. 再跑公平測試 268 案（約 10 分鐘）
+
+```
+python sbfl_ontology_test_fi/run.py
+```
+
+看 `sbfl_ontology_test_fi/results/report.md`：「真正的考試」178 案，SBFL-only 應該是 **11.97**，「v5（關掉唯一狀態）」是 **10.72**。
+
+### 4. 其他試驗（想看再跑）
+
+| 指令 | 時間 | 結果在哪 |
+|---|---|---|
+| `python sbfl_ontology_test_neg/run.py` | 約 6 分鐘 | `sbfl_ontology_test_neg/results/report.md` |
+| `python sbfl_ontology_sumo/rank_sumo.py`，再跑 `python sbfl_ontology_sumo/evaluate_sumo.py` | 不到 1 分鐘 | `sbfl_ontology_sumo/results/report.md` |
+| `python sbfl_ontology_locm2_trial/rank_locm2.py`，再跑 `python sbfl_ontology_locm2_trial/evaluate_rank.py` | 不到 1 分鐘 | `sbfl_ontology_locm2_trial/results/rank_report.md` |
+
+- 只想看成績不用跑，每個資料夾的 `results/` 已經放了跑好的結果。
+- LOCM2 那一列用的是存好的草稿。要從頭學草稿，先跑 `build_drafts.py`，會慢很多。
+- 重跑後 `git status` 可能會列出很多檔案，大多只是換行字元不同。
+
+2026-12-29 在 Windows、Python 3.10 的全新環境，照上面的步驟從頭跑過，成績和這裡存的一樣。
+
+需要 LLM 的部分（`sbfl_ontology_llm/` 的取名字、`sbfl_ontology_sumo/` 的 LLM 對詞）要有 Ollama 和 qwen3.5:27b，上面的步驟都用不到。
 
 ## 要注意的地方
 
 - **Logistics 30 案和其他 86 案是看過結果後才改規則的**，成績會偏好。178 案在測試時是第一次看，比較公平；但現在也看過了，之後要用沒看過的題目再測。
-- 錯誤都是程式自動改一行產生的，不是真人寫錯的。目前的成績只有「正例」（正確的計畫在錯誤 Domain 上會失敗），「反例」還沒用這套方法測。
+- 錯誤都是程式自動改一行產生的，不是真人寫錯的。上面的主要結果都是「正例」（正確的計畫在錯誤 Domain 上會失敗）；「反例」另外測，見 `sbfl_ontology_test_neg/`，其中 childsnack 15 案跑不起來。
 - LOCM 的結果和 Python 的雜湊種子有關，所有程式都固定 `PYTHONHASHSEED=0`。
 - LOCM 用 macq 0.4.1，並修了 3 個錯誤，說明在 `sbfl_ontology_llm/locm_patched.py` 開頭。
-- 沒有放上來的檔案：`sbfl_ontology_test_fi/results/tidybot/*/ontology_base.json`（每份約 11 MB），可以用 `sbfl_ontology_test_fi/rank_fi.py` 重新產生。
+- 沒有放上來的檔案：`sbfl_ontology_test_fi` 和 `sbfl_ontology_test_neg` 裡 tidybot 的 `ontology_base.json`（每份約 11 MB），跑各自的 `run.py` 就會重新產生。

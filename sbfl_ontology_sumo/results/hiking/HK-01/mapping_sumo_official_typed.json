@@ -1,0 +1,42 @@
+{
+ "method": "official_typed",
+ "actions": {
+  "walk": {
+   "verb": "walk",
+   "kind": "MOVE",
+   "params": {
+    "?from": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    },
+    "?to": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  },
+  "climb": {
+   "verb": "climb",
+   "kind": "MOVE",
+   "params": {
+    "?from": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    },
+    "?to": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  }
+ },
+ "relations": {}
+}

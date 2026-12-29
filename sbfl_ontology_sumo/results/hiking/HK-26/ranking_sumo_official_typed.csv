@@ -1,0 +1,15 @@
+assertion_id,literal,ochiai,第一順位,第二順位,規則1～5分數,best_rank,worst_rank
+climb.effect[1],(isgoal ?to),1.0,0,0,2,1,1
+climb.precondition[1],(isHill ?to),1.0,0,0,0,2,7
+climb.precondition[2],(at ?from),1.0,0,0,0,2,7
+climb.precondition[3],(adjacent ?from ?to),1.0,0,0,0,2,7
+climb.effect[2],(not (at ?from)),1.0,0,0,0,2,7
+climb.add_effect_slot,⊥,1.0,0,0,0,2,7
+climb.precondition[4],(not (isWater ?from)),1.0,0,0,0,2,7
+walk.precondition[2],(at ?from),0.7071067811865475,0,0,0,8,14
+walk.precondition[3],(adjacent ?from ?to),0.7071067811865475,0,0,0,8,14
+walk.effect[1],(at ?to),0.7071067811865475,0,0,0,8,14
+walk.effect[2],(not (at ?from)),0.7071067811865475,0,0,0,8,14
+walk.add_effect_slot,⊥,0.7071067811865475,0,0,0,8,14
+walk.precondition[1],(not (isHill ?to)),0.7071067811865475,0,0,0,8,14
+walk.precondition[4],(not (isWater ?from)),0.7071067811865475,0,0,0,8,14

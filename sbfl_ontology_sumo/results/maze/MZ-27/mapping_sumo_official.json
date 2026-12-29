@@ -1,0 +1,110 @@
+{
+ "method": "official",
+ "actions": {
+  "move-up": {
+   "verb": "move",
+   "kind": "MOVE",
+   "params": {
+    "?p": {
+     "words": [
+      "player"
+     ],
+     "category": "OTHER"
+    },
+    "?from": {
+     "words": [
+      "from",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?to": {
+     "words": [
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "move-down": {
+   "verb": "move",
+   "kind": "MOVE",
+   "params": {
+    "?p": {
+     "words": [
+      "player",
+      "oriented",
+      "right"
+     ],
+     "category": "PLACE"
+    },
+    "?from": {
+     "words": [
+      "from",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?to": {
+     "words": [
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "move-left": {
+   "verb": "move",
+   "kind": "MOVE",
+   "params": {
+    "?p": {
+     "words": [
+      "player"
+     ],
+     "category": "OTHER"
+    },
+    "?from": {
+     "words": [
+      "from",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?to": {
+     "words": [
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "move-right": {
+   "verb": "move",
+   "kind": "MOVE",
+   "params": {
+    "?p": {
+     "words": [
+      "player"
+     ],
+     "category": "OTHER"
+    },
+    "?from": {
+     "words": [
+      "from",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?to": {
+     "words": [
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  }
+ },
+ "relations": {
+  "at": "located"
+ }
+}

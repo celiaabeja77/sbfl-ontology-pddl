@@ -1,0 +1,6 @@
+{
+ "group": "logistics",
+ "domain": "logistics",
+ "case": "H51",
+ "base": "D:\\sbfl-ontology-pddl\\sbfl_ontology_sumo\\data\\logistics\\H51\\ranking_v5.csv"
+}

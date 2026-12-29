@@ -1,0 +1,11 @@
+{
+ "key": "11aa0f3784a5a60cb10d",
+ "prompt": "You map the vocabulary of a PDDL planning domain to concepts of the SUMO upper ontology.\nSUMO definitions:\n- TransportationDevice / Vehicle: \"a Device which serves as the instrument in a Transportation Process which carries the patient of the Process from one point to another\", e.g. cars, trucks, ferries, airplanes.\n- Region: \"a topographic location\"; includes GeographicArea, City, Airport, places and positions.\n- Translocation: \"Motions in which an object moves from one place to another\" (Driving, Flying, Walking).\n- Putting: \"Processes where something is put in a location\" (the location is the destination).\n- Removing: \"Processes where something is taken away from a location\" (the location is the origin).\n- located: (located ?OBJ ?PLACE) — the object is at a place.\n- contains: (contains ?CONTAINER ?OBJ) — the object is inside a container or vehicle.\n\nDomain vocabulary (names only):\ntypes: place locatable level object depot market place truck goods locatable\npredicates:\n  (loaded ?g - goods ?t - truck ?l - level)\n  (ready-to-load ?g - goods ?m - market ?l - level)\n  (stored ?g - goods ?l - level)\n  (on-sale ?g - goods ?m - market ?l - level)\n  (next ?l1 - level ?l2 - level)\n  (at ?t - truck ?p - place)\n  (connected ?p1 - place ?p2 - place)\nactions:\n  drive(?t - truck ?from - place ?to - place)\n  load(?g - goods ?t - truck ?m - market ?l1 - level ?l2 - level ?l3 - level ?l4 - level)\n  unload(?g - goods ?t - truck ?d - depot ?l1 - level ?l2 - level ?l3 - level ?l4 - level)\n  buy(?t - truck ?g - goods ?m - market ?l1 - level ?l2 - level ?l3 - level ?l4 - level)\n\nAnswer with JSON only, in exactly this shape:\n{\"actions\": {\"<action name>\": {\"kind\": \"Translocation|Putting|Removing|None\",\n   \"params\": {\"<parameter name>\": \"Vehicle|Region|Other|Unknown\"}}},\n  \"predicates\": {\"<binary predicate name>\": \"located|contained|none\"}}\nRules: \"located\" means (p ?x ?y) says ?x is at place ?y. \"contained\" means (p ?x ?y) says ?x is inside vehicle or container ?y.\nGive \"Unknown\" or \"None\" when the names do not tell you. Use every action, parameter and binary predicate exactly as written.",
+ "model": {
+  "model": "qwen3.5:27b",
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 16384,
+  "think": false
+ }
+}

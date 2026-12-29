@@ -1,0 +1,6 @@
+{
+ "group": "fair178",
+ "domain": "rovers",
+ "case": "RV-07",
+ "base": "D:\\sbfl-ontology-pddl\\sbfl_ontology_sumo\\data\\rovers\\RV-07\\ranking_v5.csv"
+}

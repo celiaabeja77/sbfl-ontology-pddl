@@ -1,0 +1,86 @@
+assertion_id,literal,ochiai,第一順位,第二順位,規則1～5分數,best_rank,worst_rank
+navigate.precondition[1],(can_traverse ?x ?y ?z),0.8164965809277261,0,0,0,1,7
+navigate.precondition[2],(available ?x),0.8164965809277261,0,0,0,1,7
+navigate.precondition[3],(at ?x ?y),0.8164965809277261,0,0,0,1,7
+navigate.precondition[4],(visible ?y ?z),0.8164965809277261,0,0,0,1,7
+navigate.effect[1],(not (at ?x ?y)),0.8164965809277261,0,0,0,1,7
+navigate.effect[2],(at ?x ?z),0.8164965809277261,0,0,0,1,7
+navigate.add_effect_slot,⊥,0.8164965809277261,0,0,0,1,7
+sample_soil.precondition[1],(at ?x ?p),0.7071067811865475,0,0,0,8,41
+sample_soil.precondition[2],(at_soil_sample ?p),0.7071067811865475,0,0,0,8,41
+sample_soil.precondition[3],(equipped_for_soil_analysis ?x),0.7071067811865475,0,0,0,8,41
+sample_soil.precondition[4],(store_of ?s ?x),0.7071067811865475,0,0,0,8,41
+sample_soil.precondition[5],(empty ?s),0.7071067811865475,0,0,0,8,41
+sample_soil.precondition[6],(equipped_for_rock_analysis ?x),0.7071067811865475,0,0,4,8,41
+calibrate.precondition[1],(equipped_for_imaging ?r),0.7071067811865475,0,0,0,8,41
+calibrate.precondition[2],(calibration_target ?i ?t),0.7071067811865475,0,0,0,8,41
+calibrate.precondition[3],(at ?r ?w),0.7071067811865475,0,0,0,8,41
+calibrate.precondition[4],(visible_from ?t ?w),0.7071067811865475,0,0,0,8,41
+calibrate.precondition[5],(on_board ?i ?r),0.7071067811865475,0,0,0,8,41
+calibrate.effect[1],(calibrated ?i ?r),0.7071067811865475,0,0,0,8,41
+take_image.precondition[1],(calibrated ?i ?r),0.7071067811865475,0,0,0,8,41
+take_image.precondition[2],(on_board ?i ?r),0.7071067811865475,0,0,0,8,41
+take_image.precondition[3],(equipped_for_imaging ?r),0.7071067811865475,0,0,0,8,41
+take_image.precondition[4],(supports ?i ?m),0.7071067811865475,0,0,0,8,41
+take_image.precondition[5],(visible_from ?o ?p),0.7071067811865475,0,0,0,8,41
+take_image.precondition[6],(at ?r ?p),0.7071067811865475,1,0,0,8,41
+take_image.effect[1],(have_image ?r ?o ?m),0.7071067811865475,0,0,0,8,41
+take_image.effect[2],(not (calibrated ?i ?r)),0.7071067811865475,0,0,0,8,41
+communicate_image_data.precondition[1],(at ?r ?x),0.7071067811865475,1,0,0,8,41
+communicate_image_data.precondition[2],(at_lander ?l ?y),0.7071067811865475,0,0,0,8,41
+communicate_image_data.precondition[3],(have_image ?r ?o ?m),0.7071067811865475,0,0,0,8,41
+communicate_image_data.precondition[4],(visible ?x ?y),0.7071067811865475,0,0,0,8,41
+communicate_image_data.precondition[5],(available ?r),0.7071067811865475,0,0,0,8,41
+communicate_image_data.precondition[6],(channel_free ?l),0.7071067811865475,0,0,0,8,41
+communicate_image_data.effect[1],(not (available ?r)),0.7071067811865475,0,0,4,8,41
+communicate_image_data.effect[2],(not (channel_free ?l)),0.7071067811865475,0,0,4,8,41
+communicate_image_data.effect[3],(channel_free ?l),0.7071067811865475,0,1,0,8,41
+communicate_image_data.effect[4],(communicated_image_data ?o ?m),0.7071067811865475,0,0,0,8,41
+communicate_image_data.effect[5],(available ?r),0.7071067811865475,0,1,0,8,41
+calibrate.add_effect_slot,⊥,0.7071067811865475,0,0,0,8,41
+take_image.add_effect_slot,⊥,0.7071067811865475,0,0,0,8,41
+communicate_image_data.add_effect_slot,⊥,0.7071067811865475,0,0,0,8,41
+sample_rock.precondition[1],(at ?x ?p),0.4082482904638631,1,0,0,42,63
+sample_rock.precondition[2],(at_rock_sample ?p),0.4082482904638631,0,0,0,42,63
+sample_rock.precondition[3],(equipped_for_rock_analysis ?x),0.4082482904638631,0,0,0,42,63
+sample_rock.precondition[4],(store_of ?s ?x),0.4082482904638631,0,0,0,42,63
+sample_rock.precondition[5],(empty ?s),0.4082482904638631,0,0,0,42,63
+sample_rock.effect[1],(not (empty ?s)),0.4082482904638631,0,0,4,42,63
+sample_rock.effect[2],(full ?s),0.4082482904638631,0,0,0,42,63
+sample_rock.effect[3],(have_rock_analysis ?x ?p),0.4082482904638631,0,0,0,42,63
+sample_rock.effect[4],(not (at_rock_sample ?p)),0.4082482904638631,0,0,4,42,63
+communicate_rock_data.precondition[1],(at ?r ?x),0.4082482904638631,1,0,0,42,63
+communicate_rock_data.precondition[2],(at_lander ?l ?y),0.4082482904638631,0,0,0,42,63
+communicate_rock_data.precondition[3],(have_rock_analysis ?r ?p),0.4082482904638631,0,0,0,42,63
+communicate_rock_data.precondition[4],(visible ?x ?y),0.4082482904638631,0,0,0,42,63
+communicate_rock_data.precondition[5],(available ?r),0.4082482904638631,0,0,0,42,63
+communicate_rock_data.precondition[6],(channel_free ?l),0.4082482904638631,0,0,0,42,63
+communicate_rock_data.effect[1],(not (available ?r)),0.4082482904638631,0,0,4,42,63
+communicate_rock_data.effect[2],(not (channel_free ?l)),0.4082482904638631,0,0,4,42,63
+communicate_rock_data.effect[3],(channel_free ?l),0.4082482904638631,0,1,0,42,63
+communicate_rock_data.effect[4],(communicated_rock_data ?p),0.4082482904638631,0,0,0,42,63
+communicate_rock_data.effect[5],(available ?r),0.4082482904638631,0,1,0,42,63
+sample_rock.add_effect_slot,⊥,0.4082482904638631,0,0,0,42,63
+communicate_rock_data.add_effect_slot,⊥,0.4082482904638631,0,0,0,42,63
+sample_soil.effect[1],(not (empty ?s)),0.0,0,0,4,64,85
+sample_soil.effect[2],(full ?s),0.0,0,0,0,64,85
+sample_soil.effect[3],(have_soil_analysis ?x ?p),0.0,0,0,0,64,85
+sample_soil.effect[4],(not (at_soil_sample ?p)),0.0,0,0,4,64,85
+drop.precondition[1],(store_of ?y ?x),0.0,0,0,0,64,85
+drop.precondition[2],(full ?y),0.0,0,0,3,64,85
+drop.effect[1],(not (full ?y)),0.0,0,0,0,64,85
+drop.effect[2],(empty ?y),0.0,0,0,0,64,85
+communicate_soil_data.precondition[1],(at ?r ?x),0.0,0,0,0,64,85
+communicate_soil_data.precondition[2],(at_lander ?l ?y),0.0,0,0,0,64,85
+communicate_soil_data.precondition[3],(have_soil_analysis ?r ?p),0.0,0,0,0,64,85
+communicate_soil_data.precondition[4],(visible ?x ?y),0.0,0,0,0,64,85
+communicate_soil_data.precondition[5],(available ?r),0.0,0,0,0,64,85
+communicate_soil_data.precondition[6],(channel_free ?l),0.0,0,0,0,64,85
+communicate_soil_data.effect[1],(not (available ?r)),0.0,0,0,4,64,85
+communicate_soil_data.effect[2],(not (channel_free ?l)),0.0,0,0,4,64,85
+communicate_soil_data.effect[3],(channel_free ?l),0.0,0,1,0,64,85
+communicate_soil_data.effect[4],(communicated_soil_data ?p),0.0,0,0,0,64,85
+communicate_soil_data.effect[5],(available ?r),0.0,0,1,0,64,85
+sample_soil.add_effect_slot,⊥,0.0,0,0,0,64,85
+drop.add_effect_slot,⊥,0.0,0,0,3,64,85
+communicate_soil_data.add_effect_slot,⊥,0.0,0,0,0,64,85

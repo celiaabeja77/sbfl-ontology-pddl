@@ -1,0 +1,6860 @@
+{
+ "summary": {
+  "logistics": {
+   "v4": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 26,
+    "tie_top1": 30,
+    "strict_top3": 29,
+    "tie_top3": 30,
+    "strict_top5": 30,
+    "tie_top5": 30,
+    "mean_expected_rank": 1.1666666666666667,
+    "mean_top_group_size": 1.3333333333333333,
+    "gold_in_top_group": 30
+   },
+   "v5_no_unique": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 25,
+    "tie_top1": 30,
+    "strict_top3": 29,
+    "tie_top3": 30,
+    "strict_top5": 30,
+    "tie_top5": 30,
+    "mean_expected_rank": 1.2,
+    "mean_top_group_size": 1.4,
+    "gold_in_top_group": 30
+   },
+   "v5_fix_static": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 26,
+    "tie_top1": 30,
+    "strict_top3": 29,
+    "tie_top3": 30,
+    "strict_top5": 30,
+    "tie_top5": 30,
+    "mean_expected_rank": 1.1666666666666667,
+    "mean_top_group_size": 1.3333333333333333,
+    "gold_in_top_group": 30
+   },
+   "v5": {
+    "n_cases": 30,
+    "n_in_candidates": 30,
+    "strict_top1": 25,
+    "tie_top1": 30,
+    "strict_top3": 29,
+    "tie_top3": 30,
+    "strict_top5": 30,
+    "tie_top5": 30,
+    "mean_expected_rank": 1.2,
+    "mean_top_group_size": 1.4,
+    "gold_in_top_group": 30
+   }
+  },
+  "gripper": {
+   "v4": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 2,
+    "tie_top1": 7,
+    "strict_top3": 7,
+    "tie_top3": 14,
+    "strict_top5": 7,
+    "tie_top5": 14,
+    "mean_expected_rank": 7.428571428571429,
+    "mean_top_group_size": 1.3571428571428572,
+    "gold_in_top_group": 7
+   },
+   "v5_no_unique": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 2,
+    "tie_top1": 7,
+    "strict_top3": 7,
+    "tie_top3": 14,
+    "strict_top5": 7,
+    "tie_top5": 14,
+    "mean_expected_rank": 7.428571428571429,
+    "mean_top_group_size": 1.3571428571428572,
+    "gold_in_top_group": 7
+   },
+   "v5_fix_static": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 2,
+    "tie_top1": 7,
+    "strict_top3": 7,
+    "tie_top3": 14,
+    "strict_top5": 7,
+    "tie_top5": 14,
+    "mean_expected_rank": 7.428571428571429,
+    "mean_top_group_size": 1.3571428571428572,
+    "gold_in_top_group": 7
+   },
+   "v5": {
+    "n_cases": 14,
+    "n_in_candidates": 14,
+    "strict_top1": 2,
+    "tie_top1": 7,
+    "strict_top3": 7,
+    "tie_top3": 14,
+    "strict_top5": 7,
+    "tie_top5": 14,
+    "mean_expected_rank": 7.428571428571429,
+    "mean_top_group_size": 1.3571428571428572,
+    "gold_in_top_group": 7
+   }
+  },
+  "ferry": {
+   "v4": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 2,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.5,
+    "mean_top_group_size": 1.0,
+    "gold_in_top_group": 2
+   },
+   "v5_no_unique": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 2,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.5,
+    "mean_top_group_size": 1.0,
+    "gold_in_top_group": 2
+   },
+   "v5_fix_static": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.15625,
+    "mean_top_group_size": 1.1875,
+    "gold_in_top_group": 5
+   },
+   "v5": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 2,
+    "tie_top1": 5,
+    "strict_top3": 5,
+    "tie_top3": 16,
+    "strict_top5": 5,
+    "tie_top5": 16,
+    "mean_expected_rank": 9.15625,
+    "mean_top_group_size": 1.1875,
+    "gold_in_top_group": 5
+   }
+  },
+  "miconic": {
+   "v4": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 11,
+    "tie_top1": 19,
+    "strict_top3": 11,
+    "tie_top3": 19,
+    "strict_top5": 18,
+    "tie_top5": 20,
+    "mean_expected_rank": 2.375,
+    "mean_top_group_size": 2.65,
+    "gold_in_top_group": 19
+   },
+   "v5_no_unique": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 11,
+    "tie_top1": 20,
+    "strict_top3": 11,
+    "tie_top3": 20,
+    "strict_top5": 18,
+    "tie_top5": 20,
+    "mean_expected_rank": 2.3,
+    "mean_top_group_size": 3.6,
+    "gold_in_top_group": 20
+   },
+   "v5_fix_static": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 11,
+    "tie_top1": 19,
+    "strict_top3": 11,
+    "tie_top3": 19,
+    "strict_top5": 18,
+    "tie_top5": 20,
+    "mean_expected_rank": 2.375,
+    "mean_top_group_size": 2.65,
+    "gold_in_top_group": 19
+   },
+   "v5": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 11,
+    "tie_top1": 20,
+    "strict_top3": 11,
+    "tie_top3": 20,
+    "strict_top5": 18,
+    "tie_top5": 20,
+    "mean_expected_rank": 2.3,
+    "mean_top_group_size": 3.6,
+    "gold_in_top_group": 20
+   }
+  },
+  "blocks": {
+   "v4": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 10,
+    "strict_top3": 8,
+    "tie_top3": 16,
+    "strict_top5": 11,
+    "tie_top5": 18,
+    "mean_expected_rank": 6.0,
+    "mean_top_group_size": 2.05,
+    "gold_in_top_group": 10
+   },
+   "v5_no_unique": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 10,
+    "strict_top3": 8,
+    "tie_top3": 16,
+    "strict_top5": 11,
+    "tie_top5": 18,
+    "mean_expected_rank": 5.875,
+    "mean_top_group_size": 2.05,
+    "gold_in_top_group": 10
+   },
+   "v5_fix_static": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 15,
+    "strict_top3": 8,
+    "tie_top3": 18,
+    "strict_top5": 11,
+    "tie_top5": 18,
+    "mean_expected_rank": 5.65,
+    "mean_top_group_size": 4.4,
+    "gold_in_top_group": 15
+   },
+   "v5": {
+    "n_cases": 20,
+    "n_in_candidates": 20,
+    "strict_top1": 1,
+    "tie_top1": 15,
+    "strict_top3": 8,
+    "tie_top3": 18,
+    "strict_top5": 11,
+    "tie_top5": 18,
+    "mean_expected_rank": 5.525,
+    "mean_top_group_size": 4.15,
+    "gold_in_top_group": 15
+   }
+  },
+  "depot": {
+   "v4": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 3,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.4375,
+    "mean_top_group_size": 2.125,
+    "gold_in_top_group": 3
+   },
+   "v5_no_unique": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 1,
+    "tie_top1": 3,
+    "strict_top3": 1,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.65625,
+    "mean_top_group_size": 2.5625,
+    "gold_in_top_group": 3
+   },
+   "v5_fix_static": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 3,
+    "tie_top1": 3,
+    "strict_top3": 3,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.4375,
+    "mean_top_group_size": 2.125,
+    "gold_in_top_group": 3
+   },
+   "v5": {
+    "n_cases": 16,
+    "n_in_candidates": 16,
+    "strict_top1": 1,
+    "tie_top1": 3,
+    "strict_top3": 1,
+    "tie_top3": 10,
+    "strict_top5": 3,
+    "tie_top5": 16,
+    "mean_expected_rank": 16.65625,
+    "mean_top_group_size": 2.5625,
+    "gold_in_top_group": 3
+   }
+  },
+  "其他 5 個合計": {
+   "v4": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 19,
+    "tie_top1": 41,
+    "strict_top3": 34,
+    "tie_top3": 75,
+    "strict_top5": 44,
+    "tie_top5": 84,
+    "mean_expected_rank": 7.982558139534884,
+    "mean_top_group_size": 1.8953488372093024,
+    "gold_in_top_group": 41
+   },
+   "v5_no_unique": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 17,
+    "tie_top1": 42,
+    "strict_top3": 32,
+    "tie_top3": 76,
+    "strict_top5": 44,
+    "tie_top5": 84,
+    "mean_expected_rank": 7.976744186046512,
+    "mean_top_group_size": 2.197674418604651,
+    "gold_in_top_group": 42
+   },
+   "v5_fix_static": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 19,
+    "tie_top1": 49,
+    "strict_top3": 34,
+    "tie_top3": 77,
+    "strict_top5": 44,
+    "tie_top5": 84,
+    "mean_expected_rank": 7.837209302325581,
+    "mean_top_group_size": 2.4767441860465116,
+    "gold_in_top_group": 49
+   },
+   "v5": {
+    "n_cases": 86,
+    "n_in_candidates": 86,
+    "strict_top1": 17,
+    "tie_top1": 50,
+    "strict_top3": 32,
+    "tie_top3": 78,
+    "strict_top5": 44,
+    "tie_top5": 84,
+    "mean_expected_rank": 7.8313953488372094,
+    "mean_top_group_size": 2.7209302325581395,
+    "gold_in_top_group": 50
+   }
+  }
+ },
+ "per_case": [
+  {
+   "domain": "logistics",
+   "case": "H08",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "DRIVE-TRUCK.precondition[5]",
+     "literal": "(at ?truck ?loc-to)",
+     "rules": {
+      "狀態": "動作前，?truck 的狀態是 (at ?truck ?loc-from)，這裡寫成 (at ?truck ?loc-to)：種類一樣，但放的東西不同"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H15",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.precondition[5]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H21",
+   "type": "刪除",
+   "gold": "LOAD-TRUCK.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?obj ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H23",
+   "type": "刪除",
+   "gold": "DRIVE-TRUCK.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[1]",
+     "literal": "(not (at ?truck ?loc-from))",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "DRIVE-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H25",
+   "type": "刪除",
+   "gold": "UNLOAD-TRUCK.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[1]",
+     "literal": "(not (in ?obj ?truck))",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H26",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?obj ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(in ?truck ?obj)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第4類(?truck), 第1類(?obj)) 這種狀態",
+      "階層": "in 的第 1 格只能放 第1類(?obj)，這裡放了 第4類(?truck)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H28",
+   "type": "替換",
+   "gold": "UNLOAD-TRUCK.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.precondition[5]",
+     "literal": "(in ?truck ?obj)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第4類(?truck), 第1類(?obj)) 這種狀態",
+      "階層": "in 的第 1 格只能放 第1類(?obj)，這裡放了 第4類(?truck)"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H29",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[1]",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?truck ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(in ?obj ?truck)",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H32",
+   "type": "新增",
+   "gold": "DRIVE-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[3]",
+     "literal": "(not (in-city ?loc-from ?city))",
+     "rules": {
+      "動到固定的事": "in-city 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H33",
+   "type": "新增",
+   "gold": "DRIVE-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[3]",
+     "literal": "(not (in-city ?loc-to ?city))",
+     "rules": {
+      "動到固定的事": "in-city 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H34",
+   "type": "新增",
+   "gold": "FLY-AIRPLANE.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H35",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H36",
+   "type": "新增",
+   "gold": "DRIVE-TRUCK.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H38",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[2]",
+     "literal": "(at ?truck ?loc-from)",
+     "rules": {
+      "拿掉又加回": "drive-truck 拿掉 (at ?truck ?loc-from) 又加回同一條，等於沒有改變",
+      "狀態": "動作後，?truck 的狀態是 (at ?truck ?loc-to)，這裡寫成 (at ?truck ?loc-from)：種類一樣，但放的東西不同"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H40",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(at ?obj ?loc)",
+     "rules": {
+      "拿掉又加回": "load-truck 拿掉 (at ?obj ?loc) 又加回同一條，等於沒有改變"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H41",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.precondition[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H42",
+   "type": "替換",
+   "gold": "UNLOAD-TRUCK.precondition[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H43",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.precondition[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H44",
+   "type": "替換",
+   "gold": "LOAD-TRUCK.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[1]",
+     "literal": "(not (at ?obj ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.effect[2]",
+     "literal": "(at ?obj ?truck)",
+     "rules": {
+      "類別": "LOCM 沒看過 at(第1類(?obj), 第4類(?truck)) 這種狀態",
+      "階層": "at 的第 2 格只能放 第3類(?loc/?loc-from/?loc-to)，這裡放了 第4類(?truck)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H45",
+   "type": "替換",
+   "gold": "UNLOAD-TRUCK.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[1]",
+     "literal": "(not (in ?obj ?truck))",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[2]",
+     "literal": "(in ?obj ?loc)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第1類(?obj), 第3類(?loc/?loc-from/?loc-to)) 這種狀態",
+      "階層": "in 的第 2 格只能放 第2類(?airplane)、第4類(?truck)，這裡放了 第3類(?loc/?loc-from/?loc-to)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?obj 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H46",
+   "type": "替換",
+   "gold": "DRIVE-TRUCK.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[1]",
+     "literal": "(not (at ?truck ?loc-from))",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "DRIVE-TRUCK.effect[2]",
+     "literal": "(in ?truck ?loc-to)",
+     "rules": {
+      "類別": "LOCM 沒看過 in(第4類(?truck), 第3類(?loc/?loc-from/?loc-to)) 這種狀態",
+      "階層": "in 的第 1 格只能放 第1類(?obj)，這裡放了 第4類(?truck)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "DRIVE-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 drive-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H47",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H48",
+   "type": "新增",
+   "gold": "UNLOAD-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[3]",
+     "literal": "(not (OBJ ?obj))",
+     "rules": {
+      "動到固定的事": "obj 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H49",
+   "type": "新增",
+   "gold": "UNLOAD-AIRPLANE.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H50",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[3]",
+     "literal": "(not (at ?truck ?loc))",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "LOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 load-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H51",
+   "type": "新增",
+   "gold": "UNLOAD-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[3]",
+     "literal": "(not (at ?truck ?loc))",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "UNLOAD-TRUCK.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-truck 之後，?truck 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H52",
+   "type": "新增",
+   "gold": "UNLOAD-AIRPLANE.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-AIRPLANE.effect[3]",
+     "literal": "(not (at ?airplane ?loc))",
+     "rules": {
+      "唯一狀態": "執行 unload-airplane 之後，?airplane 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "UNLOAD-AIRPLANE.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload-airplane 之後，?airplane 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H53",
+   "type": "新增",
+   "gold": "LOAD-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "LOAD-TRUCK.effect[3]",
+     "literal": "(not (AIRPORT ?loc))",
+     "rules": {
+      "動到固定的事": "airport 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H54",
+   "type": "新增",
+   "gold": "UNLOAD-TRUCK.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "UNLOAD-TRUCK.effect[3]",
+     "literal": "(not (AIRPORT ?loc))",
+     "rules": {
+      "動到固定的事": "airport 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "logistics",
+   "case": "H55",
+   "type": "新增",
+   "gold": "UNLOAD-AIRPLANE.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-01",
+   "type": "新增",
+   "gold": "drop.effect[4]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 26,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 26,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 26,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 26,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-02",
+   "type": "新增",
+   "gold": "move.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-03",
+   "type": "新增",
+   "gold": "drop.effect[4]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-04",
+   "type": "新增",
+   "gold": "drop.effect[4]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-05",
+   "type": "刪除",
+   "gold": "drop.add_effect_slot",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-06",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-07",
+   "type": "替換",
+   "gold": "move.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-08",
+   "type": "替換",
+   "gold": "drop.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-09",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "drop.effect[2]",
+     "literal": "(free ?room)",
+     "rules": {
+      "階層": "free 的第 1 格只能放 第3類(?gripper)，這裡放了 第2類(?from/?room/?to)"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-10",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "drop.effect[2]",
+     "literal": "(room ?gripper)",
+     "rules": {
+      "階層": "room 的第 1 格只能放 第2類(?from/?room/?to)，這裡放了 第3類(?gripper)"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-11",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-12",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-13",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "gripper",
+   "case": "gripper-14",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-01",
+   "type": "新增",
+   "gold": "debark.effect[4]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-02",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "sail.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-03",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 2,
+    "expected": 2.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 2,
+    "expected": 2.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-04",
+   "type": "新增",
+   "gold": "debark.effect[4]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 3,
+    "expected": 3.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 3,
+    "expected": 3.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-05",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 25,
+    "expected": 14.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 25,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-06",
+   "type": "新增",
+   "gold": "sail.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 17,
+    "expected": 9.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 17,
+    "expected": 9.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 17,
+    "expected": 9.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 17,
+    "expected": 9.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-07",
+   "type": "刪除",
+   "gold": "debark.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 23,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-08",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-09",
+   "type": "替換",
+   "gold": "sail.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "sail.effect[2]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-10",
+   "type": "替換",
+   "gold": "debark.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 3,
+    "expected": 3.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 3,
+    "expected": 3.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-11",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-12",
+   "type": "替換",
+   "gold": "sail.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-13",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-14",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-15",
+   "type": "替換",
+   "gold": "debark.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "ferry",
+   "case": "ferry-16",
+   "type": "替換",
+   "gold": "debark.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[3]",
+     "literal": "(not (empty-ferry))",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "debark.effect[2]",
+     "literal": "(empty-ferry)",
+     "rules": {
+      "動到固定的事": "empty-ferry 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 24,
+    "expected": 13.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 24,
+    "expected": 13.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-01",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[5]",
+     "literal": "(origin ?f1 ?f2)",
+     "rules": {
+      "階層": "origin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-02",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-03",
+   "type": "新增",
+   "gold": "up.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-04",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[5]",
+     "literal": "(above ?f1 ?f2)",
+     "rules": {
+      "狀態": "動作前，?f2 的狀態是 (above ?f2 ?f1)，這裡寫成 (above ?f1 ?f2)：種類一樣，但放的東西不同"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-05",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-06",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-07",
+   "type": "新增",
+   "gold": "depart.effect[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 22,
+    "expected": 13.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 22,
+    "expected": 11.5,
+    "top_group_size": 22,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 22,
+    "expected": 13.0,
+    "top_group_size": 3,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 22,
+    "expected": 11.5,
+    "top_group_size": 22,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-08",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-09",
+   "type": "新增",
+   "gold": "down.precondition[5]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[5]",
+     "literal": "(destin ?f2 ?f1)",
+     "rules": {
+      "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-10",
+   "type": "刪除",
+   "gold": "up.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-11",
+   "type": "刪除",
+   "gold": "down.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 6,
+    "expected": 3.5,
+    "top_group_size": 6,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-12",
+   "type": "替換",
+   "gold": "down.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[2]",
+     "literal": "(above ?f1 ?f2)",
+     "rules": {
+      "狀態": "動作前，?f2 的狀態是 (above ?f2 ?f1)，這裡寫成 (above ?f1 ?f2)：種類一樣，但放的東西不同"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-13",
+   "type": "替換",
+   "gold": "up.precondition[3]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-14",
+   "type": "替換",
+   "gold": "up.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "up.precondition[2]",
+     "literal": "(destin ?f2 ?f1)",
+     "rules": {
+      "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-15",
+   "type": "替換",
+   "gold": "down.precondition[3]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[3]",
+     "literal": "(destin ?f2 ?f1)",
+     "rules": {
+      "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-16",
+   "type": "替換",
+   "gold": "down.precondition[4]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[4]",
+     "literal": "(destin ?f2 ?f1)",
+     "rules": {
+      "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-17",
+   "type": "替換",
+   "gold": "down.precondition[1]",
+   "flags": [
+    {
+     "assertion_id": "down.precondition[1]",
+     "literal": "(origin ?f1 ?f2)",
+     "rules": {
+      "階層": "origin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-18",
+   "type": "替換",
+   "gold": "up.effect[1]",
+   "flags": [
+    {
+     "assertion_id": "up.effect[1]",
+     "literal": "(destin ?f1 ?f2)",
+     "rules": {
+      "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)",
+      "動到固定的事": "destin 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-19",
+   "type": "替換",
+   "gold": "up.precondition[4]",
+   "flags": [
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "miconic",
+   "case": "miconic-20",
+   "type": "替換",
+   "gold": "down.effect[1]",
+   "flags": [
+    {
+     "assertion_id": "down.effect[1]",
+     "literal": "(destin ?f2 ?f1)",
+     "rules": {
+      "階層": "destin 的第 1 格只能放 第2類(?p)，這裡放了 第1類(?f/?f1/?f2)",
+      "動到固定的事": "destin 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "board.effect[1]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[2]",
+     "literal": "(passenger ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "depart.precondition[5]",
+     "literal": "(boarded ?p)",
+     "rules": {
+      "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-01",
+   "type": "新增",
+   "gold": "pick-up.precondition[4]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 10,
+    "expected": 6.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 10,
+    "expected": 6.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 10,
+    "expected": 5.5,
+    "top_group_size": 10,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 10,
+    "expected": 5.5,
+    "top_group_size": 10,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-02",
+   "type": "新增",
+   "gold": "stack.precondition[3]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 32,
+    "expected": 18.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 32,
+    "expected": 18.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 32,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-03",
+   "type": "新增",
+   "gold": "unstack.precondition[4]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-04",
+   "type": "新增",
+   "gold": "unstack.effect[6]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 19,
+    "expected": 11.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 19,
+    "expected": 11.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 19,
+    "expected": 10.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 19,
+    "expected": 10.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-05",
+   "type": "新增",
+   "gold": "stack.effect[6]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[1]",
+     "literal": "(not (holding ?x))",
+     "rules": {
+      "唯一狀態": "執行 put-down 之後，?x 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[2]",
+     "literal": "(clear ?x)",
+     "rules": {
+      "動到固定的事": "clear 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[4]",
+     "literal": "(ontable ?x)",
+     "rules": {
+      "動到固定的事": "ontable 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "stack.effect[2]",
+     "literal": "(not (clear ?y))",
+     "rules": {
+      "動到固定的事": "clear 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "stack.effect[3]",
+     "literal": "(clear ?x)",
+     "rules": {
+      "動到固定的事": "clear 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[5]",
+     "literal": "(on ?x ?y)",
+     "rules": {
+      "唯一狀態": "執行 stack 之後，?y 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[6]",
+     "literal": "(not (ontable ?y))",
+     "rules": {
+      "動到固定的事": "ontable 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "unstack.effect[2]",
+     "literal": "(clear ?y)",
+     "rules": {
+      "動到固定的事": "clear 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "unstack.effect[3]",
+     "literal": "(not (clear ?x))",
+     "rules": {
+      "動到固定的事": "clear 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[5]",
+     "literal": "(not (on ?x ?y))",
+     "rules": {
+      "唯一狀態": "執行 unstack 之後，?y 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 put-down 之後，?x 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unstack 之後，?y 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[1]",
+     "literal": "(not (ontable ?x))",
+     "rules": {
+      "動到固定的事": "ontable 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "pick-up.effect[2]",
+     "literal": "(not (clear ?x))",
+     "rules": {
+      "動到固定的事": "clear 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": true
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[4]",
+     "literal": "(holding ?x)",
+     "rules": {
+      "唯一狀態": "執行 pick-up 之後，?x 進入 1 個狀態，只離開 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 15,
+    "expected": 8.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 10,
+    "expected": 6.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 12,
+    "expected": 6.5,
+    "top_group_size": 12,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 7,
+    "expected": 4.0,
+    "top_group_size": 7,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-06",
+   "type": "新增",
+   "gold": "put-down.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-07",
+   "type": "新增",
+   "gold": "put-down.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-08",
+   "type": "新增",
+   "gold": "put-down.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-09",
+   "type": "新增",
+   "gold": "unstack.precondition[4]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-10",
+   "type": "刪除",
+   "gold": "put-down.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-11",
+   "type": "刪除",
+   "gold": "pick-up.add_effect_slot",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 3,
+    "expected": 3.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 3,
+    "expected": 3.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 2,
+    "expected": 1.5,
+    "top_group_size": 2,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-12",
+   "type": "替換",
+   "gold": "unstack.precondition[3]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-13",
+   "type": "替換",
+   "gold": "put-down.precondition[1]",
+   "flags": [
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-14",
+   "type": "替換",
+   "gold": "unstack.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-15",
+   "type": "替換",
+   "gold": "pick-up.precondition[3]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 9,
+    "expected": 5.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 9,
+    "expected": 5.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-16",
+   "type": "替換",
+   "gold": "unstack.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-17",
+   "type": "替換",
+   "gold": "unstack.precondition[1]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 3,
+    "expected": 2.0,
+    "top_group_size": 3,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-18",
+   "type": "替換",
+   "gold": "unstack.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 7,
+    "worst": 18,
+    "expected": 12.5,
+    "top_group_size": 6,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-19",
+   "type": "替換",
+   "gold": "stack.effect[4]",
+   "flags": [
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 31,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 4,
+    "worst": 31,
+    "expected": 17.5,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 3,
+    "worst": 31,
+    "expected": 17.0,
+    "top_group_size": 2,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "blocks",
+   "case": "blocks-20",
+   "type": "替換",
+   "gold": "pick-up.precondition[2]",
+   "flags": [
+    {
+     "assertion_id": "put-down.effect[3]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unstack.effect[4]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "pick-up.effect[3]",
+     "literal": "(not (handempty))",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "stack.effect[4]",
+     "literal": "(handempty)",
+     "rules": {
+      "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 9,
+    "expected": 5.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 9,
+    "expected": 5.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 9,
+    "expected": 5.0,
+    "top_group_size": 9,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-01",
+   "type": "新增",
+   "gold": "drop.effect[7]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-02",
+   "type": "新增",
+   "gold": "lift.effect[7]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 36,
+    "expected": 19.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 36,
+    "expected": 19.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 36,
+    "expected": 19.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 36,
+    "expected": 19.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-03",
+   "type": "新增",
+   "gold": "load.effect[4]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 28,
+    "expected": 15.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 28,
+    "expected": 15.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 28,
+    "expected": 15.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 28,
+    "expected": 15.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-04",
+   "type": "新增",
+   "gold": "drop.effect[7]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 43,
+    "expected": 24.0,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-05",
+   "type": "新增",
+   "gold": "unload.effect[4]",
+   "flags": [
+    {
+     "assertion_id": "unload.effect[4]",
+     "literal": "(not (at ?z ?p))",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unload.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 5,
+    "expected": 3.0,
+    "top_group_size": 5,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-06",
+   "type": "刪除",
+   "gold": "lift.add_effect_slot",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 34,
+    "expected": 18.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 34,
+    "expected": 18.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 34,
+    "expected": 18.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 34,
+    "expected": 18.0,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-07",
+   "type": "刪除",
+   "gold": "load.add_effect_slot",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-08",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-09",
+   "type": "替換",
+   "gold": "lift.effect[1]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-10",
+   "type": "替換",
+   "gold": "drop.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-11",
+   "type": "替換",
+   "gold": "lift.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 35,
+    "expected": 18.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-12",
+   "type": "替換",
+   "gold": "unload.effect[2]",
+   "flags": [
+    {
+     "assertion_id": "unload.effect[2]",
+     "literal": "(not (at ?z ?p))",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    },
+    {
+     "assertion_id": "unload.add_effect_slot",
+     "literal": "⊥",
+     "rules": {
+      "唯一狀態": "執行 unload 之後，?z 離開 1 個狀態，只進入 0 個"
+     },
+     "改過的動到固定的事": false
+    }
+   ],
+   "v4": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 1,
+    "expected": 1.0,
+    "top_group_size": 1,
+    "in_top_group": true
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 1,
+    "worst": 4,
+    "expected": 2.5,
+    "top_group_size": 4,
+    "in_top_group": true
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-13",
+   "type": "替換",
+   "gold": "load.effect[3]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-14",
+   "type": "替換",
+   "gold": "drop.effect[5]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-15",
+   "type": "替換",
+   "gold": "drop.effect[2]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 5,
+    "worst": 42,
+    "expected": 23.5,
+    "top_group_size": 4,
+    "in_top_group": false
+   }
+  },
+  {
+   "domain": "depot",
+   "case": "depot-16",
+   "type": "替換",
+   "gold": "load.effect[1]",
+   "flags": [],
+   "v4": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_no_unique": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5_fix_static": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   },
+   "v5": {
+    "in_candidates": true,
+    "best": 2,
+    "worst": 27,
+    "expected": 14.5,
+    "top_group_size": 1,
+    "in_top_group": false
+   }
+  }
+ ]
+}

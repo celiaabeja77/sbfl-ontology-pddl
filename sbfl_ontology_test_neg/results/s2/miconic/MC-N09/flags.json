@@ -1,0 +1,26 @@
+[
+ {
+  "assertion_id": "board.effect[1]",
+  "literal": "(boarded ?p)",
+  "rules": {
+   "唯一狀態": "執行 board 之後，?p 進入 1 個狀態，只離開 0 個"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "depart.precondition[2]",
+  "literal": "(passenger ?p)",
+  "rules": {
+   "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "depart.precondition[5]",
+  "literal": "(boarded ?p)",
+  "rules": {
+   "唯一狀態": "depart 要求 ?p 同時在 2 個狀態"
+  },
+  "改過的動到固定的事": false
+ }
+]

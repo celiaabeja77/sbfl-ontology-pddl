@@ -1,0 +1,66 @@
+[
+ {
+  "assertion_id": "load.precondition[3]",
+  "literal": "(ready-to-load ?g ?m ?l2)",
+  "rules": {
+   "階層": "ready-to-load 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "load.effect[1]",
+  "literal": "(loaded ?g ?t ?l4)",
+  "rules": {
+   "階層": "loaded 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "load.effect[4]",
+  "literal": "(not (ready-to-load ?g ?m ?l2))",
+  "rules": {
+   "階層": "ready-to-load 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "load.effect[5]",
+  "literal": "(ready-to-load ?g ?m ?l4)",
+  "rules": {
+   "階層": "ready-to-load 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "unload.precondition[2]",
+  "literal": "(loaded ?g ?t ?l2)",
+  "rules": {
+   "階層": "loaded 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "unload.effect[2]",
+  "literal": "(not (loaded ?g ?t ?l2))",
+  "rules": {
+   "階層": "loaded 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "buy.effect[1]",
+  "literal": "(on-sale ?g ?m ?l1)",
+  "rules": {
+   "階層": "on-sale 的第 3 格只能放 第5類(?l2/?l4)，這裡放了 第4類(?l1/?l3)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "buy.effect[3]",
+  "literal": "(ready-to-load ?g ?m ?l4)",
+  "rules": {
+   "階層": "ready-to-load 的第 3 格只能放 第4類(?l1/?l3)，這裡放了 第5類(?l2/?l4)"
+  },
+  "改過的動到固定的事": false
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "method": "official",
+ "actions": {
+  "board": {
+   "verb": "board",
+   "kind": "MOVE",
+   "params": {
+    "?f": {
+     "words": [],
+     "category": null
+    },
+    "?p": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "depart": {
+   "verb": "depart",
+   "kind": "MOVE",
+   "params": {
+    "?f": {
+     "words": [],
+     "category": null
+    },
+    "?p": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "up": {
+   "verb": "",
+   "kind": null,
+   "params": {
+    "?f1": {
+     "words": [],
+     "category": null
+    },
+    "?f2": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "down": {
+   "verb": "down",
+   "kind": "MOVE",
+   "params": {
+    "?f1": {
+     "words": [],
+     "category": null
+    },
+    "?f2": {
+     "words": [
+      "lift"
+     ],
+     "category": "VEHICLE"
+    }
+   }
+  }
+ },
+ "relations": {}
+}

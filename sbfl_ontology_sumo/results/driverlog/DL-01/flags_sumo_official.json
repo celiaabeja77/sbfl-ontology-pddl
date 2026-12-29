@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "DISEMBARK-TRUCK.precondition[6]",
+  "literal": "(at ?truck ?driver)",
+  "check": "種類",
+  "why": "SUMO：located 的第 2 格要是地方，?driver 不是"
+ }
+]

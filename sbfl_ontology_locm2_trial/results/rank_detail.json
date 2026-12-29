@@ -1,0 +1,352 @@
+[
+ {
+  "domain": "blocks",
+  "case": "blocks-01",
+  "gold": "pick-up.precondition[4]",
+  "locm": 5.5,
+  "locm2": 5.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-02",
+  "gold": "stack.precondition[3]",
+  "locm": 17.5,
+  "locm2": 17.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-03",
+  "gold": "unstack.precondition[4]",
+  "locm": 2.5,
+  "locm2": 2.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-04",
+  "gold": "unstack.effect[6]",
+  "locm": 10.5,
+  "locm2": 10.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-05",
+  "gold": "stack.effect[6]",
+  "locm": 4.0,
+  "locm2": 14.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-06",
+  "gold": "put-down.precondition[2]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-07",
+  "gold": "put-down.precondition[2]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-08",
+  "gold": "put-down.precondition[2]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-09",
+  "gold": "unstack.precondition[4]",
+  "locm": 2.5,
+  "locm2": 2.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-10",
+  "gold": "put-down.add_effect_slot",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-11",
+  "gold": "pick-up.add_effect_slot",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-12",
+  "gold": "unstack.precondition[3]",
+  "locm": 2.0,
+  "locm2": 2.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-13",
+  "gold": "put-down.precondition[1]",
+  "locm": 1.0,
+  "locm2": 1.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-14",
+  "gold": "unstack.precondition[2]",
+  "locm": 2.0,
+  "locm2": 2.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-15",
+  "gold": "pick-up.precondition[3]",
+  "locm": 5.0,
+  "locm2": 5.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-16",
+  "gold": "unstack.effect[2]",
+  "locm": 12.5,
+  "locm2": 12.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-17",
+  "gold": "unstack.precondition[1]",
+  "locm": 2.0,
+  "locm2": 2.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-18",
+  "gold": "unstack.effect[2]",
+  "locm": 12.5,
+  "locm2": 12.5
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-19",
+  "gold": "stack.effect[4]",
+  "locm": 17.0,
+  "locm2": 17.0
+ },
+ {
+  "domain": "blocks",
+  "case": "blocks-20",
+  "gold": "pick-up.precondition[2]",
+  "locm": 5.0,
+  "locm2": 5.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-01",
+  "gold": "calibrate.precondition[6]",
+  "locm": 1.0,
+  "locm2": 1.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-02",
+  "gold": "communicate_rock_data.precondition[7]",
+  "locm": 27.0,
+  "locm2": 27.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-03",
+  "gold": "communicate_image_data.precondition[7]",
+  "locm": 19.0,
+  "locm2": 19.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-04",
+  "gold": "sample_soil.precondition[6]",
+  "locm": 24.5,
+  "locm2": 24.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-05",
+  "gold": "navigate.precondition[5]",
+  "locm": 4.5,
+  "locm2": 4.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-06",
+  "gold": "sample_rock.add_effect_slot",
+  "locm": 27.0,
+  "locm2": 27.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-07",
+  "gold": "communicate_rock_data.add_effect_slot",
+  "locm": 38.0,
+  "locm2": 38.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-08",
+  "gold": "sample_soil.add_effect_slot",
+  "locm": 22.5,
+  "locm2": 22.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-09",
+  "gold": "communicate_soil_data.add_effect_slot",
+  "locm": 32.0,
+  "locm2": 32.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-10",
+  "gold": "drop.add_effect_slot",
+  "locm": 1.0,
+  "locm2": 1.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-11",
+  "gold": "communicate_image_data.effect[6]",
+  "locm": 46.5,
+  "locm2": 46.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-12",
+  "gold": "drop.effect[3]",
+  "locm": 4.0,
+  "locm2": 4.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-13",
+  "gold": "communicate_rock_data.effect[6]",
+  "locm": 46.5,
+  "locm2": 46.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-14",
+  "gold": "sample_soil.effect[5]",
+  "locm": 16.5,
+  "locm2": 16.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-15",
+  "gold": "navigate.effect[3]",
+  "locm": 4.5,
+  "locm2": 4.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-16",
+  "gold": "communicate_soil_data.effect[4]",
+  "locm": 46.0,
+  "locm2": 46.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-17",
+  "gold": "communicate_rock_data.precondition[3]",
+  "locm": 29.5,
+  "locm2": 29.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-18",
+  "gold": "communicate_soil_data.precondition[3]",
+  "locm": 29.5,
+  "locm2": 29.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-19",
+  "gold": "communicate_rock_data.precondition[4]",
+  "locm": 24.5,
+  "locm2": 24.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-20",
+  "gold": "communicate_soil_data.precondition[1]",
+  "locm": 29.5,
+  "locm2": 29.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-21",
+  "gold": "sample_rock.effect[2]",
+  "locm": 27.5,
+  "locm2": 27.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-22",
+  "gold": "drop.precondition[1]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-23",
+  "gold": "sample_soil.effect[2]",
+  "locm": 23.0,
+  "locm2": 23.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-24",
+  "gold": "drop.precondition[2]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-25",
+  "gold": "drop.effect[2]",
+  "locm": 3.5,
+  "locm2": 3.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-26",
+  "gold": "communicate_rock_data.effect[5]",
+  "locm": 38.5,
+  "locm2": 38.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-27",
+  "gold": "communicate_image_data.precondition[5]",
+  "locm": 32.0,
+  "locm2": 32.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-28",
+  "gold": "sample_soil.precondition[2]",
+  "locm": 22.0,
+  "locm2": 22.0
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-29",
+  "gold": "take_image.precondition[3]",
+  "locm": 27.5,
+  "locm2": 27.5
+ },
+ {
+  "domain": "rovers",
+  "case": "RV-30",
+  "gold": "navigate.precondition[2]",
+  "locm": 1.0,
+  "locm2": 1.0
+ }
+]

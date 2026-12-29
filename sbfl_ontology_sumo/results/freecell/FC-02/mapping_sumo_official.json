@@ -1,0 +1,361 @@
+{
+ "method": "official",
+ "actions": {
+  "move": {
+   "verb": "move",
+   "kind": "MOVE",
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?oldcard": {
+     "words": [
+      "oldcard"
+     ],
+     "category": null
+    },
+    "?newcard": {
+     "words": [
+      "newcard"
+     ],
+     "category": null
+    }
+   }
+  },
+  "move-b": {
+   "verb": "move",
+   "kind": "MOVE",
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?newcard": {
+     "words": [
+      "newcard"
+     ],
+     "category": null
+    },
+    "?cols": {
+     "words": [
+      "cols"
+     ],
+     "category": null
+    },
+    "?ncols": {
+     "words": [
+      "ncols"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sendtofree": {
+   "verb": "sendtofree",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?oldcard": {
+     "words": [
+      "oldcard"
+     ],
+     "category": null
+    },
+    "?cells": {
+     "words": [
+      "cells"
+     ],
+     "category": null
+    },
+    "?ncells": {
+     "words": [
+      "ncells"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sendtofree-b": {
+   "verb": "sendtofree",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?cells": {
+     "words": [
+      "cells"
+     ],
+     "category": null
+    },
+    "?ncells": {
+     "words": [
+      "ncells"
+     ],
+     "category": null
+    },
+    "?cols": {
+     "words": [
+      "cols"
+     ],
+     "category": null
+    },
+    "?ncols": {
+     "words": [
+      "ncols"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sendtonewcol": {
+   "verb": "sendtonewcol",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?oldcard": {
+     "words": [
+      "oldcard"
+     ],
+     "category": null
+    },
+    "?cols": {
+     "words": [
+      "cols"
+     ],
+     "category": null
+    },
+    "?ncols": {
+     "words": [
+      "ncols"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sendtohome": {
+   "verb": "sendtohome",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?oldcard": {
+     "words": [
+      "oldcard"
+     ],
+     "category": null
+    },
+    "?suit": {
+     "words": [
+      "suit"
+     ],
+     "category": "OTHER"
+    },
+    "?vcard": {
+     "words": [
+      "vcard"
+     ],
+     "category": null
+    },
+    "?homecard": {
+     "words": [
+      "homecard"
+     ],
+     "category": null
+    },
+    "?vhomecard": {
+     "words": [
+      "vhomecard"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sendtohome-b": {
+   "verb": "sendtohome",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card",
+      "bottomcol"
+     ],
+     "category": "OTHER"
+    },
+    "?suit": {
+     "words": [
+      "suit"
+     ],
+     "category": "OTHER"
+    },
+    "?vcard": {
+     "words": [
+      "vcard"
+     ],
+     "category": null
+    },
+    "?homecard": {
+     "words": [
+      "homecard"
+     ],
+     "category": null
+    },
+    "?vhomecard": {
+     "words": [
+      "vhomecard"
+     ],
+     "category": null
+    },
+    "?cols": {
+     "words": [
+      "cols"
+     ],
+     "category": null
+    },
+    "?ncols": {
+     "words": [
+      "ncols"
+     ],
+     "category": null
+    }
+   }
+  },
+  "homefromfreecell": {
+   "verb": "homefromfreecell",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?suit": {
+     "words": [
+      "suit"
+     ],
+     "category": "OTHER"
+    },
+    "?vcard": {
+     "words": [
+      "vcard"
+     ],
+     "category": null
+    },
+    "?homecard": {
+     "words": [
+      "homecard"
+     ],
+     "category": null
+    },
+    "?vhomecard": {
+     "words": [
+      "vhomecard"
+     ],
+     "category": null
+    },
+    "?cells": {
+     "words": [
+      "cells"
+     ],
+     "category": null
+    },
+    "?ncells": {
+     "words": [
+      "ncells"
+     ],
+     "category": null
+    }
+   }
+  },
+  "colfromfreecell": {
+   "verb": "colfromfreecell",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?newcard": {
+     "words": [
+      "newcard"
+     ],
+     "category": null
+    },
+    "?cells": {
+     "words": [
+      "cells"
+     ],
+     "category": null
+    },
+    "?ncells": {
+     "words": [
+      "ncells"
+     ],
+     "category": null
+    }
+   }
+  },
+  "newcolfromfreecell": {
+   "verb": "newcolfromfreecell",
+   "kind": null,
+   "params": {
+    "?card": {
+     "words": [
+      "card"
+     ],
+     "category": "OTHER"
+    },
+    "?cols": {
+     "words": [
+      "cols"
+     ],
+     "category": null
+    },
+    "?ncols": {
+     "words": [
+      "ncols"
+     ],
+     "category": null
+    },
+    "?cells": {
+     "words": [
+      "cells"
+     ],
+     "category": null
+    },
+    "?ncells": {
+     "words": [
+      "ncells"
+     ],
+     "category": null
+    }
+   }
+  }
+ },
+ "relations": {}
+}

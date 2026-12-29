@@ -1,0 +1,5868 @@
+{
+ "barman/BM-01": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state1，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-02": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-03": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-04": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-05": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-06": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-07": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-08": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-09": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-10": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state1，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-11": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "barman/BM-12": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-13": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-14": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state1，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-15": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "barman/BM-16": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-17": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 3 個參數 ?h2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-18": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 2 個參數 ?h1 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-19": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-20": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 2 個參數 ?h1 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-21": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "empty-shot.precondition_slot": [
+   "草稿說第 2 個參數 ?b 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-22": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-23": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "empty-shot.precondition_slot": [
+   "草稿說第 0 個參數 ?h 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-24": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-25": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-26": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state1，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state2，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-27": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-28": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-29": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "barman/BM-30": {
+  "clean-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h1 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?s 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "empty-shaker.precondition_slot": [
+   "草稿說第 4 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "empty-shaker.delete_effect_slot": [
+   "草稿說第 0 個參數 ?h 動作後離開 sort1_state2，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "fill-shot.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shaker-to-shot.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-clean-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-clean-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "pour-shot-to-used-shaker.precondition_slot": [
+   "草稿說第 5 個參數 ?l1 動作前要在 sort5_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "pour-shot-to-used-shaker.delete_effect_slot": [
+   "草稿說第 5 個參數 ?l1 動作後離開 sort5_state3，刪除效果卻沒有提到它"
+  ],
+  "refill-shot.precondition_slot": [
+   "草稿說第 4 個參數 ?d 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.precondition_slot": [
+   "草稿說第 0 個參數 ?b 動作前要在 sort6_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "shake.delete_effect_slot": [
+   "草稿說第 5 個參數 ?h2 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 0 個參數 ?b 動作後離開 sort6_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "driverlog/DL-01": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-02": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-03": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-04": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-05": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-06": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-07": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-08": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-09": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "driverlog/DL-10": {
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-11": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-12": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-13": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-14": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "driverlog/DL-15": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-16": {
+  "disembark-truck.precondition_slot": [
+   "草稿說第 0 個參數 ?driver 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-17": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-18": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-19": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-20": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-21": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-22": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-23": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-24": {
+  "disembark-truck.precondition_slot": [
+   "草稿說第 0 個參數 ?driver 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-25": {
+  "disembark-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-26": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-27": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "driverlog/DL-28": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-29": {
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "driverlog/DL-30": {
+  "disembark-truck.precondition_slot": [
+   "草稿說第 0 個參數 ?driver 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive-truck.delete_effect_slot": [
+   "草稿說第 3 個參數 ?driver 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 2 個參數 ?loc-to 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-01": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-02": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-03": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.precondition_slot": [
+   "草稿說第 4 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.delete_effect_slot": [
+   "草稿說第 4 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-04": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncols 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-05": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-06": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-07": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-08": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-09": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-10": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-11": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-12": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-13": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-14": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.precondition_slot": [
+   "草稿說第 4 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.delete_effect_slot": [
+   "草稿說第 4 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-15": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-16": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-17": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.precondition_slot": [
+   "草稿說第 4 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.delete_effect_slot": [
+   "草稿說第 4 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-18": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-19": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-20": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?homecard 動作前要在 sort1_state6，前提卻沒有會變動的條件提到它",
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-21": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-22": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-23": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-24": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-25": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.precondition_slot": [
+   "草稿說第 4 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.delete_effect_slot": [
+   "草稿說第 4 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-26": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncols 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-27": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-28": {
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "freecell/FC-29": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "move-b.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.precondition_slot": [
+   "草稿說第 4 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "newcolfromfreecell.delete_effect_slot": [
+   "草稿說第 4 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncols 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "freecell/FC-30": {
+  "colfromfreecell.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "homefromfreecell.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?ncells 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?vcard 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtofree.precondition_slot": [
+   "草稿說第 3 個參數 ?ncells 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.precondition_slot": [
+   "草稿說第 2 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 5 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome.delete_effect_slot": [
+   "草稿說第 2 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtohome-b.precondition_slot": [
+   "草稿說第 1 個參數 ?suit 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?vcard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?vhomecard 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sendtohome-b.delete_effect_slot": [
+   "草稿說第 1 個參數 ?suit 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "sendtonewcol.precondition_slot": [
+   "草稿說第 3 個參數 ?ncols 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "hiking/HK-01": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-02": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-03": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-04": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-05": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-06": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-07": {
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-08": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-09": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-10": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-11": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-12": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-13": {
+  "climb.precondition_slot": [
+   "草稿說第 0 個參數 ?from 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-14": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-15": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-16": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-17": {
+  "climb.precondition_slot": [
+   "草稿說第 0 個參數 ?from 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-18": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-19": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-20": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-21": {
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-22": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-23": {
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-24": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-25": {
+  "climb.precondition_slot": [
+   "草稿說第 0 個參數 ?from 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-26": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-27": {
+  "climb.precondition_slot": [
+   "草稿說第 0 個參數 ?from 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "hiking/HK-28": {
+  "climb.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "climb.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state4，刪除效果卻沒有提到它"
+  ],
+  "walk.precondition_slot": [
+   "草稿說第 1 個參數 ?to 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "walk.delete_effect_slot": [
+   "草稿說第 1 個參數 ?to 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "maze/MZ-01": {},
+ "maze/MZ-02": {},
+ "maze/MZ-03": {},
+ "maze/MZ-04": {},
+ "maze/MZ-05": {},
+ "maze/MZ-06": {},
+ "maze/MZ-07": {},
+ "maze/MZ-08": {},
+ "maze/MZ-09": {},
+ "maze/MZ-10": {},
+ "maze/MZ-11": {},
+ "maze/MZ-12": {},
+ "maze/MZ-13": {},
+ "maze/MZ-14": {},
+ "maze/MZ-15": {
+  "move-down.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state8，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "maze/MZ-16": {},
+ "maze/MZ-17": {},
+ "maze/MZ-18": {},
+ "maze/MZ-19": {},
+ "maze/MZ-20": {},
+ "maze/MZ-21": {
+  "move-up.precondition_slot": [
+   "草稿說第 0 個參數 ?p 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "maze/MZ-22": {},
+ "maze/MZ-23": {
+  "move-down.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state8，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "maze/MZ-24": {
+  "move-right.precondition_slot": [
+   "草稿說第 0 個參數 ?p 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "maze/MZ-25": {
+  "move-up.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state8，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "maze/MZ-26": {},
+ "maze/MZ-27": {
+  "move-down.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state8，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "maze/MZ-28": {},
+ "maze/MZ-29": {},
+ "maze/MZ-30": {
+  "move-right.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state6，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "miconic/MC-01": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-02": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-03": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-04": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-05": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-06": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-07": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-08": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-09": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-10": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-11": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-12": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-13": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-14": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-15": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-16": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-17": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-18": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 0 個參數 ?f1 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-19": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-20": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-21": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-22": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 0 個參數 ?f1 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-23": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-24": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-25": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-26": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-27": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-28": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-29": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "miconic/MC-30": {
+  "board.precondition_slot": [
+   "草稿說第 1 個參數 ?p 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "board.delete_effect_slot": [
+   "草稿說第 0 個參數 ?f 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "down.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "down.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "up.precondition_slot": [
+   "草稿說第 1 個參數 ?f2 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "up.delete_effect_slot": [
+   "草稿說第 1 個參數 ?f2 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-01": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-02": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-03": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 0 個參數 ?r 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?w 動作後離開 sort4_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?p 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-04": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 0 個參數 ?r 動作後離開 sort1_state0，刪除效果卻沒有提到它",
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_rock.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-05": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-06": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-07": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-08": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-09": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-10": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-11": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 5 個參數 ?y 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-12": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-13": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-14": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "rovers/RV-15": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-16": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-17": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 2 個參數 ?p 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-18": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?p 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-19": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-20": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 3 個參數 ?x 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-21": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-22": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-23": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-24": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它",
+   "草稿說第 1 個參數 ?y 動作前要在 sort7_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-25": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-26": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state2，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?p 動作後離開 sort2_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?x 動作後離開 sort2_state2，刪除效果卻沒有提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state3，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state3，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "sample_soil.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state2，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort4_state1，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-27": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-28": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它",
+   "草稿說第 3 個參數 ?m 動作後離開 sort5_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.delete_effect_slot": [
+   "草稿說第 0 個參數 ?x 動作後離開 sort1_state0，刪除效果卻沒有提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它",
+   "草稿說第 4 個參數 ?m 動作後離開 sort5_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-29": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "rovers/RV-30": {
+  "calibrate.precondition_slot": [
+   "草稿說第 1 個參數 ?i 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 2 個參數 ?t 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "calibrate.delete_effect_slot": [
+   "草稿說第 1 個參數 ?i 動作後離開 sort2_state0，刪除效果卻沒有提到它",
+   "草稿說第 2 個參數 ?t 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ],
+  "communicate_image_data.precondition_slot": [
+   "草稿說第 5 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_image_data.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state1，刪除效果卻沒有提到它"
+  ],
+  "communicate_rock_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "communicate_soil_data.precondition_slot": [
+   "草稿說第 4 個參數 ?y 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drop.precondition_slot": [
+   "草稿說第 0 個參數 ?x 動作前要在 sort1_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.precondition_slot": [
+   "草稿說第 2 個參數 ?z 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "navigate.delete_effect_slot": [
+   "草稿說第 2 個參數 ?z 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "take_image.precondition_slot": [
+   "草稿說第 2 個參數 ?o 動作前要在 sort3_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 4 個參數 ?m 動作前要在 sort5_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "take_image.delete_effect_slot": [
+   "草稿說第 2 個參數 ?o 動作後離開 sort3_state0，刪除效果卻沒有提到它"
+  ]
+ },
+ "tpp/TP-01": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-02": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-03": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-04": {
+  "buy.precondition_slot": [
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-05": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-06": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-07": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-08": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-09": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-10": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-11": {
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state0，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ]
+ },
+ "tpp/TP-12": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-13": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-14": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-15": {
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ]
+ },
+ "tpp/TP-16": {
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ]
+ },
+ "tpp/TP-17": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-18": {
+  "buy.precondition_slot": [
+   "草稿說第 5 個參數 ?l3 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-19": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-20": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-21": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-22": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-23": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-24": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "unload.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ]
+ },
+ "tpp/TP-25": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-26": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-27": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-28": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-29": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ },
+ "tpp/TP-30": {
+  "buy.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ],
+  "buy.delete_effect_slot": [
+   "草稿說第 0 個參數 ?t 動作後離開 sort1_state1，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state2，刪除效果卻沒有提到它"
+  ],
+  "drive.precondition_slot": [
+   "草稿說第 2 個參數 ?to 動作前要在 sort2_state0，前提卻沒有會變動的條件提到它"
+  ],
+  "drive.delete_effect_slot": [
+   "草稿說第 2 個參數 ?to 動作後離開 sort2_state0，刪除效果卻沒有提到它"
+  ],
+  "load.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state0，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state4，前提卻沒有會變動的條件提到它"
+  ],
+  "load.delete_effect_slot": [
+   "草稿說第 3 個參數 ?l1 動作後離開 sort4_state0，刪除效果卻沒有提到它",
+   "草稿說第 6 個參數 ?l4 動作後離開 sort4_state4，刪除效果卻沒有提到它"
+  ],
+  "unload.precondition_slot": [
+   "草稿說第 3 個參數 ?l1 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它",
+   "草稿說第 6 個參數 ?l4 動作前要在 sort4_state2，前提卻沒有會變動的條件提到它"
+  ]
+ }
+}

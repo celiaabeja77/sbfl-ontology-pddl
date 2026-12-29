@@ -1,0 +1,177 @@
+{
+ "method": "official_typed",
+ "actions": {
+  "load-truck": {
+   "verb": "load",
+   "kind": "PUT",
+   "params": {
+    "?obj": {
+     "words": [
+      "obj",
+      "obj"
+     ],
+     "category": null
+    },
+    "?truck": {
+     "words": [
+      "truck",
+      "empty",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  },
+  "unload-truck": {
+   "verb": "unload",
+   "kind": "REMOVE",
+   "params": {
+    "?obj": {
+     "words": [
+      "obj",
+      "obj"
+     ],
+     "category": null
+    },
+    "?truck": {
+     "words": [
+      "truck",
+      "empty",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  },
+  "board-truck": {
+   "verb": "board",
+   "kind": "MOVE",
+   "params": {
+    "?driver": {
+     "words": [
+      "driver",
+      "driver"
+     ],
+     "category": "OTHER"
+    },
+    "?truck": {
+     "words": [
+      "truck",
+      "empty",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  },
+  "disembark-truck": {
+   "verb": "disembark",
+   "kind": null,
+   "params": {
+    "?driver": {
+     "words": [
+      "driver",
+      "driver"
+     ],
+     "category": "OTHER"
+    },
+    "?truck": {
+     "words": [
+      "truck",
+      "empty",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  },
+  "drive-truck": {
+   "verb": "drive",
+   "kind": "MOVE",
+   "params": {
+    "?truck": {
+     "words": [
+      "truck",
+      "empty",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc-from": {
+     "words": [
+      "loc",
+      "from"
+     ],
+     "category": null
+    },
+    "?loc-to": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    },
+    "?driver": {
+     "words": [
+      "driver",
+      "driver"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "walk": {
+   "verb": "walk",
+   "kind": "MOVE",
+   "params": {
+    "?driver": {
+     "words": [
+      "driver",
+      "driver"
+     ],
+     "category": "OTHER"
+    },
+    "?loc-from": {
+     "words": [
+      "loc",
+      "from"
+     ],
+     "category": null
+    },
+    "?loc-to": {
+     "words": [
+      "loc"
+     ],
+     "category": null
+    }
+   }
+  }
+ },
+ "relations": {
+  "at": "located",
+  "in": "inside"
+ }
+}

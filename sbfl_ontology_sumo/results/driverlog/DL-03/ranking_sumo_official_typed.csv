@@ -1,0 +1,55 @@
+assertion_id,literal,ochiai,第一順位,第二順位,規則1～5分數,best_rank,worst_rank
+DISEMBARK-TRUCK.precondition[6],(at ?driver ?truck),1.0,1,0,0,1,1
+DISEMBARK-TRUCK.precondition[1],(DRIVER ?driver),1.0,0,0,0,2,6
+DISEMBARK-TRUCK.precondition[2],(TRUCK ?truck),1.0,0,0,0,2,6
+DISEMBARK-TRUCK.precondition[3],(LOCATION ?loc),1.0,0,0,0,2,6
+DISEMBARK-TRUCK.precondition[4],(at ?truck ?loc),1.0,0,0,0,2,6
+DISEMBARK-TRUCK.precondition[5],(driving ?driver ?truck),1.0,0,0,0,2,6
+BOARD-TRUCK.precondition[1],(DRIVER ?driver),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.precondition[2],(TRUCK ?truck),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.precondition[3],(LOCATION ?loc),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.precondition[4],(at ?truck ?loc),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.precondition[5],(at ?driver ?loc),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.precondition[6],(empty ?truck),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.effect[1],(not (at ?driver ?loc)),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.effect[2],(driving ?driver ?truck),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.effect[3],(not (empty ?truck)),0.7071067811865475,0,0,4,7,34
+DRIVE-TRUCK.precondition[1],(TRUCK ?truck),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.precondition[2],(LOCATION ?loc-from),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.precondition[3],(LOCATION ?loc-to),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.precondition[4],(DRIVER ?driver),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.precondition[5],(at ?truck ?loc-from),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.precondition[6],(driving ?driver ?truck),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.precondition[7],(link ?loc-from ?loc-to),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.effect[1],(not (at ?truck ?loc-from)),0.7071067811865475,0,0,0,7,34
+DRIVE-TRUCK.effect[2],(at ?truck ?loc-to),0.7071067811865475,0,0,0,7,34
+WALK.precondition[1],(DRIVER ?driver),0.7071067811865475,0,0,0,7,34
+WALK.precondition[2],(LOCATION ?loc-from),0.7071067811865475,0,0,0,7,34
+WALK.precondition[3],(LOCATION ?loc-to),0.7071067811865475,0,0,0,7,34
+WALK.precondition[4],(at ?driver ?loc-from),0.7071067811865475,0,0,0,7,34
+WALK.precondition[5],(path ?loc-from ?loc-to),0.7071067811865475,0,0,0,7,34
+WALK.effect[1],(not (at ?driver ?loc-from)),0.7071067811865475,0,0,0,7,34
+WALK.effect[2],(at ?driver ?loc-to),0.7071067811865475,0,0,0,7,34
+BOARD-TRUCK.add_effect_slot,⊥,0.7071067811865475,0,0,4,7,34
+DRIVE-TRUCK.add_effect_slot,⊥,0.7071067811865475,0,0,0,7,34
+WALK.add_effect_slot,⊥,0.7071067811865475,0,0,0,7,34
+LOAD-TRUCK.precondition[1],(OBJ ?obj),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.precondition[2],(TRUCK ?truck),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.precondition[3],(LOCATION ?loc),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.precondition[4],(at ?truck ?loc),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.precondition[5],(at ?obj ?loc),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.effect[1],(not (at ?obj ?loc)),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.effect[2],(in ?obj ?truck),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.precondition[1],(OBJ ?obj),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.precondition[2],(TRUCK ?truck),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.precondition[3],(LOCATION ?loc),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.precondition[4],(at ?truck ?loc),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.precondition[5],(in ?obj ?truck),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.effect[1],(not (in ?obj ?truck)),0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.effect[2],(at ?obj ?loc),0.4082482904638631,0,0,0,35,50
+LOAD-TRUCK.add_effect_slot,⊥,0.4082482904638631,0,0,0,35,50
+UNLOAD-TRUCK.add_effect_slot,⊥,0.4082482904638631,0,0,0,35,50
+DISEMBARK-TRUCK.effect[1],(not (driving ?driver ?truck)),0.0,0,0,0,51,54
+DISEMBARK-TRUCK.effect[2],(at ?driver ?loc),0.0,0,0,0,51,54
+DISEMBARK-TRUCK.effect[3],(empty ?truck),0.0,0,0,0,51,54
+DISEMBARK-TRUCK.add_effect_slot,⊥,0.0,0,0,0,51,54

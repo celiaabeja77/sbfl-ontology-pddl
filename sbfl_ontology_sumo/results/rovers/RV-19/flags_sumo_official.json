@@ -1,0 +1,26 @@
+[
+ {
+  "assertion_id": "communicate_image_data.precondition[1]",
+  "literal": "(at ?r ?x)",
+  "check": "種類",
+  "why": "SUMO：located 的第 2 格要是地方，?x 不是"
+ },
+ {
+  "assertion_id": "sample_rock.precondition[1]",
+  "literal": "(at ?x ?p)",
+  "check": "種類",
+  "why": "SUMO：located 的第 2 格要是地方，?p 不是"
+ },
+ {
+  "assertion_id": "take_image.precondition[6]",
+  "literal": "(at ?r ?p)",
+  "check": "種類",
+  "why": "SUMO：located 的第 2 格要是地方，?p 不是"
+ },
+ {
+  "assertion_id": "communicate_rock_data.precondition[1]",
+  "literal": "(at ?r ?x)",
+  "check": "種類",
+  "why": "SUMO：located 的第 2 格要是地方，?x 不是"
+ }
+]

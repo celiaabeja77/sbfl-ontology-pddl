@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "move-down.add_effect_slot",
+  "literal": "⊥",
+  "check": "動作",
+  "why": "SUMO 移動：?p 開始時在起點 ?from，結束時在終點 ?to，但沒有寫"
+ }
+]

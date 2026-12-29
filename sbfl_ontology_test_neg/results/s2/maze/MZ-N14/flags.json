@@ -1,0 +1,10 @@
+[
+ {
+  "assertion_id": "move-right.effect[2]",
+  "literal": "(at ?p ?to)",
+  "rules": {
+   "唯一狀態": "執行 move-right 之後，?p 進入 1 個狀態，只離開 0 個"
+  },
+  "改過的動到固定的事": false
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "key": "c58d6d882f9e2678b988",
+ "prompt": "You map the vocabulary of a PDDL planning domain to concepts of the SUMO upper ontology.\nSUMO definitions:\n- TransportationDevice / Vehicle: \"a Device which serves as the instrument in a Transportation Process which carries the patient of the Process from one point to another\", e.g. cars, trucks, ferries, airplanes.\n- Region: \"a topographic location\"; includes GeographicArea, City, Airport, places and positions.\n- Translocation: \"Motions in which an object moves from one place to another\" (Driving, Flying, Walking).\n- Putting: \"Processes where something is put in a location\" (the location is the destination).\n- Removing: \"Processes where something is taken away from a location\" (the location is the origin).\n- located: (located ?OBJ ?PLACE) — the object is at a place.\n- contains: (contains ?CONTAINER ?OBJ) — the object is inside a container or vehicle.\n\nDomain vocabulary (names only):\ntypes: player location\npredicates:\n  (move-dir-up ?v0 - location ?v1 - location)\n  (move-dir-down ?v0 - location ?v1 - location)\n  (move-dir-left ?v0 - location ?v1 - location)\n  (move-dir-right ?v0 - location ?v1 - location)\n  (clear ?v0 - location)\n  (at ?v0 - player ?v1 - location)\n  (oriented-up ?v0 - player)\n  (oriented-down ?v0 - player)\n  (oriented-left ?v0 - player)\n  (oriented-right ?v0 - player)\n  (is-goal ?v0 - location)\nactions:\n  move-up(?p - player ?from - location ?to - location)\n  move-down(?p - player ?from - location ?to - location)\n  move-left(?p - player ?from - location ?to - location)\n  move-right(?p - player ?from - location ?to - location)\n\nAnswer with JSON only, in exactly this shape:\n{\"actions\": {\"<action name>\": {\"kind\": \"Translocation|Putting|Removing|None\",\n   \"params\": {\"<parameter name>\": \"Vehicle|Region|Other|Unknown\"}}},\n  \"predicates\": {\"<binary predicate name>\": \"located|contained|none\"}}\nRules: \"located\" means (p ?x ?y) says ?x is at place ?y. \"contained\" means (p ?x ?y) says ?x is inside vehicle or container ?y.\nGive \"Unknown\" or \"None\" when the names do not tell you. Use every action, parameter and binary predicate exactly as written.",
+ "model": {
+  "model": "qwen3.5:27b",
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 16384,
+  "think": false
+ }
+}

@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "LOAD-TRUCK.effect[2]",
+  "literal": "(at ?obj ?loc)",
+  "check": "動作",
+  "why": "SUMO 放到：?obj 放到 ?truck 之後，應該在那裡，這行寫成別的"
+ }
+]

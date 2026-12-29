@@ -1,0 +1,58 @@
+[
+ {
+  "assertion_id": "communicate_soil_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_soil_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_soil_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_soil_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_soil_data.effect[6]",
+  "literal": "(at ?r ?y)",
+  "rules": {
+   "階層": "at 的第 2 格只能放 第4類(?p/?w/?x/?y/?z)，這裡放了 第7類(?y)"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_rock_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_rock_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_rock_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[3]",
+  "literal": "(channel_free ?l)",
+  "rules": {
+   "拿掉又加回": "communicate_image_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ },
+ {
+  "assertion_id": "communicate_image_data.effect[5]",
+  "literal": "(available ?r)",
+  "rules": {
+   "拿掉又加回": "communicate_image_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+  },
+  "改過的動到固定的事": false
+ }
+]

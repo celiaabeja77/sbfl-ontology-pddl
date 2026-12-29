@@ -1,0 +1,6 @@
+{
+ "group": "sep90",
+ "domain": "freecell",
+ "case": "FC-21",
+ "base": "D:\\sbfl-ontology-pddl\\sbfl_ontology_sumo\\data\\freecell\\FC-21\\ranking_v5.csv"
+}

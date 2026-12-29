@@ -1,0 +1,59 @@
+{
+ "pick-up.effect[4]": {
+  "唯一狀態": "執行 pick-up 之後，?x 進入 1 個狀態，只離開 0 個"
+ },
+ "put-down.effect[1]": {
+  "唯一狀態": "執行 put-down 之後，?x 離開 1 個狀態，只進入 0 個"
+ },
+ "put-down.add_effect_slot": {
+  "唯一狀態": "執行 put-down 之後，?x 離開 1 個狀態，只進入 0 個"
+ },
+ "stack.effect[5]": {
+  "唯一狀態": "執行 stack 之後，?y 進入 1 個狀態，只離開 0 個"
+ },
+ "unstack.effect[5]": {
+  "唯一狀態": "執行 unstack 之後，?y 離開 1 個狀態，只進入 0 個"
+ },
+ "unstack.add_effect_slot": {
+  "唯一狀態": "執行 unstack 之後，?y 離開 1 個狀態，只進入 0 個"
+ },
+ "put-down.effect[2]": {
+  "動到固定的事": "clear 是固定不變的，效果卻加上它"
+ },
+ "put-down.effect[3]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+ },
+ "put-down.effect[4]": {
+  "動到固定的事": "ontable 是固定不變的，效果卻加上它"
+ },
+ "stack.effect[2]": {
+  "動到固定的事": "clear 是固定不變的，效果卻拿掉它"
+ },
+ "stack.effect[3]": {
+  "動到固定的事": "clear 是固定不變的，效果卻加上它"
+ },
+ "stack.effect[4]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+ },
+ "stack.effect[6]": {
+  "動到固定的事": "ontable 是固定不變的，效果卻拿掉它"
+ },
+ "unstack.effect[2]": {
+  "動到固定的事": "clear 是固定不變的，效果卻加上它"
+ },
+ "unstack.effect[3]": {
+  "動到固定的事": "clear 是固定不變的，效果卻拿掉它"
+ },
+ "unstack.effect[4]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+ },
+ "pick-up.effect[1]": {
+  "動到固定的事": "ontable 是固定不變的，效果卻拿掉它"
+ },
+ "pick-up.effect[2]": {
+  "動到固定的事": "clear 是固定不變的，效果卻拿掉它"
+ },
+ "pick-up.effect[3]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+ }
+}

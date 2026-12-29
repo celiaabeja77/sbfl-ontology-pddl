@@ -1,0 +1,56 @@
+{
+ "communicate_soil_data.effect[3]": {
+  "拿掉又加回": "communicate_soil_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變",
+  "動到固定的事": "channel_free 是固定不變的，效果卻加上它"
+ },
+ "communicate_soil_data.effect[5]": {
+  "拿掉又加回": "communicate_soil_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+ },
+ "communicate_rock_data.effect[3]": {
+  "拿掉又加回": "communicate_rock_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變",
+  "動到固定的事": "channel_free 是固定不變的，效果卻加上它"
+ },
+ "communicate_rock_data.effect[5]": {
+  "拿掉又加回": "communicate_rock_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+ },
+ "communicate_image_data.effect[3]": {
+  "拿掉又加回": "communicate_image_data 拿掉 (channel_free ?l) 又加回同一條，等於沒有改變",
+  "動到固定的事": "channel_free 是固定不變的，效果卻加上它"
+ },
+ "communicate_image_data.effect[5]": {
+  "拿掉又加回": "communicate_image_data 拿掉 (available ?r) 又加回同一條，等於沒有改變"
+ },
+ "sample_soil.effect[1]": {
+  "動到固定的事": "empty 是固定不變的，效果卻拿掉它"
+ },
+ "sample_soil.effect[2]": {
+  "動到固定的事": "full 是固定不變的，效果卻加上它"
+ },
+ "sample_soil.effect[4]": {
+  "動到固定的事": "at_soil_sample 是固定不變的，效果卻拿掉它"
+ },
+ "sample_rock.effect[1]": {
+  "動到固定的事": "empty 是固定不變的，效果卻拿掉它"
+ },
+ "sample_rock.effect[2]": {
+  "動到固定的事": "full 是固定不變的，效果卻加上它"
+ },
+ "sample_rock.effect[4]": {
+  "動到固定的事": "at_rock_sample 是固定不變的，效果卻拿掉它"
+ },
+ "communicate_soil_data.effect[2]": {
+  "動到固定的事": "channel_free 是固定不變的，效果卻拿掉它"
+ },
+ "drop.effect[1]": {
+  "動到固定的事": "full 是固定不變的，效果卻拿掉它"
+ },
+ "drop.effect[2]": {
+  "動到固定的事": "empty 是固定不變的，效果卻加上它"
+ },
+ "communicate_rock_data.effect[2]": {
+  "動到固定的事": "channel_free 是固定不變的，效果卻拿掉它"
+ },
+ "communicate_image_data.effect[2]": {
+  "動到固定的事": "channel_free 是固定不變的，效果卻拿掉它"
+ }
+}

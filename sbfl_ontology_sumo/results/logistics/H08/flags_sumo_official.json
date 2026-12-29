@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.precondition[5]",
+  "literal": "(at ?truck ?loc-to)",
+  "check": "動作",
+  "why": "SUMO 移動：?truck 開始時在起點 ?loc-from，結束時在終點 ?loc-to，這行寫成別的"
+ }
+]

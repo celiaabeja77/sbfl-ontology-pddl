@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.effect[2]",
+  "literal": "(in ?truck ?loc-to)",
+  "check": "種類",
+  "why": "SUMO：地方不會裝著東西，?loc-to 是地方"
+ }
+]

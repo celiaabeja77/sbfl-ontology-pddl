@@ -1,0 +1,458 @@
+{
+ "method": "official",
+ "actions": {
+  "grasp": {
+   "verb": "grasp",
+   "kind": "MOVE",
+   "params": {
+    "?h": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?c": {
+     "words": [
+      "container",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "leave": {
+   "verb": "leave",
+   "kind": "MOVE",
+   "params": {
+    "?h": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?c": {
+     "words": [
+      "container",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "fill-shot": {
+   "verb": "fill",
+   "kind": null,
+   "params": {
+    "?s": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "ingredient"
+     ],
+     "category": "OTHER"
+    },
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?h2": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?d": {
+     "words": [
+      "dispenser"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "refill-shot": {
+   "verb": "refill",
+   "kind": "PUT",
+   "params": {
+    "?s": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "ingredient"
+     ],
+     "category": "OTHER"
+    },
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?h2": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?d": {
+     "words": [
+      "dispenser"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "empty-shot": {
+   "verb": "empty",
+   "kind": "REMOVE",
+   "params": {
+    "?h": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?p": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?b": {
+     "words": [
+      "beverage"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "clean-shot": {
+   "verb": "clean",
+   "kind": "REMOVE",
+   "params": {
+    "?s": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?b": {
+     "words": [
+      "beverage"
+     ],
+     "category": "OTHER"
+    },
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?h2": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "pour-shot-to-clean-shaker": {
+   "verb": "pour",
+   "kind": "MOVE",
+   "params": {
+    "?s": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "ingredient"
+     ],
+     "category": "OTHER"
+    },
+    "?d": {
+     "words": [
+      "shaker",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?l": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "pour-shot-to-used-shaker": {
+   "verb": "pour",
+   "kind": "MOVE",
+   "params": {
+    "?s": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "ingredient"
+     ],
+     "category": "OTHER"
+    },
+    "?d": {
+     "words": [
+      "shaker",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?l": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "empty-shaker": {
+   "verb": "empty",
+   "kind": "REMOVE",
+   "params": {
+    "?h": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?s": {
+     "words": [
+      "shaker",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?b": {
+     "words": [
+      "cocktail"
+     ],
+     "category": "OTHER"
+    },
+    "?l": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "clean-shaker": {
+   "verb": "clean",
+   "kind": "REMOVE",
+   "params": {
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?h2": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?s": {
+     "words": [
+      "shaker",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "shake": {
+   "verb": "shake",
+   "kind": "REMOVE",
+   "params": {
+    "?b": {
+     "words": [
+      "cocktail"
+     ],
+     "category": "OTHER"
+    },
+    "?d1": {
+     "words": [
+      "ingredient"
+     ],
+     "category": "OTHER"
+    },
+    "?d2": {
+     "words": [
+      "ingredient"
+     ],
+     "category": "OTHER"
+    },
+    "?s": {
+     "words": [
+      "shaker",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?h1": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?h2": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "pour-shaker-to-shot": {
+   "verb": "pour",
+   "kind": "MOVE",
+   "params": {
+    "?b": {
+     "words": [
+      "beverage"
+     ],
+     "category": "OTHER"
+    },
+    "?d": {
+     "words": [
+      "shot",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?h": {
+     "words": [
+      "hand",
+      "handempty"
+     ],
+     "category": "PLACE"
+    },
+    "?s": {
+     "words": [
+      "shaker",
+      "clean",
+      "empty",
+      "ontable"
+     ],
+     "category": "OTHER"
+    },
+    "?l": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  }
+ },
+ "relations": {}
+}

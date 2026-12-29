@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_test_neg\rank_neg.py", line 130, in main
+    frozen |= do_case(v, d, case)
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_test_neg\rank_neg.py", line 77, in do_case
+    rows, ran = sbfl(case, path, [(plans[t], problems[t]) for t in P.SBFL_IDS], [P.EXPECT[t] for t in P.SBFL_IDS])
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_test_neg\rank_neg.py", line 53, in sbfl
+    runs = [replay(actions, plan, prob) for plan, prob in plans_problems]
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_test_neg\rank_neg.py", line 53, in <listcomp>
+    runs = [replay(actions, plan, prob) for plan, prob in plans_problems]
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_other_domains\tools.py", line 64, in replay
+    if any((ground(lit) in state) == neg for neg, lit in act["precondition"]):
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_other_domains\tools.py", line 64, in <genexpr>
+    if any((ground(lit) in state) == neg for neg, lit in act["precondition"]):
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_other_domains\tools.py", line 62, in <lambda>
+    ground = lambda lit: (lit[0],) + tuple(env[x] for x in lit[1:])  # noqa: E731
+  File "D:\sbfl-ontology-pddl\sbfl_ontology_other_domains\tools.py", line 62, in <genexpr>
+    ground = lambda lit: (lit[0],) + tuple(env[x] for x in lit[1:])  # noqa: E731
+KeyError: 'kitchen'

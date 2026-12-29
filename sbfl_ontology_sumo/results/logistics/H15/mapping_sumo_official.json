@@ -1,0 +1,184 @@
+{
+ "method": "official",
+ "actions": {
+  "load-truck": {
+   "verb": "load",
+   "kind": "PUT",
+   "params": {
+    "?obj": {
+     "words": [
+      "obj",
+      "obj"
+     ],
+     "category": null
+    },
+    "?truck": {
+     "words": [
+      "truck",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc",
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "load-airplane": {
+   "verb": "load",
+   "kind": "PUT",
+   "params": {
+    "?obj": {
+     "words": [
+      "obj",
+      "obj"
+     ],
+     "category": null
+    },
+    "?airplane": {
+     "words": [
+      "airplane",
+      "airplane"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc",
+      "airport",
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "unload-truck": {
+   "verb": "unload",
+   "kind": "REMOVE",
+   "params": {
+    "?obj": {
+     "words": [
+      "obj",
+      "obj"
+     ],
+     "category": null
+    },
+    "?truck": {
+     "words": [
+      "truck",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc",
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "unload-airplane": {
+   "verb": "unload",
+   "kind": "REMOVE",
+   "params": {
+    "?obj": {
+     "words": [
+      "obj",
+      "obj"
+     ],
+     "category": null
+    },
+    "?airplane": {
+     "words": [
+      "airplane",
+      "airplane"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc": {
+     "words": [
+      "loc",
+      "airport",
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "drive-truck": {
+   "verb": "drive",
+   "kind": "MOVE",
+   "params": {
+    "?truck": {
+     "words": [
+      "truck",
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc-from": {
+     "words": [
+      "loc",
+      "from",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?loc-to": {
+     "words": [
+      "loc",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?city": {
+     "words": [
+      "city",
+      "city"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "fly-airplane": {
+   "verb": "fly",
+   "kind": "MOVE",
+   "params": {
+    "?airplane": {
+     "words": [
+      "airplane",
+      "airplane"
+     ],
+     "category": "VEHICLE"
+    },
+    "?loc-from": {
+     "words": [
+      "loc",
+      "from",
+      "airport",
+      "location"
+     ],
+     "category": "PLACE"
+    },
+    "?loc-to": {
+     "words": [
+      "loc",
+      "airport",
+      "location"
+     ],
+     "category": "PLACE"
+    }
+   }
+  }
+ },
+ "relations": {
+  "at": "located",
+  "in": "inside"
+ }
+}

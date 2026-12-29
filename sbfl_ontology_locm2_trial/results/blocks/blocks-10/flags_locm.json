@@ -1,0 +1,11 @@
+{
+ "unstack.effect[4]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+ },
+ "pick-up.effect[3]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻拿掉它"
+ },
+ "stack.effect[4]": {
+  "動到固定的事": "handempty 是固定不變的，效果卻加上它"
+ }
+}

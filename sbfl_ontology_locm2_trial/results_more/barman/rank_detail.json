@@ -1,0 +1,212 @@
+[
+ {
+  "domain": "barman",
+  "case": "BM-01",
+  "gold": "empty-shaker.precondition[6]",
+  "locm": 50.0,
+  "locm2": 50.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-02",
+  "gold": "pour-shot-to-clean-shaker.precondition[7]",
+  "locm": 16.5,
+  "locm2": 16.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-03",
+  "gold": "pour-shot-to-used-shaker.precondition[6]",
+  "locm": 59.5,
+  "locm2": 59.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-04",
+  "gold": "empty-shot.precondition[3]",
+  "locm": 2.0,
+  "locm2": 2.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-05",
+  "gold": "refill-shot.precondition[6]",
+  "locm": 3.5,
+  "locm2": 3.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-06",
+  "gold": "empty-shot.precondition[3]",
+  "locm": 2.0,
+  "locm2": 2.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-07",
+  "gold": "refill-shot.precondition[6]",
+  "locm": 3.5,
+  "locm2": 3.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-08",
+  "gold": "empty-shot.add_effect_slot",
+  "locm": 2.5,
+  "locm2": 2.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-09",
+  "gold": "refill-shot.add_effect_slot",
+  "locm": 4.5,
+  "locm2": 4.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-10",
+  "gold": "empty-shaker.effect[6]",
+  "locm": 55.5,
+  "locm2": 55.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-11",
+  "gold": "shake.effect[6]",
+  "locm": 7.0,
+  "locm2": 7.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-12",
+  "gold": "empty-shot.effect[3]",
+  "locm": 3.5,
+  "locm2": 3.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-13",
+  "gold": "refill-shot.effect[3]",
+  "locm": 5.5,
+  "locm2": 5.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-14",
+  "gold": "pour-shaker-to-shot.effect[6]",
+  "locm": 50.0,
+  "locm2": 50.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-15",
+  "gold": "shake.effect[6]",
+  "locm": 7.0,
+  "locm2": 7.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-16",
+  "gold": "empty-shot.effect[3]",
+  "locm": 3.5,
+  "locm2": 3.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-17",
+  "gold": "refill-shot.precondition[2]",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-18",
+  "gold": "refill-shot.precondition[1]",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-19",
+  "gold": "empty-shot.effect[2]",
+  "locm": 1.0,
+  "locm2": 1.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-20",
+  "gold": "refill-shot.precondition[1]",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-21",
+  "gold": "empty-shot.precondition[2]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-22",
+  "gold": "refill-shot.precondition[5]",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-23",
+  "gold": "empty-shot.precondition[1]",
+  "locm": 1.5,
+  "locm2": 1.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-24",
+  "gold": "refill-shot.effect[2]",
+  "locm": 5.0,
+  "locm2": 5.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-25",
+  "gold": "refill-shot.precondition[5]",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-26",
+  "gold": "empty-shaker.effect[2]",
+  "locm": 55.0,
+  "locm2": 55.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-27",
+  "gold": "pour-shot-to-used-shaker.precondition[3]",
+  "locm": 58.5,
+  "locm2": 58.5
+ },
+ {
+  "domain": "barman",
+  "case": "BM-28",
+  "gold": "empty-shot.effect[1]",
+  "locm": 3.0,
+  "locm2": 3.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-29",
+  "gold": "pour-shot-to-clean-shaker.precondition[3]",
+  "locm": 16.0,
+  "locm2": 16.0
+ },
+ {
+  "domain": "barman",
+  "case": "BM-30",
+  "gold": "refill-shot.precondition[4]",
+  "locm": 3.0,
+  "locm2": 3.0
+ }
+]

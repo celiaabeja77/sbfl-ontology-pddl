@@ -1,0 +1,177 @@
+{
+ "method": "official",
+ "actions": {
+  "drive": {
+   "verb": "drive",
+   "kind": "MOVE",
+   "params": {
+    "?t": {
+     "words": [
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?from": {
+     "words": [
+      "from",
+      "place"
+     ],
+     "category": "PLACE"
+    },
+    "?to": {
+     "words": [
+      "place"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "load": {
+   "verb": "load",
+   "kind": "PUT",
+   "params": {
+    "?g": {
+     "words": [
+      "goods"
+     ],
+     "category": null
+    },
+    "?t": {
+     "words": [
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?m": {
+     "words": [
+      "market"
+     ],
+     "category": "PLACE"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l2": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l3": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l4": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "unload": {
+   "verb": "unload",
+   "kind": "REMOVE",
+   "params": {
+    "?g": {
+     "words": [
+      "goods"
+     ],
+     "category": null
+    },
+    "?t": {
+     "words": [
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?d": {
+     "words": [
+      "depot"
+     ],
+     "category": "PLACE"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l2": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l3": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l4": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "buy": {
+   "verb": "buy",
+   "kind": null,
+   "params": {
+    "?t": {
+     "words": [
+      "truck"
+     ],
+     "category": "VEHICLE"
+    },
+    "?g": {
+     "words": [
+      "goods"
+     ],
+     "category": null
+    },
+    "?m": {
+     "words": [
+      "market"
+     ],
+     "category": "PLACE"
+    },
+    "?l1": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l2": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l3": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    },
+    "?l4": {
+     "words": [
+      "level"
+     ],
+     "category": "OTHER"
+    }
+   }
+  }
+ },
+ "relations": {
+  "at": "located"
+ }
+}

@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.add_effect_slot",
+  "literal": "⊥",
+  "check": "動作",
+  "why": "SUMO 移動：?truck 開始時在起點 ?loc-from，結束時在終點 ?loc-to，但沒有寫"
+ }
+]

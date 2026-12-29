@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "DISEMBARK-TRUCK.effect[2]",
+  "literal": "(at ?driver ?truck)",
+  "check": "種類",
+  "why": "SUMO：located 的第 2 格要是地方，?truck 不是"
+ }
+]

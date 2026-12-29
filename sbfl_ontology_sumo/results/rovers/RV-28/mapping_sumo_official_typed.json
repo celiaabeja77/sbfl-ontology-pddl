@@ -1,0 +1,278 @@
+{
+ "method": "official_typed",
+ "actions": {
+  "navigate": {
+   "verb": "navigate",
+   "kind": "MOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?z": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sample_soil": {
+   "verb": "sample",
+   "kind": "MOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?s": {
+     "words": [
+      "store"
+     ],
+     "category": "PLACE"
+    },
+    "?p": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sample_rock": {
+   "verb": "sample",
+   "kind": "MOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?s": {
+     "words": [
+      "store"
+     ],
+     "category": "PLACE"
+    },
+    "?p": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "drop": {
+   "verb": "drop",
+   "kind": "REMOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?y": {
+     "words": [
+      "store"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "calibrate": {
+   "verb": "calibrate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "camera"
+     ],
+     "category": "OTHER"
+    },
+    "?t": {
+     "words": [
+      "objective"
+     ],
+     "category": "OTHER"
+    },
+    "?w": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "take_image": {
+   "verb": "take",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?p": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?o": {
+     "words": [
+      "objective"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "camera"
+     ],
+     "category": "OTHER"
+    },
+    "?m": {
+     "words": [
+      "mode"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "communicate_soil_data": {
+   "verb": "communicate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?l": {
+     "words": [
+      "lander"
+     ],
+     "category": null
+    },
+    "?p": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?x": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "communicate_rock_data": {
+   "verb": "communicate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?l": {
+     "words": [
+      "lander"
+     ],
+     "category": null
+    },
+    "?p": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?x": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "communicate_image_data": {
+   "verb": "communicate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover"
+     ],
+     "category": "OTHER"
+    },
+    "?l": {
+     "words": [
+      "lander"
+     ],
+     "category": null
+    },
+    "?o": {
+     "words": [
+      "objective"
+     ],
+     "category": "OTHER"
+    },
+    "?m": {
+     "words": [
+      "mode"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  }
+ },
+ "relations": {
+  "at": "located"
+ }
+}

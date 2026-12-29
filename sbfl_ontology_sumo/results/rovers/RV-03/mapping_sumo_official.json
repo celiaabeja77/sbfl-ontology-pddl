@@ -1,0 +1,381 @@
+{
+ "method": "official",
+ "actions": {
+  "navigate": {
+   "verb": "navigate",
+   "kind": "MOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?z": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "sample_soil": {
+   "verb": "sample",
+   "kind": "MOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?s": {
+     "words": [
+      "store",
+      "empty"
+     ],
+     "category": "PLACE"
+    },
+    "?p": {
+     "words": [
+      "waypoint",
+      "soil",
+      "sample"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "sample_rock": {
+   "verb": "sample",
+   "kind": "MOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "rock",
+      "analysis",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?s": {
+     "words": [
+      "store",
+      "empty"
+     ],
+     "category": "PLACE"
+    },
+    "?p": {
+     "words": [
+      "waypoint",
+      "rock",
+      "sample"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "drop": {
+   "verb": "drop",
+   "kind": "REMOVE",
+   "params": {
+    "?x": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "rock",
+      "analysis",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?y": {
+     "words": [
+      "store",
+      "empty"
+     ],
+     "category": "PLACE"
+    }
+   }
+  },
+  "calibrate": {
+   "verb": "calibrate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?i": {
+     "words": [
+      "camera"
+     ],
+     "category": "OTHER"
+    },
+    "?t": {
+     "words": [
+      "objective"
+     ],
+     "category": "OTHER"
+    },
+    "?w": {
+     "words": [
+      "waypoint",
+      "rock",
+      "sample"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "take_image": {
+   "verb": "take",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?p": {
+     "words": [
+      "waypoint",
+      "rock",
+      "sample"
+     ],
+     "category": "OTHER"
+    },
+    "?o": {
+     "words": [
+      "objective"
+     ],
+     "category": "OTHER"
+    },
+    "?i": {
+     "words": [
+      "camera"
+     ],
+     "category": "OTHER"
+    },
+    "?m": {
+     "words": [
+      "mode"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "communicate_soil_data": {
+   "verb": "communicate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?l": {
+     "words": [
+      "lander"
+     ],
+     "category": null
+    },
+    "?p": {
+     "words": [
+      "waypoint",
+      "soil",
+      "sample"
+     ],
+     "category": "PLACE"
+    },
+    "?x": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "communicate_rock_data": {
+   "verb": "communicate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "rock",
+      "analysis",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?l": {
+     "words": [
+      "lander"
+     ],
+     "category": null
+    },
+    "?p": {
+     "words": [
+      "waypoint",
+      "rock",
+      "sample"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  },
+  "communicate_image_data": {
+   "verb": "communicate",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "rover",
+      "available",
+      "equipped",
+      "for",
+      "imaging",
+      "equipped",
+      "for",
+      "soil",
+      "analysis"
+     ],
+     "category": "PLACE"
+    },
+    "?l": {
+     "words": [
+      "lander"
+     ],
+     "category": null
+    },
+    "?o": {
+     "words": [
+      "objective"
+     ],
+     "category": "OTHER"
+    },
+    "?m": {
+     "words": [
+      "mode"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [
+      "waypoint",
+      "rock",
+      "sample",
+      "soil",
+      "sample"
+     ],
+     "category": "PLACE"
+    },
+    "?y": {
+     "words": [
+      "waypoint"
+     ],
+     "category": null
+    }
+   }
+  }
+ },
+ "relations": {
+  "at": "located"
+ }
+}

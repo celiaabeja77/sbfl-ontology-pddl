@@ -1,0 +1,430 @@
+{
+ "case": "HK-N06",
+ "config": "plan_4.4",
+ "frozen": true,
+ "inputs_used": [
+  "4 條計畫動作序列",
+  "problem :objects/:init/:goal",
+  "錯誤 Domain 的 :predicates 與動作名稱/:parameters"
+ ],
+ "static_predicates": [
+  "adjacent",
+  "isgoal",
+  "ishill",
+  "iswater",
+  "ontrail"
+ ],
+ "learned_state_predicates": [
+  "at"
+ ],
+ "states": [
+  {
+   "id": "sort1_state0",
+   "sort": 1,
+   "param_sorts": [],
+   "name": "at",
+   "status": "已命名",
+   "method": "投票",
+   "perms": [
+    [
+     0
+    ]
+   ],
+   "top_votes": [
+    [
+     "at",
+     [
+      0
+     ],
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sort1_state1",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": []
+  },
+  {
+   "id": "sort1_state2",
+   "sort": 1,
+   "param_sorts": [],
+   "name": null,
+   "status": "未命名",
+   "method": null,
+   "perms": [],
+   "top_votes": [
+    [
+     "isgoal",
+     [
+      0
+     ],
+     2,
+     26
+    ]
+   ]
+  }
+ ],
+ "sort_states": {
+  "1": [
+   {
+    "predicate": "at",
+    "tracked_pos": 0,
+    "state": "sort1_state0"
+   }
+  ]
+ },
+ "action_param_sorts": {
+  "walk": {
+   "0": 1,
+   "1": 1
+  }
+ },
+ "actions": {
+  "walk": {
+   "parameters": [
+    "?from",
+    "?to"
+   ],
+   "requires": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "adjacent",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       0,
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from",
+       "?to"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ],
+     "executions": 28
+    },
+    {
+     "predicate": "adjacent",
+     "tracked_idx": null,
+     "alternatives_idx": [
+      [
+       1,
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to",
+       "?from"
+      ]
+     ],
+     "status": "靜態",
+     "source": "初始狀態交集",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ],
+     "executions": 28
+    }
+   ],
+   "adds": [
+    {
+     "predicate": "未命名:sort1_state1",
+     "state": "sort1_state1",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "deletes": [
+    {
+     "predicate": "at",
+     "state": "sort1_state0",
+     "tracked_idx": 0,
+     "alternatives_idx": [
+      [
+       0
+      ]
+     ],
+     "alternatives": [
+      [
+       "?from"
+      ]
+     ],
+     "status": "已命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "predicate": "未命名:sort1_state2",
+     "state": "sort1_state2",
+     "tracked_idx": 1,
+     "alternatives_idx": [
+      [
+       1
+      ]
+     ],
+     "alternatives": [
+      [
+       "?to"
+      ]
+     ],
+     "status": "未命名",
+     "source": "LOCM",
+     "support": 2,
+     "support_plans": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "static_refuted": [
+    {
+     "predicate": "adjacent",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "adjacent",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "isgoal",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "isgoal",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "ishill",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "ishill",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "iswater",
+     "args_idx": [
+      0
+     ],
+     "args": [
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "iswater",
+     "args_idx": [
+      1
+     ],
+     "args": [
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "ontrail",
+     "args_idx": [
+      0,
+      0
+     ],
+     "args": [
+      "?from",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "ontrail",
+     "args_idx": [
+      0,
+      1
+     ],
+     "args": [
+      "?from",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "ontrail",
+     "args_idx": [
+      1,
+      0
+     ],
+     "args": [
+      "?to",
+      "?from"
+     ],
+     "violated_in_plans": 2
+    },
+    {
+     "predicate": "ontrail",
+     "args_idx": [
+      1,
+      1
+     ],
+     "args": [
+      "?to",
+      "?to"
+     ],
+     "violated_in_plans": 2
+    }
+   ]
+  }
+ },
+ "locm_conflicts": [],
+ "zero_object_states": 0,
+ "goal_predicates_treated_dynamic": [
+  "at"
+ ],
+ "plan_ids": {
+  "S1": "all_HK-N06__S1",
+  "S2": "all_HK-N06__S2",
+  "S3": "all_HK-N06__S3",
+  "S4": "all_HK-N06__S4",
+  "N1": "all_HK-N06__N1",
+  "N2": "all_HK-N06__N2"
+ }
+}

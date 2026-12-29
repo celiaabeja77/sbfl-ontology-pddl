@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "LOAD-TRUCK.add_effect_slot",
+  "literal": "⊥",
+  "check": "動作",
+  "why": "SUMO 放到：?obj 放到 ?truck 之後，應該在那裡，但沒有寫"
+ }
+]

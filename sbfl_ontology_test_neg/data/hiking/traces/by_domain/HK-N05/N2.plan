@@ -1,0 +1,6 @@
+(climb r0_c2 r3_c0)
+(walk r3_c0 r4_c0)
+(walk r4_c0 r5_c0)
+(walk r5_c0 r6_c0)
+(walk r6_c0 r6_c1)
+(walk r6_c1 r6_c2)

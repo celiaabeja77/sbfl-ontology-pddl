@@ -1,0 +1,1146 @@
+{
+ "method": "official_typed",
+ "actions": {
+  "unpark": {
+   "verb": "unpark",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?y": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    }
+   }
+  },
+  "park": {
+   "verb": "park",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    }
+   }
+  },
+  "base-left": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    },
+    "?dx": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-right": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    },
+    "?dx": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-up": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    },
+    "?dy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-down": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    },
+    "?dy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-cart-left": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x1": {
+     "words": [],
+     "category": null
+    },
+    "?x2": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?cx1": {
+     "words": [],
+     "category": null
+    },
+    "?cx2": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-cart-right": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x1": {
+     "words": [],
+     "category": null
+    },
+    "?x2": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?cx1": {
+     "words": [],
+     "category": null
+    },
+    "?cx2": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-cart-up": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y1": {
+     "words": [],
+     "category": null
+    },
+    "?y2": {
+     "words": [],
+     "category": null
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    },
+    "?cy1": {
+     "words": [],
+     "category": null
+    },
+    "?cy2": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "base-cart-down": {
+   "verb": "base",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y1": {
+     "words": [],
+     "category": null
+    },
+    "?y2": {
+     "words": [],
+     "category": null
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    },
+    "?cy1": {
+     "words": [],
+     "category": null
+    },
+    "?cy2": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "gripper-left": {
+   "verb": "gripper",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?cgxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?dgxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?cgxabs": {
+     "words": [],
+     "category": null
+    },
+    "?dgxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "gripper-right": {
+   "verb": "gripper",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?cgxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?dgxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?cgxabs": {
+     "words": [],
+     "category": null
+    },
+    "?dgxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "gripper-up": {
+   "verb": "gripper",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?cgyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?dgyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?cgyabs": {
+     "words": [],
+     "category": null
+    },
+    "?dgyabs": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "gripper-down": {
+   "verb": "gripper",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?cgyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?dgyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?cgyabs": {
+     "words": [],
+     "category": null
+    },
+    "?dgyabs": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "grasp-cart-left": {
+   "verb": "grasp",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "grasp-cart-right": {
+   "verb": "grasp",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "grasp-cart-above": {
+   "verb": "grasp",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "grasp-cart-below": {
+   "verb": "grasp",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "ungrasp-cart": {
+   "verb": "ungrasp",
+   "kind": null,
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    }
+   }
+  },
+  "get-left": {
+   "verb": "get",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?ox": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "get-right": {
+   "verb": "get",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?ox": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "get-up": {
+   "verb": "get",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?oy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "get-down": {
+   "verb": "get",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?oy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "get-from-cart": {
+   "verb": "get",
+   "kind": "MOVE",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "put-left": {
+   "verb": "put",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?ox": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "put-right": {
+   "verb": "put",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?ox": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "put-up": {
+   "verb": "put",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?oy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "put-down": {
+   "verb": "put",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?basex": {
+     "words": [],
+     "category": null
+    },
+    "?basey": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gxabs": {
+     "words": [],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?gyabs": {
+     "words": [],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?oy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "put-on-cart": {
+   "verb": "put",
+   "kind": "PUT",
+   "params": {
+    "?r": {
+     "words": [
+      "robot"
+     ],
+     "category": "OTHER"
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    },
+    "?gxrel": {
+     "words": [
+      "xrel"
+     ],
+     "category": null
+    },
+    "?gyrel": {
+     "words": [
+      "yrel"
+     ],
+     "category": null
+    },
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?c": {
+     "words": [
+      "cart"
+     ],
+     "category": "VEHICLE"
+    },
+    "?cx": {
+     "words": [],
+     "category": null
+    },
+    "?cy": {
+     "words": [],
+     "category": null
+    }
+   }
+  },
+  "finish-object": {
+   "verb": "finish",
+   "kind": null,
+   "params": {
+    "?o": {
+     "words": [],
+     "category": null
+    },
+    "?x": {
+     "words": [],
+     "category": null
+    },
+    "?y": {
+     "words": [],
+     "category": null
+    }
+   }
+  }
+ },
+ "relations": {}
+}

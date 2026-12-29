@@ -1,0 +1,8 @@
+[
+ {
+  "assertion_id": "DRIVE-TRUCK.effect[2]",
+  "literal": "(at ?truck ?loc-from)",
+  "check": "動作",
+  "why": "SUMO 移動：?truck 開始時在起點 ?loc-from，結束時在終點 ?loc-to，這行寫成別的"
+ }
+]
