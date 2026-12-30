@@ -1,4 +1,4 @@
-# 照三步改的版本（放在 D 槽）
+# v3：照三步改的版本
 
 以上一版（`sbfl_ontology_hier`：階層＋刪拿掉又加回）為基礎，照三步改：
 
@@ -10,12 +10,14 @@
 3. **規則鎖住後換 domain 測**：Logistics 30 案，加上另一個 session 已經做好的 5 個 domain 86 案
    （`sbfl_ontology_other_domains`，案例在設計這一版之前就固定了）。
 
-C 槽原本的資料夾只讀不寫，所有輸出都在 `results/`。
+其他資料夾都只讀不寫，所有輸出都在 `results/`。
 
 ## 執行
 
+在 repo 最上層執行：
+
 ```
-python D:\sbfl_ontology_v3\run.py
+python sbfl_ontology_v3/run.py
 ```
 
 結果在 `results\report.md`。每案的 `flags.json` 是被標為可疑的行和理由。

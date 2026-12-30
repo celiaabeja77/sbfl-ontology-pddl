@@ -8,7 +8,7 @@
 
 「前提是否定」的行不套規則，只用 SBFL 排（為了跑得起來，不是改規則）。
 
-執行：`python D:\sbfl_ontology_test_fi\run.py`，結果在 `results\report.md`。
+執行（在 repo 最上層）：`python sbfl_ontology_test_fi/run.py`，結果在 `results\report.md`。
 
 | 程式 | 做什麼 |
 |---|---|

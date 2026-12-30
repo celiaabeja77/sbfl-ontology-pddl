@@ -1,6 +1,6 @@
 # v4：種類一樣的格子看狀態
 
-在 v3（`D:\sbfl_ontology_v3`）上只加一條新檢查，其他都沒動。v3 和 C 槽的資料夾都只讀不寫。
+在 v3（`sbfl_ontology_v3`）上只加一條新檢查，其他都沒動。v3 和其他資料夾都只讀不寫。
 
 - 兩格放的東西種類不同（包裹、卡車）→ 照舊用型別檢查（類別、階層）
 - 兩格放的東西種類一樣（出發地、目的地；兩層樓）→ 新的「狀態」檢查（`state_check.py`）：
@@ -10,8 +10,10 @@
 
 ## 執行
 
+在 repo 最上層執行：
+
 ```
-python D:\sbfl_ontology_v4\run.py
+python sbfl_ontology_v4/run.py
 ```
 
 結果在 `results\report.md`。
