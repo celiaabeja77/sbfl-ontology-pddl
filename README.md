@@ -68,7 +68,7 @@ PDDL Domain 裡有一行寫錯時，計畫會失敗，但很難知道是哪一�
 
 ## 怎麼跑
 
-**需要：** Python 3.10、git，不需要 GPU。這裡存的成績都是用 3.10 跑的，建議用同一版。從 3.11 開始，Python 內部排順序的方式不同，學出來的草稿裡參數的先後可能不一樣；用 3.11 重跑 8 個 domain 共 238 案，v5 的名次和 3.10 全部相同。3.12 以後的版本沒有測過。如果要從頭學 LOCM2 的草稿（`build_drafts.py`），請用 3.10，因為它要求草稿和存檔完全一樣，順序不同就會停。只在 Windows 測過。程式裡的路徑都從 repo 最上層往下找，下載到哪裡都可以跑。
+**需要：** Python 3.10 或更新的版本、git，不需要 GPU。這裡存的成績都是用 3.10 跑的，建議用同一版。從 3.11 開始，Python 內部排順序的方式不同，學出來的草稿裡參數的先後可能不一樣；但成績不受影響：下面的步驟在 Linux、Python 3.12 全部跑過，報告和 3.10 一樣。如果要從頭學 LOCM2 的草稿（`build_drafts.py`），請用 3.10，因為它要求草稿和存檔完全一樣，順序不同就會停。Mac 沒有測過。程式裡的路徑都從 repo 最上層往下找，下載到哪裡都可以跑。
 
 ### 1. 下載和安裝
 
@@ -80,6 +80,16 @@ cd sbfl-ontology-pddl
 git clone https://github.com/celiaabeja77/pddl-domain-fault-injection fault_injection
 python -m pip install -r requirements.txt
 ```
+
+用 Ubuntu 的話，較新的版本沒有 `python` 指令，也不讓人直接裝套件。先在 `sbfl-ontology-pddl` 裡建一個虛擬環境，再執行上面第 4 行：
+
+```
+sudo apt install python3-venv
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+之後每次開新的終端機，都要先執行一次 `source .venv/bin/activate`。
 
 ### 2. 先跑 v5（不到 1 分鐘）
 
@@ -113,7 +123,10 @@ python sbfl_ontology_test_fi/run.py
 - LOCM2 那一列用的是存好的草稿。要從頭學草稿，先跑 `build_drafts.py`，會慢很多。
 - 重跑後 `git status` 可能會列出很多檔案，大多只是換行字元不同。
 
-2026-12-29 在 Windows、Python 3.10 的全新環境，照上面的步驟從頭跑過，成績和這裡存的一樣。
+2026-12-30 從 GitHub 重新下載、全新安裝，照上面的步驟跑過，報告都和這裡存的一樣：
+
+- Windows、Python 3.10，以及 Linux（Ubuntu 24.04）、Python 3.12：全部的指令。
+- Windows、Python 3.13 和 3.14：只跑 v3～v5、SUMO、LOCM2 排名。
 
 需要 LLM 的部分（`sbfl_ontology_llm/` 的取名字、`sbfl_ontology_sumo/` 的 LLM 對詞）要有 Ollama 和 qwen3.5:27b，上面的步驟都用不到。
 
